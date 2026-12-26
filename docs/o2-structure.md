@@ -38,6 +38,8 @@ Start with two days of prehistory and seven visible days as in O1. Allow longer 
 
 For the comparison, restore the pre-hire state and omit one specific piece of evidence from that employer's assessment only. Recompute affected judgments once. Preserve past transactions, other people's knowledge, applicants' preferences and the starting random state. Match again, then let real consequences diverge. Restoring the original must reproduce the baseline. If suppressing a memory leaves its bonus in the score, the comparison fails.
 
+**Proposed interpretation check.** Compare the same claim and output under two employer dispositions. Show the evidence behind [the employer’s interpretation](o2.md#interpreting-a-shortfall). Across cases, look for both misplaced suspicion and an overlooked exaggeration. Reveal private intent only in the observer’s diagnostic view. Changing hidden intent alone while keeping all observable evidence identical must leave the employer’s judgment unchanged.
+
 ## Economic check
 
 O1 charges six coins for bread. Two workers buying one loaf each need twelve coins per day. One shift pays five to seven. Even two shifts may fall short. Savings, stored loaves and gifts can bridge gaps. These figures are a stress case, not an O2 result.
