@@ -40,6 +40,8 @@ For the comparison, restore the pre-hire state and omit one specific piece of ev
 
 **Proposed interpretation check.** Compare the same claim and output under two employer dispositions. Show the evidence behind [the employer’s interpretation](o2.md#interpreting-a-shortfall). Across cases, look for both misplaced suspicion and an overlooked exaggeration. Reveal private intent only in the observer’s diagnostic view. Changing hidden intent alone while keeping all observable evidence identical must leave the employer’s judgment unchanged.
 
+**Proposed revelation check.** Compare a sustained change in the worker's observed contribution with a farm-wide yield increase that the worker did not cause. Use evidence available to the farmer. Check that [a change of mind](o2.md#revelations) can affect a later hire without automatically clearing an earlier suspicion. Repeating an already expected result should not create the same turning point again. Evaluate at work settlement using the existing estimate and recent evidence. No extra world scan is needed.
+
 ## Economic check
 
 O1 charges six coins for bread. Two workers buying one loaf each need twelve coins per day. One shift pays five to seven. Even two shifts may fall short. Savings, stored loaves and gifts can bridge gaps. These figures are a stress case, not an O2 result.
