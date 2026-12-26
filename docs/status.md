@@ -6,13 +6,13 @@
 
 **Verified.** 500-seed model comparisons, reversed resident order, economic invariants, conflict resolution, and both O1 regression suites. O2a observer checks pass headlessly. The [economy results](o2a-build.md#labor-and-economy-findings) reveal demand shortages and repeated selection: 159 of 500 seeds have at least one worker without a shift throughout the visible week; 67 in neutral hiring.
 
-**Next task.** Tanner playtests seeds 2, 1783 and 1; review comprehension, vacancy scarcity and access to work before O2b. O2b adds [directional relationship growth](simulation.md#relationships-over-time), [revelations](o2.md#revelations) (including mistaken beliefs and new or revised ambitions), and a specific-memory comparison. Numerical triggers and bonuses remain provisional. O2.5 is the scalability review before connecting settlements.
+**Next task.** Continue O2a playtesting; O2b is explicitly on hold until authorized. Review comprehension, vacancy scarcity and access to work first. The [hybrid learning aptitude direction](simulation.md#skill-progression-and-aptitude) is confirmed; a small progression experiment is proposed for O2b. O2b adds [directional relationship growth](simulation.md#relationships-over-time), [revelations](o2.md#revelations) (including mistaken beliefs and new or revised ambitions), and a specific-memory comparison. Numerical triggers and bonuses remain provisional. O2.5 is the scalability review before connecting settlements.
 
 **O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains runnable through its own scene.
 
 **Decisions.** [Steam Deck and Android tablet workflow](vision.md#engine-and-platforms). [Scheduled decisions](simulation.md#what-makes-a-person-choose), [evolving ambitions](simulation.md#personal-ambitions), [traits](simulation.md#traits) and [competing needs](simulation.md#competing-motivations) remain the design direction. O1 uses a narrow subset.
 
-**Known limits.** The economy is a fixed seven-day experiment. O2a can decline work but prolonged unemployment is present. O1 laborers always take an available shift. The physical tablet and Deck controls and rendered layout still need a device playtest. [Magic](magic.md), distant simulation and release scope remain open.
+**Known limits.** O2a uses fixed family preference and skill as a proxy for craft interest rather than individual values and interests; the playtest identified these as explanation gaps. Actual skill does not yet grow through work. The economy is a fixed seven-day experiment. O2a can decline work but prolonged unemployment is present. O1 laborers always take an available shift. The physical tablet and Deck controls and rendered layout still need a device playtest. [Magic](magic.md), distant simulation and release scope remain open.
 
 ## Audits
 

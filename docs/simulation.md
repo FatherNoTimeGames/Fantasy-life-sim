@@ -71,6 +71,16 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Agreed direction.** Strength, Dexterity, Endurance, Intelligence, Perception and Charisma describe general capabilities. Skills such as farming and persuasion develop through practice. Traits influence how people use their capabilities. O2 needs only the subset relevant to [employment](o2.md#hiring). The full roster and numerical effects remain revisable.
 
+#### Skill progression and aptitude
+
+**Confirmed direction.** Learning combines general capacity (informed by Intelligence) with natural aptitudes for particular disciplines. A generally intelligent person may learn farming slowly yet learn mathematics quickly. Aptitude affects the rate of learning, not necessarily starting proficiency or current skill. Keep aptitude, learned ability, physical suitability, interests and ambitions distinct; a strong worker may be productive without being a fast learner.
+
+**Provisional approach.** Gain relevant skill through actual practice, with learning rate influenced by general capacity, discipline aptitude, applicable attributes, instruction and current proficiency. Progress should not depend on whether a character is player-controlled. Start with the smallest practice-on-completion rule and a compact progress record; defer a general education system. Keep actual learning and observed performance distinct. An employer may infer unusual talent from work results, correctly or incorrectly, but cannot directly inspect another person's aptitude.
+
+**Proposed first test (O2b, not started).** Compare two workers with similar initial farming skill but different aptitudes as they complete comparable shifts. Check that improvement results from the work performed, is visible to the observer, and can affect subsequent output and beliefs without automatically improving trust or generating a farming ambition. Record the cause of meaningful improvement. Consider the effect of unequal access to work when interpreting the results.
+
+**Open.** Aptitude taxonomy and representation, attribute weights, progression curves and thresholds, teaching, decay and how to display progress. Attribute development, aging and advanced trait progression remain later work.
+
 ## Competing motivations
 
 **Confirmed.** Needs, obligations, values and ambitions compete for attention. A person can knowingly neglect a need in pursuit of an ambition or another priority. As an unmet need worsens, its urgency increases and physical consequences accumulate under the same rules for NPCs and the player. This allows sacrifice, obsession and poor judgment without making neglect costless. Physical incapacity constrains feasible actions regardless of motivation.
