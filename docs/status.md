@@ -2,9 +2,9 @@
 
 **Milestone · simulation design.** Phase one is discussion. [Design index](README.md) · [Confirmed direction](vision.md)
 
-**Recent decisions.** Establish autonomous lives before player control. Test those lives through observation. Keep the project independent of the reference campaign. The reasons and boundaries are in the vision. [Ambitions](simulation.md#personal-ambitions) begin with personality and circumstances and can evolve through experience. One primary ambition and secondary ambitions can change priority. [Traits](simulation.md#traits) influence autonomous choices and gameplay mechanics on equal terms for NPCs and the player.
+**Recent decisions.** Establish autonomous lives before player control. Test those lives through observation. Keep the project independent of the reference campaign. The reasons and boundaries are in the vision. [Ambitions](simulation.md#personal-ambitions) begin with personality and circumstances and can evolve through experience. One primary ambition and secondary ambitions can change priority. [Traits](simulation.md#traits) influence autonomous choices and gameplay mechanics on equal terms for NPCs and the player. Traits can develop gradually or through significant events, with some permanent innate traits and three visible intensity levels for variable traits.
 
-**Next decision.** Decide how [traits](simulation.md#traits) can develop and change over a lifetime. The category limits in the [bounded motivation model](simulation.md#personal-ambitions) remain proposals. Routines with choices at specific decision points remain provisional. Then agree on [the smallest observer test](observer.md) and what would justify expanding it.
+**Next decision.** Discuss how immediate needs, obligations, values and ambitions compete at a decision point. [Trait development](simulation.md#traits) is confirmed in principle; specific rules remain open. The category limits in the [bounded motivation model](simulation.md#personal-ambitions) remain proposals. Routines with choices at specific decision points remain provisional. Then agree on [the smallest observer test](observer.md) and what would justify expanding it.
 
 **Open.** The individual detail preserved at distance and [magic rules](magic.md) need later review. No implementation or release scope is approved.
 

@@ -37,7 +37,21 @@ A worker may value independence, aim to own land and owe a debt. Hunger, a promi
 
 **Confirmed.** Traits affect both autonomous behavior and underlying gameplay mechanics. Mechanical benefits and drawbacks apply equally under player and NPC control. Traits can change the priorities of an NPC without forcing a player to make the corresponding decision. Values describe what matters to someone, ambitions define what they pursue, and traits describe their tendencies or characteristics. For example, a cautious apprentice may avoid dangerous work and have a relevant mechanical advantage or drawback, regardless of who controls them.
 
-**Open.** Whether traits are fixed, acquired or removed through significant events, gradually strengthened or weakened through experience, or a mixture of these approaches. Specific traits, their mechanical effects, thresholds and creation costs remain open. Record causes for new or changed traits if lifetime trait changes are included. Avoid duplicating effects across traits and values.
+**Confirmed development.** Use a hybrid approach. Characters can begin with innate traits, develop traits gradually through experience, or acquire and change traits as a consequence of significant events. Designate some innate traits as permanent: they cannot be acquired, lost or replaced during life. Other traits may change. Where applicable, opposing developed traits may replace one another instead of accumulating indefinitely.
+
+**Confirmed intensity.** Traits that can vary have three visible levels. Use the unmodified trait name for the middle level.
+
+| Level | Example |
+| --- | --- |
+| 1 | Slightly Cautious |
+| 2 | Cautious |
+| 3 | Very Cautious |
+
+Relevant experiences can have a chance to increase or decrease a changeable trait's intensity. A slightly cautious character who is mugged might become cautious. The outcome is conditional, not guaranteed. Record the cause when a trait changes. Make checks in response to relevant events instead of recalculating personality every simulation tick.
+
+**Open.** Which traits are permanent, whether a permanent trait can vary in intensity, whether some traits are binary, specific mechanical effects, development probabilities and thresholds, and creation costs. Avoid duplicating effects across traits and values. Any random development should be reproducible from the same simulation state and seed.
+
+
 
 ## One shift
 
