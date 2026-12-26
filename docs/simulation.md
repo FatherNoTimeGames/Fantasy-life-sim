@@ -121,7 +121,11 @@ A skilled baker might rarely question a poor first impression of a worker. A mor
 
 ### Attributes and skills
 
-**Agreed direction.** Strength, Dexterity, Endurance, Intelligence, Perception and Charisma describe general capabilities. Skills such as farming and persuasion develop through practice. Traits influence how people use their capabilities. O2 needs only the subset relevant to [employment](o2.md#hiring). The full roster and numerical effects remain revisable.
+**Confirmed core attributes.** Strength, Dexterity, Endurance, Intelligence, Perception, Charisma and Wisdom describe general capabilities. Skills such as farming and persuasion develop through practice. Traits influence how people use their capabilities. O2 needs only the subset relevant to [employment](o2.md#hiring). Numerical effects remain open.
+
+**Confirmed Wisdom development.** Wisdom supports judgment, perspective, emotional understanding and applying lessons from experience. It can grow through meaningful life experiences independently of Intelligence. Intelligence helps a person learn and reason about evidence. [Reflectiveness](#reflectiveness) influences how often they reconsider assumptions. A necromancer might understand how to restore someone yet overlook whether that person would welcome the return.
+
+**Open.** Which experiences foster Wisdom, how much it can change and whether it affects [memory retention](#personal-ambitions). Attribute development remains deferred.
 
 #### Self-perception
 
