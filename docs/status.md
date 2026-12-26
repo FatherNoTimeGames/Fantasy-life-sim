@@ -6,7 +6,7 @@
 
 **Relationship growth.** [Routine interactions](simulation.md#relationships-over-time) have diminishing returns and ceilings. Meaningful events can deepen a bond further.
 
-**Next decision.** Decide how an employer treats a first-time applicant when another candidate has a work history. Hiring rules and the expansion test remain provisional.
+**Next decision.** [Personality-driven hiring](o2.md#hiring) is confirmed. Decide what evidence of skill an employer has before an applicant's first shift. The expansion test remains provisional.
 
 **O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains the runnable build.
 
