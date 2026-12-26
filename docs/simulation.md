@@ -180,6 +180,10 @@ Familiarity describes how well someone believes they know another person. Derive
 
 **Confirmed growth.** Repeated routine interactions give diminishing gains to affection and trust until they reach a ceiling for that kind of interaction. Meaningful experiences can take a relationship further. Ordinary trade can build familiarity and confidence without making every regular customer a close friend. A routine exchange leaves a stronger existing bond intact.
 
+**Confirmed lasting impressions.** Routine ties can fade during long separations. A deeply meaningful experience can sustain affection, gratitude or resentment indefinitely unless later experiences challenge it. Remembering someone fondly can coexist with uncertainty about who they are today. See [the mother and son](magic.md#the-mother-and-son) for a long-term example.
+
+**Open.** How personality affects fading, how quickly old assessments lose relevance, and what can change an enduring impression.
+
 See [O2 hiring](o2.md#hiring) for how employers estimate craft skill. A poor harvest by itself says little about whether the worker kept their word. Avoid rewarding the same outcome twice.
 
 A remembered gift can prompt immediate repayment. Test the relationship again after the obligation ends. The exact gains, ceilings and criteria for a meaningful experience remain open. Record which experiences changed an opinion and distinguish an unknown applicant from an unreliable one.
