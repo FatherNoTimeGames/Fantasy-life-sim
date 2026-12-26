@@ -1,0 +1,15 @@
+# Status
+
+**Milestone · simulation design.** Phase one is discussion. [Design index](README.md) · [Confirmed direction](vision.md)
+
+**Recent decisions.** Establish autonomous lives before player control. Test those lives through observation. Keep the project independent of the reference campaign. The reasons and boundaries are in the vision.
+
+**Next decision.** Should residents keep a routine and reconsider at [specific choices](simulation.md#what-makes-a-person-choose), such as two employers offering the same worker a shift? Then agree on [the smallest observer test](observer.md) and what would justify expanding it.
+
+**Open.** The individual detail preserved at distance and [magic rules](magic.md) need later review. No implementation or release scope is approved.
+
+**Known limits.** Design only. The three-person economy may settle into a loop or run out of circulating cash. The examples are predictions awaiting tests.
+
+## Audits
+
+Baseline reviewed at [568dc99](https://github.com/FatherNoTimeGames/Fantasy-life-sim/commit/568dc9935fc5016b63650cb8a79d87b45adf37db). Count subsequent commits from this revision in Git history. Review affected links and dependencies each commit. Audit the full set at 20 commits or a major milestone, whichever comes first.

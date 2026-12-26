@@ -1,0 +1,23 @@
+# Design references
+
+These are observations and design inferences. No code, assets, library or engine adopted.
+
+## Brass Standard · read-only comparison
+
+The earlier [campaign](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/403b65645132aae852aa43c0fb7666dc673a4ced/docs/campaign.md) proposed one forge order with either personal labor or paid staff and left broad civilian scope open. The [smith example](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/403b65645132aae852aa43c0fb7666dc673a4ced/docs/characters.md) let a siege outweigh ambition. The [later campaign](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/playable/bellford-hawkford/docs/campaign.md#professions) keeps the company central and sets civilian careers aside. Here, start with the worker choosing between employers.
+
+Draw on [persistent lives](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/403b65645132aae852aa43c0fb7666dc673a4ced/docs/worlds.md), [witnesses and secrets](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/403b65645132aae852aa43c0fb7666dc673a4ced/docs/reputation.md), and [cultural dependence on magic](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/403b65645132aae852aa43c0fb7666dc673a4ced/docs/factions.md#civilization-depth-and-magic). A life continues offscreen, testimony can outlast memory and losing a specialist can change a settlement. See [magic](magic.md) for restoration and survival.
+
+## What to borrow and where to stop
+
+| Reference | Observed design | Application here |
+| --- | --- | --- |
+| [The Guild II Renaissance manual](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39680/manuals/Gilde2RenManual_English.pdf?t=1754079349), sections 3–5, titles and reputation | Millers process grain. Rank affects access to office. Guild standing can affect construction. | Start with producers who need each other. Later let officeholders change who can bid on scarce public work. Leave classes and dynastic management open. |
+| [Stardew Valley](https://www.stardewvalley.net/about/) and [watering](https://stardewvalleywiki.com/Watering_Cans) | People have recognizable schedules. Missing a watering day can delay growth. | Give each day a familiar rhythm and missed work a visible cost. Allow circumstances to break the routine. |
+| [Kenshi](https://store.steampowered.com/app/233860/Kenshi/), [developer FAQ](https://lofigames.com/about/faq/) and [world states](https://lofigames.com/patch-notes/) | Ordinary starting power and collisions among factions coexist with explicit changes to towns and patrols after leaders fall. | Aim for equal rules. Verify that a specific loss changes local options through resources or authority. A changed town alone says little about offscreen simulation. |
+
+## Approaches to evaluate
+
+[Game AI Pro on utility considerations](https://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter13_Choosing_Effective_Utility-Based_Considerations.pdf) informs the short list of reasons for a choice. [SimPy's scheduling explanation](https://simpy.readthedocs.io/en/stable/topical_guides/time_and_scheduling.html) illustrates why simultaneous actions need a defined order. Neither requires adopting a framework.
+
+[Dwarf Fortress](https://bay12games.com/dwarves/features.html) and its [community account of historical figures](https://dwarffortresswiki.org/index.php/Historical_figure) illustrate the tradeoff between extensive world history and individual records. Here, losing an ordinary relative's identity could break a player's story. Test cheaper updates before reducing people to counts.
