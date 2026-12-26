@@ -111,6 +111,21 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Confirmed direction.** Learning combines general capacity (informed by Intelligence) with natural aptitudes for particular disciplines. A generally intelligent person may learn farming slowly yet learn mathematics quickly. Aptitude affects the rate of learning, not necessarily starting proficiency or current skill. Keep aptitude, learned ability, physical suitability, interests and ambitions distinct; a strong worker may be productive without being a fast learner.
 
+**Confirmed scale.** Use open-ended numerical skills with named proficiency tiers. Further improvement takes more practice as proficiency rises. Each additional point also contributes less to raw productivity at high skill. This allows exceptionally long-lived characters to keep learning while land, time, tools and supplies still constrain production.
+
+**Provisional tier boundaries.** The top tier has no numerical ceiling.
+
+| Skill | Proficiency |
+| ---: | --- |
+| 0–9 | Untrained |
+| 10–24 | Novice |
+| 25–39 | Apprentice |
+| 40–59 | Competent |
+| 60–74 | Skilled |
+| 75–89 | Expert |
+| 90–99 | Master |
+| 100+ | Legendary |
+
 **Provisional approach.** Gain relevant skill through actual practice, with learning rate influenced by general capacity, discipline aptitude, applicable attributes, instruction and current proficiency. Progress should not depend on whether a character is player-controlled. Start with the smallest practice-on-completion rule and a compact progress record; defer a general education system. Keep actual learning and observed performance distinct. An employer may infer unusual talent from work results, correctly or incorrectly, but cannot directly inspect another person's aptitude.
 
 **Proposed first test (O2b, not started).** Compare two workers with similar initial farming skill but different aptitudes as they complete comparable shifts. Check that improvement results from the work performed, is visible to the observer, and can affect subsequent output and beliefs without automatically improving trust or generating a farming ambition. Record the cause of meaningful improvement. Consider the effect of unequal access to work when interpreting the results.
