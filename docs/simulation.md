@@ -17,7 +17,20 @@ Start with the third approach. An ambition can change today's priorities before 
 
 **Confirmed.** People begin with aspirations informed by their personality and circumstances. Relationships, accomplishments, setbacks and changing circumstances can reshape what they pursue through experience. The same personality can lead to different lives. This gives generated characters direction from the beginning while allowing their history to matter.
 
-**Open.** How many ambitions a person actively pursues, how often they reconsider them, and how long-term ambitions affect choices alongside immediate needs and obligations. The following observer experiment can begin with a narrow set of aspirations. No specific scoring formula or planning system is confirmed.
+**Confirmed.** One primary ambition provides a person's current main direction. Secondary ambitions can continue alongside it and may become primary as priorities change. This gives a life a recognizable direction while allowing competing interests and changing circumstances.
+
+**Provisional · bounded motivation model.** Adapt the earlier [Brass Standard trait rules](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/playable/bellford-hawkford/docs/characters.md) by giving shared decision factors different weights. Use small reusable definitions and a compact set of salient motivations per person. Treat the categories differently.
+
+| Category | Proposed limit and behavior |
+| --- | --- |
+| Needs | Small shared set of changing conditions, such as hunger, fatigue and safety. All applicable needs exist and their urgency varies. |
+| Values | A small set of personally strong priorities, such as independence, family or wealth. Others can have default importance. Related traits may affect these weights and shared mechanics. |
+| Ambitions | One primary and a few secondary active goals. Each goal has a target or recognizable progress. A dormant or completed goal can remain in history. |
+| Obligations | Real relationships and commitments, such as a debt, shift or dependent. No hard cap that erases existing duties. Consider only those relevant to the decision or due soon. |
+
+A worker may value independence, aim to own land and owe a debt. Hunger, a promised shift and an apprenticeship offer can compete for their time. Track distinct causes and avoid counting a value and the ambition it motivated twice for the same effect. A value influences a choice without forcing the player to act accordingly.
+
+**Open.** Exact limits, which needs and values exist, how ambitions are promoted or reconsidered, how obligations influence actions, and whether traits have independent mechanical effects under player and NPC control. No scoring formula, point-buy system, personality roster or planning system is confirmed. The observer experiment should start with only the factors it needs.
 
 ## One shift
 

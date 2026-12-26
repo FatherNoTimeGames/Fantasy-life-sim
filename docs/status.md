@@ -2,9 +2,9 @@
 
 **Milestone · simulation design.** Phase one is discussion. [Design index](README.md) · [Confirmed direction](vision.md)
 
-**Recent decisions.** Establish autonomous lives before player control. Test those lives through observation. Keep the project independent of the reference campaign. The reasons and boundaries are in the vision. [Ambitions](simulation.md#personal-ambitions) begin with personality and circumstances and can evolve through experience.
+**Recent decisions.** Establish autonomous lives before player control. Test those lives through observation. Keep the project independent of the reference campaign. The reasons and boundaries are in the vision. [Ambitions](simulation.md#personal-ambitions) begin with personality and circumstances and can evolve through experience. One primary ambition and secondary ambitions can change priority.
 
-**Next decision.** Decide how many [ambitions](simulation.md#personal-ambitions) an individual actively pursues and how they compete with immediate needs. Routines with choices at specific decision points remain provisional. Then agree on [the smallest observer test](observer.md) and what would justify expanding it.
+**Next decision.** Review the proposed [bounded motivation model](simulation.md#personal-ambitions), including how values, needs, ambitions and obligations differ and whether separate traits are useful. Routines with choices at specific decision points remain provisional. Then agree on [the smallest observer test](observer.md) and what would justify expanding it.
 
 **Open.** The individual detail preserved at distance and [magic rules](magic.md) need later review. No implementation or release scope is approved.
 
