@@ -8,10 +8,14 @@
 | --- | --- | --- |
 | Fixed routines | The worker always arrives at the farm at dawn. | Cheap and legible. Exceptions multiply when circumstances change. |
 | Reconsider every option constantly | A better wage can redirect someone immediately. | Repeated comparisons and abandoned tasks make intentions hard to read. |
-| **Routines with choices at decision points** | Dawn is for finding work. A worker weighs known offers, commits, then finishes unless something makes the job impossible. | Small enough to explain. We must specify what can interrupt a commitment. |
+| **Routines with choices at decision points** | Dawn is for finding work. A worker weighs known offers, commits, and normally finishes unless a significant change warrants reconsideration. | Small enough to explain. We must specify what can interrupt a commitment. |
 | Plan several steps ahead | A worker saves for training, secures a place, then relocates. | Useful for long ambitions. Forecasts and failed plans add substantial work. Defer until a specific decision needs foresight. |
 
-Start with the third approach. An ambition can change today's priorities before it needs a planner. For example, someone building a cash reserve values a higher wage more when below their target.
+**Confirmed.** Use routines with scheduled decision points, activity completion and significant interruptions. People normally persist with an activity. New information, emergencies, a substantial change in needs or a valuable opportunity can prompt reconsideration. Reconsidering does not automatically cancel a commitment. Breaking a commitment can have consequences such as lost wages and damaged trust, according to its actual terms and effects. This keeps decisions predictable while allowing characters to respond to changing circumstances.
+
+An ambition can change today's priorities before it needs a planner. For example, someone building a cash reserve values a higher wage more when below their target.
+
+**Open.** Decision intervals, interruption thresholds and cancellation rules for different activities. Add multistep planning when a specific prototype requires it.
 
 ## Personal ambitions
 
