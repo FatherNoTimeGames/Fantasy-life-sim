@@ -57,6 +57,16 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 
 
+### Trust toward strangers
+
+**Confirmed.** Everyone has a baseline tendency to believe unfamiliar people. Represent it as one trait with opposing directions. Show only the current descriptor in the trait list, such as Suspicious or Very Trusting. The trait influences how readily a character accepts an unverified claim. [Personal trust](#relationships-over-time) describes the history between two particular people and gains influence as they deal with each other. A suspicious person can trust a longtime friend.
+
+**Provisional scale.** Slightly, ordinary and very apply on each side. From one end to the other, display Very Suspicious, Suspicious, Slightly Suspicious, Neutral, Slightly Trusting, Trusting or Very Trusting. A neutral character has a baseline with no bias in either direction. A skeptical response to an unsupported claim creates no adverse record for the stranger.
+
+### Attributes and skills
+
+**Agreed direction.** Strength, Dexterity, Endurance, Intelligence, Perception and Charisma describe general capabilities. Skills such as farming and persuasion develop through practice. Traits influence how people use their capabilities. O2 needs only the subset relevant to [employment](o2.md#hiring). The full roster and numerical effects remain revisable.
+
 ## Competing motivations
 
 **Confirmed.** Needs, obligations, values and ambitions compete for attention. A person can knowingly neglect a need in pursuit of an ambition or another priority. As an unmet need worsens, its urgency increases and physical consequences accumulate under the same rules for NPCs and the player. This allows sacrifice, obsession and poor judgment without making neglect costless. Physical incapacity constrains feasible actions regardless of motivation.
