@@ -57,6 +57,8 @@ Mara might excel at farming and dislike the work. Rowan might enjoy it while sti
 
 For example, Rowan's preference for working outdoors alone might attract him to both fishing and hunting. He could come to dislike hunting while continuing to enjoy fishing and solitary outdoor work.
 
+**Confirmed development.** Repeated positive or negative experiences can gradually strengthen or weaken an interest. A particularly significant experience can trigger a [revelation](o2.md#revelations) that changes an interest immediately and substantially. Consider what the person found rewarding or distressing. For example, a laborer who dislikes working for a particular farmer may still enjoy farming.
+
 **Open.** Which characteristics to use, how to combine general preferences with personal experience, which experiences change interest, how quickly preferences shift and how strongly they influence decisions. O2a still uses skill as a proxy for interest.
 
 ## Traits
