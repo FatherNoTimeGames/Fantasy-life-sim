@@ -1,22 +1,18 @@
 # Status
 
-**O2 · Generated lives.** [Structural design](o2-structure.md) drafted. [O2 proposal](o2.md) · [Design index](README.md) · [Run O1](../README.md)
+**O2a · Competitive employment implemented; awaiting playtest.** [Run O2a](../README.md#o2a--competitive-hiring-default) · [Build and results](o2a-build.md) · [Design](o2.md) · [Structure](o2-structure.md)
 
-**Confirmed scope.** [O2 starts with four adults](o2.md#scope-decision). Expand incrementally after reviewing the hiring test.
+**Confirmed scope.** Four adults, two owners and two laborers. O1 remains accessible by running its root scene. O2a is now the default project scene.
 
-**Relationship growth.** [Routine interactions](simulation.md#relationships-over-time) have diminishing returns and ceilings. Meaningful events can deepen a bond further.
+**Verified.** 500-seed model comparisons, reversed resident order, economic invariants, conflict resolution, and both O1 regression suites. O2a observer checks pass headlessly. The [economy results](o2a-build.md#labor-and-economy-findings) reveal demand shortages and repeated selection: 159 of 500 seeds have at least one worker without a shift throughout the visible week; 67 in neutral hiring.
 
-**Recent decisions.** [Universal personality spectrums and optional traits](simulation.md#universal-and-optional-traits) are confirmed. Trust toward strangers is the first spectrum. [Applicants can make a case for themselves](o2.md#hiring) and exaggerate existing ability. [Employers can misjudge a shortfall](o2.md#interpreting-a-shortfall).
+**Next task.** Tanner playtests seeds 2, 1783 and 1; review comprehension, vacancy scarcity and access to work before O2b. O2b adds [directional relationship growth](simulation.md#relationships-over-time), [revelations](o2.md#revelations) (including mistaken beliefs and new or revised ambitions), and a specific-memory comparison. Numerical triggers and bonuses remain provisional. O2.5 is the scalability review before connecting settlements.
 
-**Confirmed.** [Mistaken revelations](o2.md#revelations) can change ambitions and decisions.
-
-**Next decision.** Review the [proposed triggers](o2-structure.md#revelation-triggers) before testing them. The personality subset, history length and expansion test remain provisional. Plan O2.5 before connecting settlements.
-
-**O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains the runnable build.
+**O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains runnable through its own scene.
 
 **Decisions.** [Steam Deck and Android tablet workflow](vision.md#engine-and-platforms). [Scheduled decisions](simulation.md#what-makes-a-person-choose), [evolving ambitions](simulation.md#personal-ambitions), [traits](simulation.md#traits) and [competing needs](simulation.md#competing-motivations) remain the design direction. O1 uses a narrow subset.
 
-**Known limits.** The economy is a fixed seven-day experiment. Laborers always take an available shift. The physical tablet and Deck controls and rendered layout still need a device playtest. [Magic](magic.md), distant simulation and release scope remain open.
+**Known limits.** The economy is a fixed seven-day experiment. O2a can decline work but prolonged unemployment is present. O1 laborers always take an available shift. The physical tablet and Deck controls and rendered layout still need a device playtest. [Magic](magic.md), distant simulation and release scope remain open.
 
 ## Audits
 

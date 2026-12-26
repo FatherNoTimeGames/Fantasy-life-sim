@@ -1,6 +1,6 @@
 # Fantasy Life Sim · design index
 
-[Status](status.md) · [Run the observer](../README.md) · [O1 build and checks](o1-build.md)
+[Status](status.md) · [Run the observer](../README.md) · [O1 build and checks](o1-build.md) · [O2a build and checks](o2a-build.md)
 
 - [Vision](vision.md) owns confirmed goals and boundaries.
 - [Simulation](simulation.md) compares decision models and proposes how time, knowledge and distance work.
