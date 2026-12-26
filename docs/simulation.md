@@ -194,7 +194,20 @@ A profession supplies opportunities, requirements and outputs. Reuse the same ch
 
 **Long-term direction.** Give major systems a way to draw on relevant past experiences. A person's history can shape how they see acquaintances, local tradespeople, law officers, governors and rulers, how they interpret misfortune, and which local, continental or worldwide legends they believe. Knowing someone personally and having an opinion about them through reports are distinct. Hearing a legend, believing it and knowing whether it is true are separate questions.
 
-**Proposed approach.** Keep a shared account of what happened and record what each person observed or heard, from whom, and what they concluded when it matters. Preserve disagreement and uncertainty. Allow no opinion when someone has no relevant knowledge. Reuse the resulting beliefs in decisions without awarding the same event an extra bonus. Generate past incidents consistently with the world, including any outstanding obligations.
+**Confirmed direction.** Upbringing, culture, religion and community shape a starting worldview. Their influences can conflict. Personality and personal experience influence which accounts a character accepts, questions or rejects. People raised together can disagree, and a person may have no opinion about a subject they have never encountered.
+
+**Shared model.** Use the same distinctions for personal relationships, public reputations and folklore.
+
+| Layer | What it represents |
+| --- | --- |
+| World history | What actually happened, including consequences and unresolved obligations. |
+| Collective knowledge | Accounts and traditions circulating within a group. These may be true, distorted, fabricated or out of date. |
+| Personal knowledge | What a person observed or heard and, where relevant, the source. |
+| Personal belief | What that person concludes and acts on, including uncertainty and mistaken conclusions. |
+
+Two siblings might grow up hearing that the crown saved their village during a famine. One credits the king. The other remembers who actually brought food to their door and credits the butcher. The same relief effort can shape their choices differently.
+
+**Provisional implementation.** Share common accounts and store individual exposure, significant experiences and departures from group views where needed. Preserve what a person could have learned at the time. Reconsider beliefs when relevant evidence arrives or the person reflects. Use the resulting belief in decisions without awarding the same event an extra bonus. Measure memory and processing costs before expanding the population.
 
 **Deferred beyond O2b.** Large-scale news, politics, folklore and superstition. How beliefs spread, persist and generalize from a particular person to a group or institution remains open.
 
