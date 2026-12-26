@@ -123,9 +123,19 @@ A skilled baker might rarely question a poor first impression of a worker. A mor
 
 **Confirmed core attributes.** Strength, Dexterity, Endurance, Intelligence, Perception, Charisma and Wisdom describe general capabilities. Skills such as farming and persuasion develop through practice. Traits influence how people use their capabilities. O2 needs only the subset relevant to [employment](o2.md#hiring). Numerical effects remain open.
 
+**Confirmed attribute development.** All seven attributes can increase and decrease throughout life. Each has its own causes and rates of change. Use the same three layers for each attribute.
+
+| Layer | Meaning |
+| --- | --- |
+| Base attribute | The person's developed capability, which can change over time. |
+| Temporary modifiers | Effects that end when a condition resolves or an effect expires. |
+| Permanent modifiers | Enduring effects from sources such as permanent innate traits, irreversible injuries or magical changes. |
+
+For example, exhaustion may reduce a blacksmith's effective Strength until rested. A long period away from physical work could gradually reduce base Strength. Keeping these effects separate lets recovery remove the exhaustion penalty without undoing longer-term changes.
+
 **Confirmed Wisdom development.** Wisdom supports judgment, perspective, emotional understanding and applying lessons from experience. It can grow through meaningful life experiences and can also decline, independently of Intelligence. Intelligence helps a person learn and reason about evidence. [Reflectiveness](#reflectiveness) influences how often they reconsider assumptions. A necromancer might understand how to restore someone yet overlook whether that person would welcome the return.
 
-**Open.** Which circumstances increase or decrease Wisdom, how much it can change, whether the other six attributes follow a shared development rule and whether Wisdom affects [memory retention](#personal-ambitions). Attribute development remains deferred.
+**Open.** Which circumstances change each attribute, how quickly those changes occur, how modifiers combine and whether Wisdom affects [memory retention](#personal-ambitions). Attribute development remains deferred.
 
 #### Self-perception
 
