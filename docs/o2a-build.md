@@ -57,4 +57,6 @@ The first test runs 500 seeds with normal hiring, duplicate runs with reversed p
 
 ## Next gate
 
+[O2b.1](o2b1-build.md) has since been implemented. This page preserves the O2a results.
+
 After playtest, review prolonged exclusion and whether a newcomer has a believable opportunity to build evidence. O2b plans include [directional affection, trust and familiarity](simulation.md#relationships-over-time), favors, evolving beliefs about honesty, turning points and ambition changes, and a pre-hire snapshot for a specific-memory counterfactual. The normal O2a evidence and kin weights are useful starting points, not approved final values. O2.5 remains a separate architecture and scaling check before connecting settlements. No engine extensions, combat, magic, movement, persistent saves or final UI style are added here.

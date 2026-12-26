@@ -1,0 +1,71 @@
+# O2b.1 · Individual motivations
+
+**Implemented, awaiting playtest.** [Approved increments](o2-structure.md#o2b-playtest-plan) · [Run the observer](../README.md). Does a person choose differently when their values and interests differ, even with the same offers and capabilities?
+
+## Implemented slice
+
+The new [scene](../o2b1/observer.tscn) uses the shared O2 [hamlet](../o2/hamlet.gd), [hiring](../o2/hiring.gd) and [observer](../o2/observer.gd), with individual motivations enabled. The original [O2a scene](../o2/observer.tscn) disables them and retains its exact rules and default seed outcomes. O1 remains separate.
+
+[Motivation definitions](../o2/motivations.gd) are independent of the observer. Every resident has baseline Family and Security values of 2 on a provisional 0–4 scale, with one generated individual variation. A separate seeded stream generates profiles without rerolling kin, skills, traits or starting resources. Every character can have general preferences for outdoor, indoor, physical and precision work, and activity-specific interests. Unspecified preferences are neutral. Farm activity uses outdoor and physical characteristics. Bakery uses indoor and precision characteristics. Sum the applicable preferences and specific interest, clamped to −3 through +3. Skills are never read when calculating interest.
+
+Workers weigh wages, hunger, savings need weighted by Security, Family value when the owner is related, interest, ambition and rest. The wage multiplier is 1 plus consecutive missed meals (capped at two) plus half the Security value if below the savings goal. Family contributes its full value for a related owner. Employer family preference is 0.75 times their Family value for a relative. A donor with a related recipient also considers their own Family value when sharing food. Other O2a hiring and economy rules remain unchanged. Ambition is still the earlier personality disposition and the goal is still the simple reserve target. Owner Security does not yet change their business reserve or hiring decisions, and owners do not yet choose professions. Profile interests do not yet evolve through experience.
+
+The Person tab shows family and security values, both interests, the contributing activity characteristics and specific interest. The Decision tab shows the actual score, including the savings multiplier and family value, and the separate basis for each interest. The employer's skill estimate remains distinct from the worker's interest. The recorded application contains the factors as they were when the decision was made.
+
+## Duration and controls
+
+Select MotivationObserver in the O2b.1 scene in the Godot Inspector and adjust **History Days** (0–60) and **Observation Days** (1–90) independently. Defaults are two and seven. A day is still six phases. The **Next event** button advances ordinary simulation phases until a contested hiring decision, rejected or replaced offer, gift, missed supper or the end of the run. It pauses and shows the newest journal page. It skips presentation only; all intervening production, decisions and meals still occur. Long runs are diagnostic, given the economy findings below.
+
+## Playtest
+
+On seed 2, day one, Rowan's farming skill is 2 and bakery skill is 3. Both offers are available. His Family value is 2, Security is 3, physical work preference is +2 and his specific farm interest is +1.
+
+| Factor | Farm | Bakery |
+| --- | ---: | ---: |
+| Wage | 6c | 7c |
+| Pay score, ×2.5 | 15 | 17.5 |
+| Family | 2 | 0 |
+| Interest | 3 | 0 |
+| Ambition | 3 | 3 |
+| Rest | −7 | −7 |
+| **Total** | **16** | **13.5** |
+
+He prefers the farm, even though baking pays more and he is more skilled at it. The employer match can still assign him to the bakery if the farmer prefers another available applicant. Inspect the applications before revealing the match.
+
+Seed 1783 day one: Edra dislikes outdoor work, yet financial security and the wage make the farm the preferred option. Bren has enough saved and declines both shifts. Seed 1 is a useful case for seeing a weak family value and a strong aversion to bakery work.
+
+## Verification and economy review
+
+Godot 4.8 headless:
+```sh
+godot --headless -s tests/o2b1.gd
+godot --headless -s tests/o2b1_ui.gd
+godot --headless -s tests/o2a.gd
+godot --headless -s tests/o2a_ui.gd
+godot --headless -s tests/week.gd
+godot --headless -s tests/ui.gd
+```
+
+[Model tests](../tests/o2b1.gd) hold circumstances fixed and change individual motivations, check that changing skills leaves interest and worker scoring unchanged, check employer family weighting, compare generated people before prehistory, verify deterministic runs, balances, assignment counts, configurable prehistory and equivalent significant-event jumps. [UI checks](../tests/o2b1_ui.gd) exercise focus, pointer input, all resident decision/person pages across four seeds, clock equivalence, seed entry and a 30-day event-jump run. No measured label overflow. O1 and O2a regression suites still pass.
+
+500 seeds in each mode. Seven-day runs have 3,500 observed days and 7,000 worker-days. The neutral employer mode uses the same motivations but rotates employer ties.
+
+| Measure | O2a | O2b.1 | Neutral O2b.1 |
+| --- | ---: | ---: | ---: |
+| Days without vacancies | 1,159 | 1,087 | 945 |
+| Days with one / two vacancies | 1,707 / 634 | 1,681 / 732 | 1,707 / 848 |
+| Paid worker-days | 2,893 | 2,943 | 3,204 |
+| Worker-days with no vacancy | 2,318 | 2,174 | 1,890 |
+| Declined all shifts | 257 | 511 | 508 |
+| Willing but lost | 1,532 | 1,372 | 1,398 |
+| Contested vacancies | 2,626 | 2,399 | 2,671 |
+| Rejected/replaced offers | 366 | 423 | 749 |
+| Seeds with both laborers hired | 341 | 348 | 423 |
+| Seeds with a laborer jobless all week | 159 | 152 | 77 |
+| Missed meals including prehistory | 1,739 | 1,751 | 1,590 |
+
+Individual motivations increase voluntary refusals and slightly reduce exclusion, but the overall food and employment problems remain. Neutral rankings still have a sizeable effect on who gains access to shifts. Neutral mode runs from generation and consequent goods and cash diverge.
+
+The 30-day stress test (two prior days, 500 seeds) had 9,202 of 15,000 visible days with zero openings, 7,218 paid shifts out of 30,000 worker-days, and 15,035 missed meals including prehistory out of 64,000 meal opportunities. 134 seeds saw a worker jobless for all 30 days. Long-term demand and access to food are insufficient. The closed economy, fixed prices and reserve targets remain an experimental model. Do not accelerate growth curves to compensate for shortage of work or interpret a lack of progression as low aptitude. Device ergonomics and real rendering still need tablet/Deck playtesting.
+
+**Next gate.** Review the user's O2b.1 playtest and the prolonged scarcity before expanding into O2b.2. Decide whether to adjust economic opportunities in a separate small test or continue with short runs. Dynamics of interest, relationships and individual memories, learning, revelations and full attribute development remain outside this slice. All numerical values are provisional.

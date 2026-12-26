@@ -1,6 +1,7 @@
 extends RefCounted
 ## O2a: independent simulation records, stable IDs, one shift per person.
 const Hiring = preload("hiring.gd")
+const Motivation = preload("motivations.gd")
 const PHASES = ["Dawn", "Applications", "Hiring", "Work", "Market", "Supper"]
 const BREAD = 6
 const GRAIN = 3
@@ -19,7 +20,8 @@ const TEMPLATES = {
 	"bread":"%s bought a loaf from %s for %dc.",
 	"gift":"%s shared a loaf with %s.",
 	"supper":"%s",
-	"end":"Week complete. %d missed meals."
+	"end":"Week complete. %d missed meals.",
+	"run_end":"Run complete. %d missed meals (including prehistory)."
 }
 var people := {}
 var workplaces := {}
@@ -46,6 +48,8 @@ var eaten := 0
 var missed := 0
 var settled := 0
 var neutral_hiring: bool
+var individual_motivations: bool
+var prior_days: int
 var stats := {"vacancies":[0,0,0],"no_offer":0,"declined":0,"lost":0,"paid":0,
 	"contested":0,"fallback":0,"employed_hungry":0,"repeat":0}
 var last_job := {}
@@ -53,10 +57,13 @@ var jobless := {}
 var longest_jobless := {}
 var paid_today := {}
 
-func _init(seed_value: int, neutral := false, visible_days := 7):
+func _init(seed_value: int, neutral := false, visible_days := 7, individualized := false, history_days := 2):
 	rng.seed = seed_value
 	neutral_hiring = neutral
-	last_day = visible_days
+	last_day = maxi(1,visible_days)
+	individual_motivations = individualized
+	prior_days = maxi(0,history_days)
+	day = 1 - prior_days
 	village = ["Alder","Fern","Moss","Willow","Ash"][roll(4)] + ["wick","ford","mere","holt"][roll(3)]
 	workplaces = {
 		FARM:{"id":FARM,"owner":11,"role":"Farm","good":"grain"},
@@ -73,6 +80,8 @@ func _init(seed_value: int, neutral := false, visible_days := 7):
 			"strength":1+roll(4),"charisma":1+roll(4),"persuasion":1+roll(2),
 			"disposition":roll(6)-3,"generosity":roll(6)-3,"honesty":roll(6)-3,"ambition":roll(6)-3,
 			"kin":-1,"intent":"Getting ready"}
+		if individual_motivations:
+			p.motivation = Motivation.generate(seed_value,id)
 		people[id] = p
 		cash_total += p.coins
 		initial_food += p.grain + p.bread
@@ -87,7 +96,7 @@ func roll(high: int) -> int:
 	return rng.randi_range(0,high)
 
 func stamp(d: int) -> String:
-	return "Day %d" % d if d > 0 else "Prior %d" % (d + 2)
+	return "Day %d" % d if d > 0 else "Prior %d" % (d + prior_days)
 
 func note(kind: String, actors: Array, args: Array, facts := {}):
 	events.append({"id":events.size(),"day":day,"phase":phase,"kind":kind,"actors":actors,
@@ -114,7 +123,7 @@ func advance():
 		day += 1
 		commitments.clear()
 		for p in people.values():
-			p.intent = "Week complete" if done() else "Getting ready for work"
+			p.intent = ("Run complete" if individual_motivations else "Week complete") if done() else "Getting ready for work"
 	check_balance()
 
 func post_offers():
@@ -169,7 +178,7 @@ func apply():
 			application[worker][job] = result
 			if result.willing:
 				scores[job] = result.score
-			lines.append("%s %s (%+d vs rest)" % [v.role,"applies" if result.willing else "declines",result.score])
+			lines.append(("%s %s (%+.1f vs rest)" if individual_motivations else "%s %s (%+d vs rest)") % [v.role,"applies" if result.willing else "declines",result.score])
 		preferences[worker] = Hiring.ranked(scores.keys(),scores,day)
 		p.intent = "Seeking work" if not scores.is_empty() else "No accepted applications"
 		note("apply",[worker],[p.name,"; ".join(lines) if not lines.is_empty() else "no vacancies"],{"worker":worker,"options":application[worker].duplicate(true)})
@@ -319,7 +328,10 @@ func supper():
 		if p.bread == 0:
 			for donor_id in OWNERS:
 				var donor: Dictionary = people[donor_id]
-				if donor_id != id and donor.bread > 1 and roll(6) < 2 + donor.generosity + int(donor.kin == id) + mini(2,p.hunger):
+				var family := int(donor.kin == id)
+				if individual_motivations and family:
+					family = roundi(Motivation.value(donor,"Family") / 2.0)
+				if donor_id != id and donor.bread > 1 and roll(6) < 2 + donor.generosity + family + mini(2,p.hunger):
 					donor.bread -= 1
 					p.bread += 1
 					note("gift",[donor_id,id],[donor.name,p.name])
@@ -339,7 +351,20 @@ func supper():
 				stats.employed_hungry += 1
 	note("supper",OWNERS+WORKERS,["Everyone ate." if hungry.is_empty() else "Missed supper: "+", ".join(hungry)])
 	if day == last_day:
-		note("end",[],[missed])
+		note("run_end" if individual_motivations else "end",[],[missed])
+
+# Advance through the same phases; examine only new events.
+func advance_to_significant() -> int:
+	var count := 0
+	while not done():
+		var start := events.size()
+		advance()
+		count += 1
+		for i in range(start,events.size()):
+			var event: Dictionary = events[i]
+			if event.kind in ["gift","end","run_end"] or (event.kind == "hire" and event.facts.ranked.size() > 1) or (event.kind == "proposal" and (not event.facts.accepted or event.facts.prior != -1)) or (event.kind == "supper" and event.args[0] != "Everyone ate."):
+				return count
+	return count
 
 func check_balance():
 	var coins := 0

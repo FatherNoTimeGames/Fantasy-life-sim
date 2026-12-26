@@ -6,7 +6,18 @@ A simulation-first medieval fantasy life sim, currently a four-person employment
 
 Download the repository ZIP from GitHub, extract it in a writable folder such as Documents, then import the root [project.godot](project.godot) in Godot 4.8 Standard. Press Run Project (F5). No plugins or external assets are required. Use landscape orientation.
 
-### O2a · Competitive hiring (default)
+### O2b.1 · Individual motivations (default)
+
+1. Start on seed 2. Follow Rowan and open **Person** to see his values, interests, traits and skills.
+2. **Step** twice. Under **Decision**, compare his reasons for the farm and bakery. His interest in physical work and farming can outweigh a higher wage.
+3. Step again to reveal which employer gets which worker. Continue through the remaining phases or choose **Next event** to jump to a significant journal entry.
+4. Try another seed with **Seed…**. For duration, stop and select MotivationObserver in [o2b1/observer.tscn](o2b1/observer.tscn). Adjust **History Days** and **Observation Days** in the Inspector. The closed economy struggles in long runs.
+
+[O2b.1 implementation and results](docs/o2b1-build.md)
+
+### O2a · Competitive hiring (preserved)
+
+Open [o2/observer.tscn](o2/observer.tscn) and run the current scene (F6). Its motivation toggle is disabled.
 
 1. Start paused on seed 2. Select a resident's card; **Person** shows goals, traits, skills and known work history.
 2. Step once to post openings. Step again to see applications and employer rankings under **Decision**. Select both employers and laborers to predict the match. Use **Next** to see additional detail.

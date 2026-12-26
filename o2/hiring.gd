@@ -1,5 +1,6 @@
 extends RefCounted
 ## Pure decision rules. No scenes, RNG, inventory changes or global NPC scan.
+const Motivation = preload("motivations.gd")
 
 static func strength_bonus(role: String, strength: int) -> int:
 	return int(role == "Farm" and strength >= 4)
@@ -11,6 +12,21 @@ static func claim(worker: Dictionary, role: String) -> int:
 	return mini(4, skill + int(worker.honesty < 0 and pressure + worker.ambition >= 1))
 
 static func worker_score(worker: Dictionary, vacancy: Dictionary) -> Dictionary:
+	if worker.has("motivation"):
+		var security := Motivation.value(worker,"Security")
+		var family_value := Motivation.value(worker,"Family")
+		var hunger := mini(2,worker.hunger)
+		var savings := float(security) * 0.5 if worker.coins < worker.goal else 0.0
+		var urgency := 1.0 + savings + hunger
+		var pay: float = vacancy.wage * urgency
+		var family := family_value if worker.kin == vacancy.owner else 0
+		var interest := Motivation.interest(worker,vacancy.role)
+		var pursuit: int = maxi(0,worker.ambition)
+		var rest: int = 7 + maxi(0,-worker.ambition)
+		return {"pay":pay,"urgency":urgency,"family":family,"interest":interest.score,
+			"pursuit":pursuit,"rest":rest,"score":pay+family+interest.score+pursuit-rest,
+			"security":security,"savings":savings,"hunger":hunger,"family_value":family_value,
+			"interest_detail":interest}
 	var urgency: int = 1 + int(worker.coins < worker.goal) + mini(2, worker.hunger)
 	var pay: int = vacancy.wage * urgency
 	var family := 3 if worker.kin == vacancy.owner else 0
@@ -36,6 +52,8 @@ static func assessment(owner: Dictionary, applicant: Dictionary, vacancy: Dictio
 	var risk_weight: float = 0.6 + 0.3 * int(vacancy.tight) + 0.15 * maxi(0,-owner.disposition)
 	var risk: float = risk_weight / (1 + count)
 	var family := 1.5 if owner.kin == applicant.id else 0.0
+	if owner.has("motivation"):
+		family = 0.75 * Motivation.value(owner,"Family") if owner.kin == applicant.id else 0.0
 	var score := expected * 3.0 - risk + family
 	if neutral:
 		score = 0.0

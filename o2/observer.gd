@@ -1,9 +1,13 @@
 extends "res://observer.gd"
 ## Reuse O1's controls, typography, focus and stepping; never call its simulation logic.
 const HiringModel = preload("hamlet.gd")
+const Motivation = preload("motivations.gd")
 const IDS = [11,12,21,22]
 const JOBS = [101,102]
 @export var neutral_hiring := false
+@export var individual_motivations := false
+@export_range(0, 60) var history_days := 2
+@export_range(1, 90) var observation_days := 7
 var tab := 0
 var detail_page := 0
 var detail_lines: Array[String] = []
@@ -34,7 +38,9 @@ func build():
 		labels["line"+str(i)].autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	button("prev","Previous",Rect2(815,651,162,37),prev_detail)
 	button("next","Next",Rect2(985,651,166,37),next_detail)
-	label("page",Rect2(52,650,740,38),17,MINT)
+	label("page",Rect2(52,650,505 if individual_motivations else 740,38),17,MINT)
+	if individual_motivations:
+		button("event","Next event",Rect2(560,651,245,37),next_event)
 
 func reset():
 	running = false
@@ -42,7 +48,15 @@ func reset():
 	page = 0
 	detail_page = 0
 	tick = 0
-	world = HiringModel.new(current_seed,neutral_hiring)
+	world = HiringModel.new(current_seed,neutral_hiring,observation_days,individual_motivations,history_days)
+	refresh()
+
+func next_event():
+	running = false
+	elapsed = 0
+	tick += world.advance_to_significant()
+	tab = 2
+	detail_page = 0
 	refresh()
 
 func new_seed():
@@ -105,12 +119,14 @@ func descriptor(value: int, negative: String, positive: String) -> String:
 
 func refresh():
 	var w = world
-	labels.title.text = w.village + " · O2a"
-	var date := "Week complete" if w.done() else "Day %d / 7 · %s" % [w.day,w.PHASES[w.phase]]
+	labels.title.text = w.village + (" · O2b.1" if individual_motivations else " · O2a")
+	var date := ("Run complete" if individual_motivations else "Week complete") if w.done() else "Day %d / %d · %s" % [w.day,w.last_day,w.PHASES[w.phase]]
 	labels.date.text = "%s · Seed %d" % [date,current_seed]
 	buttons.speed.text = str(SPEEDS[speed])+"×"
 	buttons.play.text = "Restart & play" if w.done() else ("Pause" if running else "Play")
 	buttons.step.disabled = w.done()
+	if individual_motivations:
+		buttons.event.disabled = w.done()
 	for i in 4:
 		var p: Dictionary = w.people[IDS[i]]
 		cards[i].add_theme_stylebox_override("normal",style(Color("23493f"),MINT) if i == selected else style(PANEL))
@@ -150,7 +166,7 @@ func decision_view():
 		detail_lines.append("Step to see vacancies, then step for applications and employer rankings.")
 		detail_lines.append("Predict the outcome before stepping into hiring. Select any resident to see their viewpoint.")
 		detail_lines.append("Each loaf costs 6c, grain 3c. Work is paid only once, when complete.")
-		detail_lines.append("Journal contains two simulated prior days.")
+		detail_lines.append("Journal contains %d simulated prior days." % w.prior_days)
 		return
 	for job in JOBS:
 		var v: Dictionary = w.vacancies.get(job,{})
@@ -172,7 +188,14 @@ func decision_view():
 			if a.is_empty():
 				continue
 			var role: String = w.workplaces[job].role
-			detail_lines.append("%s: %s · score %+d = pay %d (×%d) + family %d + skill interest %+d + ambition %d − rest %d" %
+			if individual_motivations:
+				detail_lines.append("%s: %s · score %+.1f = pay %.1f + family %d + interest %+d + ambition %d − rest %d" %
+					[role,"willing" if a.willing else "declined",a.score,a.pay,a.family,a.interest,a.pursuit,a.rest])
+				detail_lines.append("Pay ×%.1f = 1 + savings %.1f (security %d/4) + hunger %d. Family value %d/4." %
+					[a.urgency,a.savings,a.security,a.hunger,a.family_value])
+				detail_lines.append("Interest %+d · %s · specific interest %+d" % [a.interest,a.interest_detail.features,a.interest_detail.specific])
+			else:
+				detail_lines.append("%s: %s · score %+d = pay %d (×%d) + family %d + skill interest %+d + ambition %d − rest %d" %
 				[role,"willing" if a.willing else "declined",a.score,a.pay,a.urgency,a.family,a.interest,a.pursuit,a.rest])
 			detail_lines.append("Claimed %s skill %d (actual %d; observer only)." % [role,a.claim,p.skills[role]])
 		var pref: Array = w.preferences.get(id,[])
@@ -193,6 +216,8 @@ func decision_view():
 				detail_lines.append("%s · rank %d · score %.2f = expected %.2f × 3 − uncertainty %.2f + kin %.2f" %
 					[w.people[worker].name,order.find(worker)+1,a.score,a.expected,a.risk,a.family] if not a.neutral else
 					"%s · rank %d · neutral score (rotating tie)" % [w.people[worker].name,order.find(worker)+1])
+				if individual_motivations:
+					detail_lines.append("Family value %d/4 · kin preference %.2f" % [Motivation.value(w.people[id],"Family"),a.family])
 				detail_lines.append("Claim %d · credibility %.0f%% · lifting bonus %d · uncapped estimate %.2f · capacity %d" %
 					[option.claim,a.credibility*100,a.strength,a.estimate,v.capacity])
 				detail_lines.append("%d comparable past shifts%s" % [a.count,
@@ -213,6 +238,11 @@ func person_view():
 	detail_lines.append("%s · %s" % [p.role,p.intent])
 	detail_lines.append("Goal: "+("Save %dc" % p.goal if selected >= 2 else "Keep %d %s in reserve" % [p.goal,"grain" if selected == 0 else "bread"]))
 	detail_lines.append("Family: "+("Sibling of "+w.people[p.kin].name if p.kin != -1 else "No relatives here"))
+	if individual_motivations:
+		detail_lines.append("Values · Family %d/4 · Security %d/4 (2 = ordinary)" % [Motivation.value(p,"Family"),Motivation.value(p,"Security")])
+		for role in ["Farm","Bakery"]:
+			var interest := Motivation.interest(p,role)
+			detail_lines.append("%s interest %s (%+d) · %s · specific %+d" % [role,["Strong aversion","Aversion","Dislikes","Neutral","Likes","Enjoys","Passionate"][interest.score+3],interest.score,interest.features,interest.specific])
 	detail_lines.append("Traits: %s · %s" % [descriptor(p.disposition,"Suspicious","Trusting"),descriptor(p.generosity,"Selfish","Generous")])
 	detail_lines.append("Traits: %s · %s" % [descriptor(p.honesty,"Dishonest","Honest"),descriptor(p.ambition,"Content","Ambitious")])
 	detail_lines.append("Strength %d · Charisma %d · Persuasion %d" % [p.strength,p.charisma,p.persuasion])
