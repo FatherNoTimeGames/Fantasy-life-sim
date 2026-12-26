@@ -69,7 +69,9 @@ For example, an apprentice can work through an uncomfortable evening to save for
 
 **Design direction.** Shared experiences can change how people feel about each other. Personality affects how strongly that relationship influences a particular choice. A family tie can remain intact through estrangement. A favor can be repaid while affection lasts.
 
-**Provisional.** Track each person's view of the other separately. Compare a single overall opinion with two judgments, personal affection and confidence in someone's reliability. A worker can like an employer who rarely keeps a promise. A farmer can trust an applicant to do excellent work while disliking their company. Compare job-specific skill using actual work evidence. Avoid scoring the same shift twice as both competence and reliability.
+**Confirmed for O2.** Track affection and trust separately in each direction. Affection describes how much someone likes another person. Trust describes how strongly they expect that person to honor a commitment. This lets a worker love a sibling while doubting a promise of payment. A sibling's feelings can differ in return. Personality influences how much each judgment matters to a decision. Respect and fear are deferred.
+
+**Provisional.** Evaluate craft skill from work evidence. A poor harvest by itself says little about whether the worker kept their word. Avoid rewarding the same outcome twice. Decide how routine exchanges and exceptional acts change each judgment.
 
 A remembered gift can prompt immediate repayment. Test the relationship again after the obligation ends. Repetition alone should not guarantee ever-increasing preference. Consider diminishing changes for routine exchanges and larger effects for meaningful sacrifices. Record which experiences changed an opinion and distinguish an unknown applicant from an unreliable one.
 
