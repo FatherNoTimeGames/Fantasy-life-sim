@@ -27,7 +27,9 @@ An ambition can change today's priorities before it needs a planner. For example
 
 **Confirmed rare loss.** An old purpose can remain important but temporarily take second place, or cease to matter while still being remembered. More rarely, someone may lose the connection between a pursuit and its original reason, even if they remember the person or event behind it. In exceptional cases that personal memory can also be lost. Preserve the historical cause for the observer. A character can only act on what they currently know or feel.
 
-**Open.** What can erode or revive a memory, whether an emotional impression survives loss of conscious recall, and how to distinguish a genuinely forgotten motive from one that has simply gone unexamined. A change in priorities alone does not establish memory loss.
+**Confirmed emotional memory.** An emotional impression can survive the loss of conscious recall, especially after a deeply meaningful experience. Someone may feel affection on seeing a familiar face without remembering the person’s name or their shared history. A later encounter can prompt partial or complete recollection. The feeling alone gives no factual knowledge of its cause.
+
+**Open.** How elapsed time, aging and individual differences affect each kind of retention, what prompts recollection, and how to distinguish a genuinely forgotten motive from one that has simply gone unexamined. A change in priorities alone does not establish memory loss.
 
 **Provisional · bounded motivation model.** Adapt the earlier [Brass Standard trait rules](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/playable/bellford-hawkford/docs/characters.md) by giving shared decision factors different weights. Use small reusable definitions and a compact set of salient motivations per person. Treat the categories differently.
 
