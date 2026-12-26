@@ -107,6 +107,14 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Agreed direction.** Strength, Dexterity, Endurance, Intelligence, Perception and Charisma describe general capabilities. Skills such as farming and persuasion develop through practice. Traits influence how people use their capabilities. O2 needs only the subset relevant to [employment](o2.md#hiring). The full roster and numerical effects remain revisable.
 
+#### Self-perception
+
+**Confirmed direction.** Keep actual skill and aptitude, a person's self-assessment and each observer's judgment distinct. Someone can begin with an untested hunch, underestimate or overestimate themselves, or never discover a strength or weakness. Most characters rarely stop to evaluate their own ability. They generally know [what they enjoy](#activity-interests) more readily, so interest can guide a choice even when competence is uncertain.
+
+Practice can improve skill without changing self-perception. What people notice about their own output, whether they have a meaningful comparison, and what others choose to tell them all shape the evidence available. A kind employer might privately recognize weak performance but spare the worker criticism. Silence leaves the worker without that feedback. A clear result may still speak for itself. Characters can also experience [mistaken revelations](o2.md#revelations) about themselves.
+
+**Open.** When people reflect, how they interpret praise or criticism, and which circumstances prompt someone to give feedback.
+
 #### Skill progression and aptitude
 
 **Confirmed direction.** Learning combines general capacity (informed by Intelligence) with natural aptitudes for particular disciplines. A generally intelligent person may learn farming slowly yet learn mathematics quickly. Aptitude affects the rate of learning, not necessarily starting proficiency or current skill. Keep aptitude, learned ability, physical suitability, interests and ambitions distinct; a strong worker may be productive without being a fast learner.
