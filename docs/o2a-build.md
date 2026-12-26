@@ -1,6 +1,6 @@
 # O2a · Competitive employment
 
-**Implemented, awaiting playtest.** The question is whether an observer can explain why two employers and two workers agree to a particular set of shifts, including refusals and fallback offers. [Agreed design](o2.md) · [Structure](o2-structure.md) · [Run and compare](../README.md).
+**Implemented, playtest in progress.** The question is whether an observer can explain why two employers and two workers agree to a particular set of shifts, including refusals and fallback offers. [Agreed design](o2.md) · [Structure](o2-structure.md) · [Run and compare](../README.md).
 
 ## Implemented slice
 

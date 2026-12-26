@@ -61,7 +61,7 @@ Count days with zero, one and two vacancies. Separate no offers, declined work, 
 
 ## Build sequence
 
-- **O2a · Hiring (implemented; awaiting playtest).** [Build and findings](o2a-build.md). Keep O1 accessible. Make IDs and assignments independent of list order. Verify competing offers, fallback hiring, refusal, no double payment and identical outcomes across observer focus and speeds.
+- **O2a · Hiring (implemented; playtest in progress).** [Build and findings](o2a-build.md). Keep O1 accessible. Make IDs and assignments independent of list order. Verify competing offers, fallback hiring, refusal, no double payment and identical outcomes across observer focus and speeds.
 - **O2b · Personal history.** Extend the seeded sibling tie and basic O2a firsthand work knowledge with generated biographies, directional affection and trust, richer belief changes and evolving ambitions. Show one contested hire and the comparison above. Include a small [skill progression experiment](simulation.md#skill-progression-and-aptitude) as a proposed addition, subject to O2b design review. Check the [expansion criteria](o2.md#scope-decision) before growing the hamlet.
 - **O2.5 · Scalability review before O3.** Measure ordinary runs without rendering or journal formatting. Compare many small isolated hamlets with a crowded local hiring pool separately. Replicating four-person worlds alone conceals expensive candidate comparisons. Increase population and history length independently. Track time per simulated day, decisions and applications processed, peak memory, history growth and generation time. Include save size and reload time once persistence exists.
 

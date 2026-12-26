@@ -20,4 +20,4 @@
 
 ## Audits
 
-Last full review baseline [46b9d14](https://github.com/FatherNoTimeGames/Fantasy-life-sim/commit/46b9d14d3e02001768586194170fcd3df0e707f8) at the O1 to O2 transition. Count subsequent commits from that revision using Git history. Check affected links and dependencies every commit. Repeat the full audit after 20 commits or at the next major milestone.
+Last full consistency review covered [da3926d](https://github.com/FatherNoTimeGames/Fantasy-life-sim/commit/da3926d2f1798d4d4b03c5f35042997766cf4fd3), 23 commits after 46b9d14. Checked design decisions, milestone status, internal links, Godot dependencies and test coverage. Aligned O2a playtest labels. Count from da3926d using Git history. Review affected links and dependencies every commit and repeat the audit after 20 commits or at the next major milestone.
