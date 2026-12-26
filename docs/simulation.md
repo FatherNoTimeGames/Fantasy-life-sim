@@ -27,10 +27,17 @@ Start with the third approach. An ambition can change today's priorities before 
 | Values | A small set of personally strong priorities, such as independence, family or wealth. Others can have default importance. Related traits may affect these weights and shared mechanics. |
 | Ambitions | One primary and a few secondary active goals. Each goal has a target or recognizable progress. A dormant or completed goal can remain in history. |
 | Obligations | Real relationships and commitments, such as a debt, shift or dependent. No hard cap that erases existing duties. Consider only those relevant to the decision or due soon. |
+| Traits | A compact selection of personal tendencies or characteristics. Influence choices and shared game mechanics. |
 
 A worker may value independence, aim to own land and owe a debt. Hunger, a promised shift and an apprenticeship offer can compete for their time. Track distinct causes and avoid counting a value and the ambition it motivated twice for the same effect. A value influences a choice without forcing the player to act accordingly.
 
-**Open.** Exact limits, which needs and values exist, how ambitions are promoted or reconsidered, how obligations influence actions, and whether traits have independent mechanical effects under player and NPC control. No scoring formula, point-buy system, personality roster or planning system is confirmed. The observer experiment should start with only the factors it needs.
+**Open.** Exact limits, which needs and values exist, how ambitions are promoted or reconsidered, how obligations influence actions, and the number of active traits. No scoring formula, point-buy system, personality roster or planning system is confirmed. The observer experiment should start with only the factors it needs.
+
+## Traits
+
+**Confirmed.** Traits affect both autonomous behavior and underlying gameplay mechanics. Mechanical benefits and drawbacks apply equally under player and NPC control. Traits can change the priorities of an NPC without forcing a player to make the corresponding decision. Values describe what matters to someone, ambitions define what they pursue, and traits describe their tendencies or characteristics. For example, a cautious apprentice may avoid dangerous work and have a relevant mechanical advantage or drawback, regardless of who controls them.
+
+**Open.** Whether traits are fixed, acquired or removed through significant events, gradually strengthened or weakened through experience, or a mixture of these approaches. Specific traits, their mechanical effects, thresholds and creation costs remain open. Record causes for new or changed traits if lifetime trait changes are included. Avoid duplicating effects across traits and values.
 
 ## One shift
 
