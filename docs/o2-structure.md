@@ -42,6 +42,17 @@ For the comparison, restore the pre-hire state and omit one specific piece of ev
 
 **Proposed revelation check.** Compare a sustained change in the worker's observed contribution with a farm-wide yield increase that the worker did not cause. Use evidence available to the farmer. Check that [a change of mind](o2.md#revelations) can affect a later hire without automatically clearing an earlier suspicion. Repeating an already expected result should not create the same turning point again. Evaluate at work settlement using the existing estimate and recent evidence. No extra world scan is needed.
 
+### Revelation triggers
+
+**Provisional.** An event is a discrete outcome already resolved by the simulation, or news of one reaching a character. A shift ending, a promise broken or a trade route closing can all qualify. O2 starts with completed shifts. Later, deliver wider changes through local consequences and reports. Only consider people who learn something relevant to an expectation, relationship, need or goal.
+
+At settlement, compare observed contribution with the range expected before the shift, accounting for known constraints. Without an established expectation, learn a baseline. Keep the last three comparable observations per active work relationship. Test two ways to open a review.
+
+- **Pattern.** At least two of the last three comparable shifts fall outside the expected range in the same direction. Count distinct shifts, even if each has multiple effects.
+- **Decisive evidence.** A single credible observation overturns an assumption behind a judgment or plan. For example, discovering that the oven was broken can explain an earlier shortfall.
+
+Record a revelation only if the person reaches a different consequential conclusion that changes a future decision or ambition. Otherwise retain ordinary learning. Reassess against the revised belief and retire the evidence used for that trigger. Keep its history. The same evidence should not repeatedly grant rewards. Show the observer what was expected, what was learned and what changed. The thresholds are tuning proposals, untested in O2.
+
 ## Economic check
 
 O1 charges six coins for bread. Two workers buying one loaf each need twelve coins per day. One shift pays five to seven. Even two shifts may fall short. Savings, stored loaves and gifts can bridge gaps. These figures are a stress case, not an O2 result.
