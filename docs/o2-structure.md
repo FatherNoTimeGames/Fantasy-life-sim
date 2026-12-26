@@ -34,7 +34,7 @@ For O2 retain the full short journal and compact personal summaries. Keep links 
 
 ## Observer comparison
 
-Start with two days of prehistory and seven visible days as in O1. Allow longer histories in test runs. Pause before a contested hire. Show why the job exists, both applicants' reasons, and what the employer knows about each. Reveal the choice and the strongest alternative. Follow the unsuccessful worker through supper.
+Use the [configurable observation window](#o2b-playtest-plan). Pause before a contested hire. Show why the job exists, both applicants' reasons, and what the employer knows about each. Reveal the choice and the strongest alternative. Follow the unsuccessful worker through supper.
 
 For the comparison, restore the pre-hire state and omit one specific piece of evidence from that employer's assessment only. Recompute affected judgments once. Preserve past transactions, other people's knowledge, applicants' preferences and the starting random state. Match again, then let real consequences diverge. Restoring the original must reproduce the baseline. If suppressing a memory leaves its bonus in the score, the comparison fails.
 
@@ -62,7 +62,23 @@ Count days with zero, one and two vacancies. Separate no offers, declined work, 
 ## Build sequence
 
 - **O2a · Hiring (implemented; playtest in progress).** [Build and findings](o2a-build.md). Keep O1 accessible. Make IDs and assignments independent of list order. Verify competing offers, fallback hiring, refusal, no double payment and identical outcomes across observer focus and speeds.
-- **O2b · Personal history.** Extend the seeded sibling tie and basic O2a firsthand work knowledge with generated biographies, [directional affection, trust and familiarity](simulation.md#relationships-over-time), richer belief changes and evolving ambitions. Show one contested hire and the comparison above. Include a small [skill progression experiment](simulation.md#skill-progression-and-aptitude) as a proposed addition, subject to O2b design review. Check the [expansion criteria](o2.md#scope-decision) before growing the hamlet.
+- **O2b · Personal history.** [Four approved increments](#o2b-playtest-plan). Review each before proceeding and check the [expansion criteria](o2.md#scope-decision) before growing the hamlet.
 - **O2.5 · Scalability review before O3.** Measure ordinary runs without rendering or journal formatting. Compare many small isolated hamlets with a crowded local hiring pool separately. Replicating four-person worlds alone conceals expensive candidate comparisons. Increase population and history length independently. Track time per simulated day, decisions and applications processed, peak memory, history growth and generation time. Include save size and reload time once persistence exists.
 
 Start with a four-person baseline, then try tens, hundreds and thousands as practical. Stop at device limits. Compare sustained tablet and Steam Deck results with the desired simulation speed before setting budgets. If costs grow unexpectedly, identify whether applications, history or scheduling dominates and retest after changing one factor. No population capacity is promised. Distant simulation and continuity remain the later [O4 experiment](observer.md#later-experiments).
+
+
+## O2b playtest plan
+
+**Confirmed scope, implementation on hold.** Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
+
+| Increment | What changes | Playtest question |
+| --- | --- | --- |
+| O2b.1 · Individual motivations | Use personal values, interests, activity characteristics and relevant traits. Replace fixed family bonuses and skill as a proxy for enjoyment. Show reasons in the inspector. Review food and employment access. | With offers and circumstances held fixed, can the observer explain why Rowan's priorities might lead him to choose either job? |
+| O2b.2 · Relationships and memories | Generate meaningful starting experiences. Develop [directional relationships](simulation.md#relationships-over-time), routine ceilings, lasting impressions and repayable favors. Add the [single-memory comparison](#observer-comparison). | Can hiding one memory change a hire and the other worker's supper or next opportunity? |
+| O2b.3 · Learning and perception | Test [numerical skills, tiers, basic aptitude and practice](simulation.md#skill-progression-and-aptitude), self-assessment, employer feedback and reflection. Separate sincere mistakes from exaggeration. | Can Mara improve through work while she and her employer disagree about her ability? |
+| O2b.4 · Revelations and ambitions | Test [patterns and decisive evidence](#revelation-triggers), mistaken conclusions and a few attainable local ambitions. Retain motives as goals emerge, change or exchange priority. | Can experience produce a new ambition that changes a later choice? |
+
+**Duration and controls.** Configure prehistory and observation length independently. Retain two prior days and seven visible days for regression tests. Check wages, food supply and prolonged exclusion before relying on longer runs. Keep learning and relationship rates independent of the observation window. Let the observer advance to the next significant event while all intervening phases still run. Exact event filters and longer presets remain open.
+
+**Boundaries.** Keep dated records, separate historical facts from individual beliefs, and reuse activity descriptions and sparse local relationships. Preserve room for attribute modifiers and distinct identity, memory and capabilities. Defer full attribute development, skill rust, aging, death, detailed childhood, marriage, reproduction, institutions, rumor networks, magic, movement, combat and player control. Run O2.5 after O2b.4 before expanding the population or connecting settlements.
