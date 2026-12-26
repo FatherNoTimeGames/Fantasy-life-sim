@@ -174,7 +174,7 @@ func work():
 	for p in people:
 		p.intent = "Heading to market"
 	var paid = "%s earned %dc at %s." % [w.name,offers[hired],job(hired)] if hired >= 0 else "Both worked alone."
-	note("%s %s harvested %d grain. %s baked %d loaves from %d grain." % [paid,farmer.name,made[0],baker.name,loaves,loaves])
+	note("%s Harvest +%d grain. The oven used %d grain for %d loaves." % [paid,made[0],loaves,loaves])
 
 func trade():
 	var f = people[0]

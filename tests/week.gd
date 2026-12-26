@@ -38,8 +38,20 @@ func _init():
 	var production_notes = 0
 	for entry in reported.journal:
 		assert("Oven used" not in entry)
-		if "Iven baked " in entry and "Fen harvested " in entry:
+		if "The oven used " in entry and "Harvest +" in entry:
 			production_notes += 1
 	assert(production_notes == 9)
-	print("Seed 9702 production journal: named producers on all nine days.")
+	print("Seed 9702 production journal: clear equipment label on all nine days.")
+	var reserve_seed = Model.new(25540)
+	assert(reserve_seed.people[0].name == "Oren")
+	assert(reserve_seed.people[0].grain == 6 and reserve_seed.people[0].goal == 6)
+	reserve_seed.advance()
+	assert(reserve_seed.offers[0] == 0 and reserve_seed.explanations[0] == "Oren passes · reserve met")
+	assert(reserve_seed.offers[1] == 6)
+	while reserve_seed.day == 1:
+		reserve_seed.advance()
+	assert(reserve_seed.people[0].grain == 3)
+	reserve_seed.advance()
+	assert(reserve_seed.offers[0] == 6)
+	print("Seed 25540: reserve met at dawn, employment resumes after grain sale.")
 	quit(int(flips == 0))

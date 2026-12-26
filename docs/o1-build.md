@@ -28,6 +28,8 @@ godot --headless -s tests/ui.gd
 
 ## Playtest · December 26, 2026
 
-Tanner explained Mara's preference for Iven in seed 1783, identifying family loyalty, financial urgency and gratitude. He correctly explained the reversal when her remembered gift was omitted. In fresh seed 9702, he also reported that Edra's choices were understandable. The journal phrase "Oven used" looked like a misspelling of Iven. Production entries now name the farmer and baker directly. The regression check covers all nine production days including prehistory in seed 9702.
+Tanner explained Mara's preference for Iven in seed 1783, identifying family loyalty, financial urgency and gratitude. He correctly explained the reversal when her remembered gift was omitted. In fresh seed 9702, he also reported that Edra's choices were understandable. The journal phrase "Oven used" looked like a misspelling of Iven. Tanner clarified that the equipment should be called the oven. The journal now says "The oven used" to distinguish it from Iven. The regression check covers all nine production days including prehistory in seed 9702.
+
+Tanner noticed Oren did not offer Mara work in seed 25540. Oren starts day one with six grain, equal to his reserve goal. He skips hiring, then sells grain to Nell. At dawn on day two he has three grain and offers six coins for help. The same reserve rule also applies to the bakery. This provides a concrete example of how trade changes tomorrow's employment opportunities.
 
 Choice explanation is supported by this playtest and the earlier automated tests. Review the low incidence of decisive favors as more relationships are introduced. Treat the reason for a fresh seed's decisions as demonstrated; Tanner has not yet described a specific downstream consequence from that seed.
