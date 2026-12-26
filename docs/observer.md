@@ -1,12 +1,12 @@
-# Observer proposal · Who gets the extra pair of hands?
+# O1 · Who gets the extra pair of hands?
 
-**Provisional · O1.** Can an observer explain why a person accepted less pay, see the cost to someone else and predict when that choice would reverse?
+**Confirmed prototype question.** Can an observer explain why a person accepted less pay, see the cost to someone else and predict when that choice would reverse?
 
 ## A week in one hamlet
 
-Three adults live separately. One runs a farm, one runs a bakery and one can work for either. Both owners can work alone. An extra worker can increase one workplace's output per day. The farm produces grain. The bakery buys grain and turns it into bread. Everyone eats. Start with finite stocks and coins, fixed sale prices and two possible wage offers. Allow an owner to share a spare loaf with a hungry neighbor. Skip milling, walking, rent and death.
+**Confirmed scope.** Three adults in a tiny generated hamlet live separately. Use simplified needs, traits, values, ambitions, relationships and obligations. One runs a farm, one runs a bakery and one can work for either. Both owners can work alone. An extra worker can increase one workplace's output per day. The farm produces grain. The bakery buys grain and turns it into bread. Everyone eats. Start with finite stocks and coins, fixed sale prices and two possible wage offers. Allow an owner to share a spare loaf with a hungry neighbor. Skip milling, walking, rent and death.
 
-Use a repeatable seed for initial stocks, skills, personal priorities and one family tie. Generate enough grain and cash for competing offers to be possible. Run two prior days under the same rules, with their history available. No scheduled disaster or required gift.
+**Provisional test setup.** Use a repeatable seed for initial stocks, skills, personal priorities and one family tie. Generate enough grain and cash for competing offers to be possible. Run two prior days under the same rules, with their history available. No scheduled disaster or required gift.
 
 **Illustrative outcome.** Yesterday Iven shared his supper with Mara. Today he can afford two coins for help baking. The farmer offers three. Mara has enough to eat and takes Iven's shift out of gratitude. More bread reaches the counter, but the farmer gathers less grain than with help. Tomorrow Iven may lack the grain to hire her again. If Mara needs three coins for food, her choice may reverse. The names, numbers and outcome are examples.
 
@@ -17,6 +17,8 @@ Use a repeatable seed for initial stocks, skills, personal priorities and one fa
 3. Replay the same starting state. For a controlled comparison, change only the remembered favor at the decision point, keeping physical stocks identical. Label this diagnostic replay separately. Also watch fresh seeds without intervention.
 
 **Expand only if** ordinary unattended runs produce at least two different, traceable chains across several seeds. An observer should explain a choice and a consequence for someone else, then predict a reversal before a controlled replay. The same seed must agree across speeds and observer selections. Account for each coin, meal, batch and shift. Flag deadlocks, permanent hunger, repeated identical days or a choice always won by one factor. If only the prepared comparison is interesting, revise O1.
+
+**Confirmed exclusions for O1.** Physical character movement, reproduction and aging, complex crafting, kingdoms and warfare, magic, and playable character control. Observe through a simple interface.
 
 ## Later experiments
 
