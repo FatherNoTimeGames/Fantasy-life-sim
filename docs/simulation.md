@@ -13,6 +13,12 @@
 
 Start with the third approach. An ambition can change today's priorities before it needs a planner. For example, someone building a cash reserve values a higher wage more when below their target.
 
+## Personal ambitions
+
+**Confirmed.** People begin with aspirations informed by their personality and circumstances. Relationships, accomplishments, setbacks and changing circumstances can reshape what they pursue through experience. The same personality can lead to different lives. This gives generated characters direction from the beginning while allowing their history to matter.
+
+**Open.** How many ambitions a person actively pursues, how often they reconsider them, and how long-term ambitions affect choices alongside immediate needs and obligations. The following observer experiment can begin with a narrow set of aspirations. No specific scoring formula or planning system is confirmed.
+
 ## One shift
 
 1. **Finish due work.** Apply each completed action once. Advance in coarse time blocks initially. Speed controls how fast the observer sees blocks, leaving their order intact.
