@@ -126,7 +126,9 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 | 90–99 | Master |
 | 100+ | Legendary |
 
-**Provisional approach.** Gain relevant skill through actual practice, with learning rate influenced by general capacity, discipline aptitude, applicable attributes, instruction and current proficiency. Progress should not depend on whether a character is player-controlled. Start with the smallest practice-on-completion rule and a compact progress record; defer a general education system. Keep actual learning and observed performance distinct. An employer may infer unusual talent from work results, correctly or incorrectly, but cannot directly inspect another person's aptitude.
+**Confirmed practice model.** Routine work continues to build skill, with diminishing gains as the task becomes familiar. Challenging or unfamiliar work can accelerate learning. How much someone learns from a failure depends on what they understand about its cause. A farmer who discovers why a crop failed may learn more than from another routine harvest. A poor yield alone earns no automatic bonus.
+
+**Provisional approach.** Consider applicable attributes, instruction and current proficiency alongside general learning capacity and discipline aptitude. Progress should not depend on whether a character is player-controlled. Start with the smallest practice-on-completion rule and a compact progress record; defer a general education system. Keep actual learning and observed performance distinct. An employer may infer unusual talent from work results, correctly or incorrectly, but cannot directly inspect another person's aptitude.
 
 **Proposed first test (O2b, not started).** Compare two workers with similar initial farming skill but different aptitudes as they complete comparable shifts. Check that improvement results from the work performed, is visible to the observer, and can affect subsequent output and beliefs without automatically improving trust or generating a farming ambition. Record the cause of meaningful improvement. Consider the effect of unequal access to work when interpreting the results.
 
