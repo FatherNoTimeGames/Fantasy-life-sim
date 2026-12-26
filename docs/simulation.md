@@ -168,6 +168,8 @@ For example, an apprentice can work through an uncomfortable evening to save for
 
 ## Relationships over time
 
+**Confirmed starting relationships.** Generate plausible existing ties with a small number of meaningful past experiences that explain individual attitudes. Then let simulated history and ordinary play develop them further. Kinship can coexist with estrangement. The same incident can leave two siblings with different memories and judgments. This gives a relationship an understandable past without simulating an entire childhood.
+
 **Design direction.** Shared experiences can change how people feel about each other. Personality affects how strongly that relationship influences a particular choice. A family tie can remain intact through estrangement. A favor can be repaid while affection lasts.
 
 **Confirmed for O2.** Track affection and trust separately in each direction. Affection describes how much someone likes another person. Trust describes how strongly they expect that person to honor a commitment. This lets a worker love a sibling while doubting a promise of payment. A sibling's feelings can differ in return. Personality influences how much each judgment matters to a decision. Respect and fear are deferred.
@@ -187,6 +189,14 @@ A remembered gift can prompt immediate repayment. Test the relationship again af
 5. **Remember.** A gift changes inventory and creates a memory for the recipient. Record who saw the exchange. A future choice can cite that memory. The observer may inspect both the exchange and the recipient's perspective. A later player gets that person's perspective only.
 
 A profession supplies opportunities, requirements and outputs. Reuse the same checks for an owner's own labor, hired labor and eventual player input. Personal work consumes time and creates goods. It generates no extra wage from nowhere.
+
+## Experience and worldview
+
+**Long-term direction.** Give major systems a way to draw on relevant past experiences. A person's history can shape how they see acquaintances, local tradespeople, law officers, governors and rulers, how they interpret misfortune, and which local, continental or worldwide legends they believe. Knowing someone personally and having an opinion about them through reports are distinct. Hearing a legend, believing it and knowing whether it is true are separate questions.
+
+**Proposed approach.** Keep a shared account of what happened and record what each person observed or heard, from whom, and what they concluded when it matters. Preserve disagreement and uncertainty. Allow no opinion when someone has no relevant knowledge. Reuse the resulting beliefs in decisions without awarding the same event an extra bonus. Generate past incidents consistently with the world, including any outstanding obligations.
+
+**Deferred beyond O2b.** Large-scale news, politics, folklore and superstition. How beliefs spread, persist and generalize from a particular person to a group or institution remains open.
 
 ## Growing beyond one place
 
