@@ -1,6 +1,6 @@
 # Status
 
-**O2 · Generated lives.** Design in progress. [O2 proposal](o2.md) · [Design index](README.md) · [Run O1](../README.md)
+**O2 · Generated lives.** [Structural design](o2-structure.md) drafted. [O2 proposal](o2.md) · [Design index](README.md) · [Run O1](../README.md)
 
 **Confirmed scope.** [O2 starts with four adults](o2.md#scope-decision). Expand incrementally after reviewing the hiring test.
 
@@ -8,7 +8,7 @@
 
 **Recent decisions.** [Universal personality spectrums and optional traits](simulation.md#universal-and-optional-traits) are confirmed. Trust toward strangers is the first spectrum. [Applicants can make a case for themselves](o2.md#hiring) and exaggerate existing ability. Strength matters where it affects the work.
 
-**Next decision.** Choose which universal traits O2 needs for hiring. How employers interpret a disappointing shift remains open. The expansion test remains provisional.
+**Next decision.** When work falls short of a claim, what evidence should affect trust? The [O2 personality subset](o2-structure.md#what-a-person-remembers), history length and expansion test remain provisional. Review [hiring and history](o2-structure.md#build-sequence) before implementation. Plan O2.5 before connecting settlements.
 
 **O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains the runnable build.
 

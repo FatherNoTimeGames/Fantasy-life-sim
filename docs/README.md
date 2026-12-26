@@ -5,7 +5,7 @@
 - [Vision](vision.md) owns confirmed goals and boundaries.
 - [Simulation](simulation.md) compares decision models and proposes how time, knowledge and distance work.
 - [Observer](observer.md) records O1 and the later experiments.
-- [O2](o2.md) proposes the next test of personal history and hiring.
+- [O2](o2.md) proposes the next test of personal history and hiring. [Simulation structure and O2.5](o2-structure.md) cover the staged build and scaling checks.
 - [Magic](magic.md) explores restoration, bonds, lichdom and other disciplines.
 - [References](references.md) records research and what transfers.
 

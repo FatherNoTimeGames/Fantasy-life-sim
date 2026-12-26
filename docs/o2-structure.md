@@ -1,0 +1,53 @@
+# O2 · Simulation structure
+
+**Design direction.** Keep [the four-person hiring test](o2.md) small enough to explain. Limit decisions to relevant events and known opportunities, keep relationships sparse, retain meaningful memories, and measure costs before connecting settlements. The following implementation choices are provisional. [O1](o1-build.md) remains playable.
+
+## What changes from O1
+
+| Current shortcut | O2 replacement | Why it matters |
+| --- | --- | --- |
+| The third person is always the worker | Stable person and workplace IDs. Store occupation and shift assignment separately. | The same hiring rules can serve both workers. Reordering a list cannot change who someone is. |
+| One employer index represents a favor | Record each known person's affection, trust evidence and outstanding favor in the observer's own relationship records. Create entries only on meaningful contact or generated ties. | Strangers need no preallocated records. Unknown reliability stays distinct from distrust. |
+| One winning job for one worker | Local vacancies, willing applicants and one confirmed assignment per person per shift. | An employer gains a choice and a worker can decline. |
+| Insert formatted prose at the front of one history list | Append dated facts with participant IDs, quantities and a cause. Format visible entries on demand. | The same event can explain both a vacancy and a personal memory without copying prose into every biography. |
+| Replay everything from the seed | Keep seed replay as a check. For an interactive comparison, keep one temporary snapshot before the contested decision. | Comparing two hires should eventually cost one decision and its consequences, independent of world age. |
+
+Keep simulation records independent of Godot scenes. Use plain GDScript and the existing observer controls. Start with the existing phases and local lists. Defer a global scheduler, native extensions, threading and distant population models until measurements justify them.
+
+## One day
+
+1. **Post.** Each owner checks supplies, capacity and funds. Explain an opening or a refusal with its cause, such as yesterday's grain sale.
+2. **Apply.** Each worker considers only known local vacancies and ranks acceptable jobs. Keep their stated ability separate from actual skill. Record willingness before matching.
+3. **Choose.** Employers rank willing candidates using [their own evidence](o2.md#hiring). Both can offer the same worker a shift. The worker keeps the preferred offer. The rejected employer tries the next available candidate. Use stable rotating priority for equal scores. Each employer proposes to each applicant at most once.
+4. **Commit and settle.** Reserve the agreed wage, time, inputs and workplace capacity together. Release failed reservations. Only completed work transfers wages and creates output. Record personal contribution separately from limits such as an empty grain bin.
+5. **Trade and eat.** Settle purchases, voluntary gifts and meals. Track missed meals by person. Let changed stocks and experiences affect the next opening.
+
+A significant interruption wakes only those affected. For the first test, reconsider if an offer becomes infeasible before commitment. Defer emergencies and mid-shift cancellation. No routine decision runs every rendered frame.
+
+## What a person remembers
+
+Keep actual outcomes, individual knowledge and observer explanations distinct. An employer who saw a worker finish a shift can update reliability. Observable work informs skill estimates. A single bad yield may reflect limited supplies. The employer cannot read hidden intent, private hunger or an applicant’s true skill from the world record.
+
+For O2 retain the full short journal and compact personal summaries. Keep links to the event behind each significant change. Later, summarize routine repetitions while retaining unresolved promises, consequential changes and facts needed to explain them. Test compaction before discarding evidence.
+
+**Proposed O2 personality subset.** Use Suspicious–Trusting for initial credibility, Selfish–Generous for sharing, Dishonest–Honest for exaggeration and Content–Ambitious for willingness to pursue a better opportunity. Keep actual goals separate from the intensity of pursuit. Hold the other suggested spectrums until there is a decision to test. Avoid a second reward for the same family tie, strength, claim or work record.
+
+## Observer comparison
+
+Start with two days of prehistory and seven visible days as in O1. Allow longer histories in test runs. Pause before a contested hire. Show why the job exists, both applicants' reasons, and what the employer knows about each. Reveal the choice and the strongest alternative. Follow the unsuccessful worker through supper.
+
+For the comparison, restore the pre-hire state and omit one specific piece of evidence from that employer's assessment only. Recompute affected judgments once. Preserve past transactions, other people's knowledge, applicants' preferences and the starting random state. Match again, then let real consequences diverge. Restoring the original must reproduce the baseline. If suppressing a memory leaves its bonus in the score, the comparison fails.
+
+## Economic check
+
+O1 charges six coins for bread. Two workers buying one loaf each need twelve coins per day. One shift pays five to seven. Even two shifts may fall short. Savings, stored loaves and gifts can bridge gaps. These figures are a stress case, not an O2 result.
+
+Count days with zero, one and two vacancies. Separate no offers, declined work, lost contests and missed meals despite employment. Record repeat hires, longest unemployment and hunger by person. Compare the same seeds with a neutral hiring preference to distinguish favoritism from insufficient demand. Check coins, grain, bread, capacity and time after every settlement.
+
+## Build sequence
+
+- **O2a · Hiring.** Keep O1 accessible. Make IDs and assignments independent of list order. Verify competing offers, fallback hiring, refusal, no double payment and identical outcomes across observer focus and speeds.
+- **O2b · Personal history.** Add generated ties, knowledge and relationship changes. Show one contested hire and the comparison above. Check the [expansion criteria](o2.md#scope-decision) before growing the hamlet.
+- **O2.5 · Scalability review before O3.** Measure ordinary runs without rendering or journal formatting. Compare many small isolated hamlets with a crowded local hiring pool separately. Replicating four-person worlds alone conceals expensive candidate comparisons. Increase population and history length independently. Track time per simulated day, decisions and applications processed, peak memory, history growth and generation time. Include save size and reload time once persistence exists.
+
+Start with a four-person baseline, then try tens, hundreds and thousands as practical. Stop at device limits. Compare sustained tablet and Steam Deck results with the desired simulation speed before setting budgets. If costs grow unexpectedly, identify whether applications, history or scheduling dominates and retest after changing one factor. No population capacity is promised. Distant simulation and continuity remain the later [O4 experiment](observer.md#later-experiments).
