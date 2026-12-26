@@ -4,7 +4,9 @@
 
 **Confirmed scope.** [O2 starts with four adults](o2.md#scope-decision). Expand incrementally after reviewing the hiring test.
 
-**Next decision.** [Affection and trust](simulation.md#relationships-over-time) are confirmed for O2. Decide how routine work and significant acts change each over time. Hiring rules and the expansion test remain provisional.
+**Relationship growth.** [Routine interactions](simulation.md#relationships-over-time) have diminishing returns and ceilings. Meaningful events can deepen a bond further.
+
+**Next decision.** Decide how an employer treats a first-time applicant when another candidate has a work history. Hiring rules and the expansion test remain provisional.
 
 **O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains the runnable build.
 
