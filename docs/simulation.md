@@ -55,7 +55,11 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Open.** Which traits are permanent, whether a permanent trait can vary in intensity, whether some traits are binary, specific mechanical effects, development probabilities and thresholds, and creation costs. Avoid duplicating effects across traits and values. Any random development should be reproducible from the same simulation state and seed.
 
+### Universal and optional traits
 
+**Confirmed.** Every character has a position on a small set of personality spectrums. Each spectrum represents opposing tendencies with one current descriptor. Optional traits describe distinctive characteristics that only some people possess. This gives everyone a common basis for decisions while preserving individual differences. Whether a trait can change during life is a separate question from whether everyone has it.
+
+**Open.** [Trust toward strangers](#trust-toward-strangers) is the first confirmed spectrum. Additional pairs, optional traits and the display of neutral positions remain open. For O2, evaluate each proposed spectrum against a concrete hiring or work decision.
 
 ### Trust toward strangers
 

@@ -6,9 +6,9 @@
 
 **Relationship growth.** [Routine interactions](simulation.md#relationships-over-time) have diminishing returns and ceilings. Meaningful events can deepen a bond further.
 
-**Recent decisions.** Everyone has a [trust trait](simulation.md#trust-toward-strangers). [Applicants can make a case for themselves](o2.md#hiring) and exaggerate existing ability. Strength matters where it affects the work.
+**Recent decisions.** [Universal personality spectrums and optional traits](simulation.md#universal-and-optional-traits) are confirmed. Trust toward strangers is the first spectrum. [Applicants can make a case for themselves](o2.md#hiring) and exaggerate existing ability. Strength matters where it affects the work.
 
-**Next decision.** Decide how employers distinguish an overstated claim from an ordinary disappointing shift. The expansion test remains provisional.
+**Next decision.** Choose which universal traits O2 needs for hiring. How employers interpret a disappointing shift remains open. The expansion test remains provisional.
 
 **O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains the runnable build.
 
