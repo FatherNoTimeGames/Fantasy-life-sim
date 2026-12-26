@@ -51,9 +51,11 @@ Rowan might care deeply about family yet lose trust in Tobin after a broken prom
 
 **Confirmed direction.** Characters can object to an action on moral grounds even when it would serve their interests, nobody would find out and no external penalty could follow. Most people should already resist seriously harming others. This gives ordinary cooperation a foundation even in a settlement without formal enforcement. Law and religion can further shape shared norms and behavior.
 
-**Provisional population balance.** Concentrate starting dispositions around ordinary to humane, with both extremes exceptionally rare. Weak restraint alone supplies no motive to harm anyone. Check how often people actually choose harmful actions over time as well as how often extreme dispositions appear at generation.
+**Confirmed approach.** Compassion is a universal personality spectrum describing how strongly someone cares about the suffering of others. Moral choices emerge from traits, values, experiences and beliefs. There is no overall good-to-evil score. A compassionate person may lie to protect someone. Low compassion alone implies neither enjoyment of suffering nor a desire to cause it.
 
-**Open.** Whether to represent this through one general spectrum or several specific concerns, the labels and distribution, and how experience and institutions shape conscience. No implementation milestone is assigned.
+**Provisional population balance.** Concentrate starting dispositions around ordinary to humane, with both extremes exceptionally rare. Check how often people actually choose harmful actions over time as well as how often extreme dispositions appear at generation.
+
+**Open.** Spectrum labels, population weights and how experience and institutions shape conscience. No implementation milestone is assigned.
 
 ## Activity interests
 
@@ -91,7 +93,9 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Confirmed.** Every character has a position on a small set of personality spectrums. Each spectrum represents opposing tendencies with one current descriptor. Optional traits describe distinctive characteristics that only some people possess. This gives everyone a common basis for decisions while preserving individual differences. Whether a trait can change during life is a separate question from whether everyone has it.
 
-**Open.** [Trust toward strangers](#trust-toward-strangers) is the first confirmed spectrum. Additional pairs, optional traits and the display of neutral positions remain open. For O2, evaluate each proposed spectrum against a concrete hiring or work decision.
+**Confirmed.** [Trust toward strangers](#trust-toward-strangers) and [compassion](#personal-conscience) are universal spectrums.
+
+**Open.** Additional pairs, optional traits and the display of neutral positions remain open. For O2, evaluate each proposed spectrum against a concrete hiring or work decision.
 
 ### Trust toward strangers
 
