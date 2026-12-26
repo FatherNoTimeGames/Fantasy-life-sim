@@ -128,11 +128,15 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Confirmed practice model.** Routine work continues to build skill, with diminishing gains as the task becomes familiar. Challenging or unfamiliar work can accelerate learning. How much someone learns from a failure depends on what they understand about its cause. A farmer who discovers why a crop failed may learn more than from another routine harvest. A poor yield alone earns no automatic bonus.
 
+**Confirmed rust and relearning.** Long periods without practice can reduce practical proficiency while leaving much of the character’s knowledge intact. Retain each skill’s highest achieved proficiency. When practice resumes, the character regains lost proficiency faster up to that previous peak. Further progress follows the usual learning rules.
+
+**Provisional calculation.** Derive rust from elapsed time since practice when proficiency matters. Reading the inspector must leave the last practice date and simulation outcomes unchanged. This avoids updating every unused skill every day.
+
 **Provisional approach.** Consider applicable attributes, instruction and current proficiency alongside general learning capacity and discipline aptitude. Progress should not depend on whether a character is player-controlled. Start with the smallest practice-on-completion rule and a compact progress record; defer a general education system. Keep actual learning and observed performance distinct. An employer may infer unusual talent from work results, correctly or incorrectly, but cannot directly inspect another person's aptitude.
 
 **Proposed first test (O2b, not started).** Compare two workers with similar initial farming skill but different aptitudes as they complete comparable shifts. Check that improvement results from the work performed, is visible to the observer, and can affect subsequent output and beliefs without automatically improving trust or generating a farming ambition. Record the cause of meaningful improvement. Consider the effect of unequal access to work when interpreting the results.
 
-**Open.** Aptitude taxonomy and representation, attribute weights, progression curves and thresholds, teaching, decay and how to display progress. Attribute development, aging and advanced trait progression remain later work.
+**Open.** Aptitude taxonomy and representation, attribute weights, progression curves and thresholds, teaching, how soon rust begins, how far proficiency can fall, recovery rates and how to display progress. Attribute development, aging and advanced trait progression remain later work.
 
 ## Competing motivations
 
