@@ -1,6 +1,6 @@
 # O2b.1 · Individual motivations
 
-**Implemented, awaiting playtest.** [Approved increments](o2-structure.md#o2b-playtest-plan) · [Run the observer](../README.md). Does a person choose differently when their values and interests differ, even with the same offers and capabilities?
+**Implemented and playtested.** [Approved increments](o2-structure.md#o2b-playtest-plan) · [Run the observer](../README.md). Does a person choose differently when their values and interests differ, even with the same offers and capabilities?
 
 ## Implemented slice
 
@@ -69,3 +69,12 @@ Individual motivations increase voluntary refusals and slightly reduce exclusion
 The 30-day stress test (two prior days, 500 seeds) had 9,202 of 15,000 visible days with zero openings, 7,218 paid shifts out of 30,000 worker-days, and 15,035 missed meals including prehistory out of 64,000 meal opportunities. 134 seeds saw a worker jobless for all 30 days. Long-term demand and access to food are insufficient. The closed economy, fixed prices and reserve targets remain an experimental model. Do not accelerate growth curves to compensate for shortage of work or interpret a lack of progression as low aptitude. Device ergonomics and real rendering still need tablet/Deck playtesting.
 
 **Next gate.** Review the user's O2b.1 playtest and the prolonged scarcity before expanding into O2b.2. Decide whether to adjust economic opportunities in a separate small test or continue with short runs. Dynamics of interest, relationships and individual memories, learning, revelations and full attribute development remain outside this slice. All numerical values are provisional.
+
+
+## Playtest follow-up — Character sheet
+
+Tanner reports that O2b.1 otherwise looks good. **Confirmed for the next UI pass.** Replace the Person tab's paginated list with a compact tabletop RPG-style character sheet, using columns and clear sections. Aim for a single screen with all currently available character information, including identity, current intent, goals, family, needs, inventory, values, traits, attributes, skills, interests and known employment evidence. Use approximately 10-point text throughout the observer as requested, translating that to Godot font sizing and checking the result on the tablet and Steam Deck. Keep touch and controller targets usable even with smaller text.
+
+Every trait must show its category, including neutral traits (for example, Trust toward strangers: Neutral). Group general activity preferences separately from specific activity interests and the resulting overall appeal. Omit zero-valued score contributions, while retaining neutral trait categories and neutral overall interests. Missing information must remain distinguishable from a zero, neutral or unknown judgment. Show the factors behind decisions without changing any scores. Do not invent unavailable fields or hide existing information to fit the page. If the sheet grows beyond a screen in later increments, allow inspection without losing information. Visual styling is provisional.
+
+The current motivation formula remains unchanged in this UI pass. See [implemented slice](#implemented-slice). The wider economic review and O2b.2 remain separate tasks.
