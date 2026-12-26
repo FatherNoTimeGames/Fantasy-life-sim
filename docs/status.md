@@ -1,10 +1,12 @@
 # Status
 
-**O2a · Competitive employment implemented; awaiting playtest.** [Run O2a](../README.md#o2a--competitive-hiring-default) · [Build and results](o2a-build.md) · [Design](o2.md) · [Structure](o2-structure.md)
+**O2a · Competitive employment implemented, playtest in progress.** [Run O2a](../README.md#o2a--competitive-hiring-default) · [Build and results](o2a-build.md) · [Design](o2.md) · [Structure](o2-structure.md)
 
 **Confirmed scope.** Four adults, two owners and two laborers. O1 remains accessible by running its root scene. O2a is now the default project scene.
 
 **Verified.** 500-seed model comparisons, reversed resident order, economic invariants, conflict resolution, and both O1 regression suites. O2a observer checks pass headlessly. The [economy results](o2a-build.md#labor-and-economy-findings) reveal demand shortages and repeated selection: 159 of 500 seeds have at least one worker without a shift throughout the visible week; 67 in neutral hiring.
+
+**Design update.** [Personal values](simulation.md#personal-values) can evolve more slowly than relationships. How interests develop independently of skills remains open.
 
 **Next task.** Continue O2a playtesting; O2b is explicitly on hold until authorized. Review comprehension, vacancy scarcity and access to work first. The [hybrid learning aptitude direction](simulation.md#skill-progression-and-aptitude) is confirmed; a small progression experiment is proposed for O2b. O2b adds [directional relationship growth](simulation.md#relationships-over-time), [revelations](o2.md#revelations) (including mistaken beliefs and new or revised ambitions), and a specific-memory comparison. Numerical triggers and bonuses remain provisional. O2.5 is the scalability review before connecting settlements.
 

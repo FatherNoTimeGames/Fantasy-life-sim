@@ -28,7 +28,7 @@ An ambition can change today's priorities before it needs a planner. For example
 | Category | Proposed limit and behavior |
 | --- | --- |
 | Needs | Small shared set of changing conditions, such as hunger, fatigue and safety. All applicable needs exist and their urgency varies. |
-| Values | A small set of personally strong priorities, such as independence, family or wealth. Others can have default importance. Related traits may affect these weights and shared mechanics. |
+| [Values](#personal-values) | Shared baseline priorities with a small set of individual differences. |
 | Ambitions | One primary and a few secondary active goals. Each goal has a target or recognizable progress. A dormant or completed goal can remain in history. |
 | Obligations | Real relationships and commitments, such as a debt, shift or dependent. No hard cap that erases existing duties. Consider only those relevant to the decision or due soon. |
 | Traits | A compact selection of personal tendencies or characteristics. Influence choices and shared game mechanics. |
@@ -36,6 +36,16 @@ An ambition can change today's priorities before it needs a planner. For example
 A worker may value independence, aim to own land and owe a debt. Hunger, a promised shift and an apprenticeship offer can compete for their time. Track distinct causes and avoid counting a value and the ambition it motivated twice for the same effect. A value influences a choice without forcing the player to act accordingly.
 
 **Open.** Exact limits, which needs and values exist, how ambitions are promoted or reconsidered, how obligations influence actions, and the number of active traits. No scoring formula, point-buy system, personality roster or planning system is confirmed. The observer experiment should start with only the factors it needs.
+
+## Personal values
+
+**Confirmed direction.** Everyone has baseline priorities. A small set of unusually strong or weak values distinguishes each person. Significant experiences can reshape those priorities substantially over a lifetime, generally more slowly than relationships change. This gives characters continuity while allowing their lives to change what matters to them.
+
+Rowan might care deeply about family yet lose trust in Tobin after a broken promise. His willingness to work for Tobin could change immediately while his broader commitment to family endures. A sibling tie alone tells us little about how heavily Rowan weighs it.
+
+**Provisional inspector.** Highlight unusually strong and weak values on the person profile. Show any value that materially influenced a decision in its explanation, including a baseline value.
+
+**Open.** Value categories, limits, starting weights and what experiences can change them. The [O2a hiring rules](o2a-build.md#implemented-slice) still give every worker the same family preference.
 
 ## Traits
 
