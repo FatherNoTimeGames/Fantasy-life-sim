@@ -73,7 +73,7 @@ For example, an apprentice can work through an uncomfortable evening to save for
 
 **Confirmed growth.** Repeated routine interactions give diminishing gains to affection and trust until they reach a ceiling for that kind of interaction. Meaningful experiences can take a relationship further. Ordinary trade can build familiarity and confidence without making every regular customer a close friend. A routine exchange leaves a stronger existing bond intact.
 
-**Provisional.** Evaluate craft skill from work evidence. A poor harvest by itself says little about whether the worker kept their word. Avoid rewarding the same outcome twice.
+See [O2 hiring](o2.md#hiring) for how employers estimate craft skill. A poor harvest by itself says little about whether the worker kept their word. Avoid rewarding the same outcome twice.
 
 A remembered gift can prompt immediate repayment. Test the relationship again after the obligation ends. The exact gains, ceilings and criteria for a meaningful experience remain open. Record which experiences changed an opinion and distinguish an unknown applicant from an unreliable one.
 
