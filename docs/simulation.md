@@ -172,7 +172,11 @@ For example, an apprentice can work through an uncomfortable evening to save for
 
 **Design direction.** Shared experiences can change how people feel about each other. Personality affects how strongly that relationship influences a particular choice. A family tie can remain intact through estrangement. A favor can be repaid while affection lasts.
 
-**Confirmed for O2.** Track affection and trust separately in each direction. Affection describes how much someone likes another person. Trust describes how strongly they expect that person to honor a commitment. This lets a worker love a sibling while doubting a promise of payment. A sibling's feelings can differ in return. Personality influences how much each judgment matters to a decision. Respect and fear are deferred.
+**Confirmed for O2b.** Track affection, trust and familiarity separately in each direction. Affection describes how much someone likes another person. Trust describes how strongly they expect that person to honor a commitment. This lets a worker love a sibling while doubting a promise of payment. A sibling's feelings can differ in return. Personality influences how much each judgment matters to a decision.
+
+Familiarity describes how well someone believes they know another person. Derive it from accumulated knowledge and shared experiences wherever possible. Familiarity can grow as trust falls. A worker who has seen an employer repeatedly break promises may know them well and doubt the next offer. Keep judgments of specific skills separate. Knowing someone well gives no automatic evidence of their ability in an unfamiliar craft.
+
+**Deferred.** Add respect and fear as separate dimensions when decisions call for them.
 
 **Confirmed growth.** Repeated routine interactions give diminishing gains to affection and trust until they reach a ceiling for that kind of interaction. Meaningful experiences can take a relationship further. Ordinary trade can build familiarity and confidence without making every regular customer a close friend. A routine exchange leaves a stronger existing bond intact.
 
