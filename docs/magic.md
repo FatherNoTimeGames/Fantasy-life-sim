@@ -24,6 +24,8 @@ He might attempt a basic raising because he expects recognition. He might also u
 
 Alternatively, he might learn enough to wait forty years for mastery. With her identity and agency restored, his mother has her own judgment. She might be horrified by the violation of her faith, delighted to see him, proud of his dedication, or feel several of these at once. She remembers the son she knew. She has no automatic knowledge of the intervening decades.
 
+In another possible history, years of experiments leave him with an unintended army. Neighbors fear what they see, and conflict consumes the next decade. He now studies to survive. Eventually he might embrace the role his enemies assigned him and pursue conquest. When the war ends, he may still love his mother, remember her but have forgotten why he began studying, or even have lost his memories of her. The observer can trace those changes even when he cannot.
+
 **Design test.** Can the observer explain what each person wanted, believed and chose from their own history? None of these outcomes requires a prescribed story. Whether an earlier raising affects later restoration remains open.
 
 ## Lichdom

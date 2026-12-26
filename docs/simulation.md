@@ -23,6 +23,12 @@ An ambition can change today's priorities before it needs a planner. For example
 
 **Confirmed.** One primary ambition provides a person's current main direction. Secondary ambitions can continue alongside it and may become primary as priorities change. This gives a life a recognizable direction while allowing competing interests and changing circumstances.
 
+**Confirmed origins and changing purposes.** Preserve why an ambition arose separately from the outcome a person wants and the means they currently pursue. Someone can change methods, adopt a different ambition serving the same desire, or find new reasons to continue after the original purpose is gone. The [mother and son](magic.md#the-mother-and-son) illustrate how the same practice can serve several purposes over a lifetime.
+
+**Confirmed rare loss.** An old purpose can remain important but temporarily take second place, or cease to matter while still being remembered. More rarely, someone may lose the connection between a pursuit and its original reason, even if they remember the person or event behind it. In exceptional cases that personal memory can also be lost. Preserve the historical cause for the observer. A character can only act on what they currently know or feel.
+
+**Open.** What can erode or revive a memory, whether an emotional impression survives loss of conscious recall, and how to distinguish a genuinely forgotten motive from one that has simply gone unexamined. A change in priorities alone does not establish memory loss.
+
 **Provisional · bounded motivation model.** Adapt the earlier [Brass Standard trait rules](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/playable/bellford-hawkford/docs/characters.md) by giving shared decision factors different weights. Use small reusable definitions and a compact set of salient motivations per person. Treat the categories differently.
 
 | Category | Proposed limit and behavior |
