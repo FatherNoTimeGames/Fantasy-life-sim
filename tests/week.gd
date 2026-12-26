@@ -1,0 +1,34 @@
+extends SceneTree
+const Model = preload("../hamlet.gd")
+func _init():
+	var flips = 0
+	var lower = 0
+	var missed = 0
+	var droughts = 0
+	var no_work = 0
+	var examples = []
+	for n in range(1,501):
+		var a = Model.new(n)
+		var b = Model.new(n)
+		for step in 35:
+			var due = int(a.phase == 2 and a.hired >= 0)
+			var before = a.settled
+			a.advance()
+			b.advance()
+			assert(a.settled == before + due)
+			assert(a.people == b.people and a.journal == b.journal and a.choice == b.choice)
+			if a.phase == 2:
+				if a.hired < 0:
+					no_work += 1
+				elif a.offers[a.hired] < a.offers[1-a.hired]:
+					lower += 1
+					if a.hired != a.choice.without.best:
+						flips += 1
+						if examples.size() < 3:
+							examples.append([n,a.choice])
+		assert(a.done() and a.eaten + a.missed == 27)
+		missed += a.missed
+		if a.people.any(func(p): return p.hunger >= 3):
+			droughts += 1
+	print("500 seeds: lower pay ",lower,", reversed ",flips,", no shift ",no_work,", hungry at least 3 days at end ",droughts,", missed ",missed,". Examples ",examples)
+	quit(int(flips == 0))

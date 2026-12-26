@@ -2,6 +2,8 @@
 
 **Confirmed prototype question.** Can an observer explain why a person accepted less pay, see the cost to someone else and predict when that choice would reverse?
 
+[Run the current build](../README.md) · [Implemented rules and checks](o1-build.md)
+
 ## A week in one hamlet
 
 **Confirmed scope.** Three adults in a tiny generated hamlet live separately. Use simplified needs, traits, values, ambitions, relationships and obligations. One runs a farm, one runs a bakery and one can work for either. Both owners can work alone. An extra worker can increase one workplace's output per day. The farm produces grain. The bakery buys grain and turns it into bread. Everyone eats. Start with finite stocks and coins, fixed sale prices and two possible wage offers. Allow an owner to share a spare loaf with a hungry neighbor. Skip milling, walking, rent and death.

@@ -14,10 +14,10 @@
 
 **Confirmed.** Godot 4.8 stable. Prioritize Steam Deck and Android, with development primarily on Tanner's Android tablet. Support controller, touch and keyboard/mouse for the observer interface. Keep the simulation independent of its presentation so it can be inspected and tested across devices.
 
-**Recommended technical defaults, pending implementation.** GDScript, a simple Control-based interface, and the Compatibility renderer for the observer. Godot's [Android editor](https://docs.godotengine.org/en/stable/tutorials/editor/using_the_android_editor.html) has limitations and [does not support C#](https://godotengine.org/download/android/). Reassess the renderer when the game has actual visual requirements.
+**O1 implementation.** GDScript, a simple Control-based interface, and the Compatibility renderer for the observer. Godot's [Android editor](https://docs.godotengine.org/en/stable/tutorials/editor/using_the_android_editor.html) has limitations and [does not support C#](https://godotengine.org/download/android/). Reassess the renderer when the game has actual visual requirements.
 
 ## Boundaries
 
-These are long-term design goals. The first experiment must answer a much smaller question. The art direction, combat, player interface beyond O1, world size, time scale and 1.0 scope remain open. The [O1 prototype](observer.md) and platform direction below are agreed. Pause before implementation until Tanner resumes the work.
+These are long-term design goals. The first experiment must answer a much smaller question. The art direction, combat, player interface beyond O1, world size, time scale and 1.0 scope remain open. The [O1 prototype](observer.md) uses the agreed platform direction above.
 
 This project is independent of Brass Standard. Its earlier proposals are reference material. No company command, campaign clock, species list, succession rules or technical stack transfers automatically.
