@@ -111,6 +111,10 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Confirmed direction.** Learning combines general capacity (informed by Intelligence) with natural aptitudes for particular disciplines. A generally intelligent person may learn farming slowly yet learn mathematics quickly. Aptitude affects the rate of learning, not necessarily starting proficiency or current skill. Keep aptitude, learned ability, physical suitability, interests and ambitions distinct; a strong worker may be productive without being a fast learner.
 
+**Confirmed aptitude structure.** Use a small set of broad aptitudes shared across skills. A skill can draw on several aptitudes. Use [optional innate traits](#universal-and-optional-traits) for exceptional talents or difficulties in specific skills. This allows individual exceptions without assigning a separate aptitude score for every skill. Someone with ordinary magical aptitude could have an unusual talent for learning necromancy.
+
+**Provisional categories.** Physical, technical, intellectual, social, artistic and magical. Smithing could draw on both physical and technical aptitude. When tuning the model, check for overlap between general Intelligence and intellectual aptitude.
+
 **Confirmed scale.** Use open-ended numerical skills with named proficiency tiers. Further improvement takes more practice as proficiency rises. Each additional point also contributes less to raw productivity at high skill. This allows exceptionally long-lived characters to keep learning while land, time, tools and supplies still constrain production.
 
 **Provisional tier boundaries.** The top tier has no numerical ceiling.
@@ -136,7 +140,7 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Proposed first test (O2b, not started).** Compare two workers with similar initial farming skill but different aptitudes as they complete comparable shifts. Check that improvement results from the work performed, is visible to the observer, and can affect subsequent output and beliefs without automatically improving trust or generating a farming ambition. Record the cause of meaningful improvement. Consider the effect of unequal access to work when interpreting the results.
 
-**Open.** Aptitude taxonomy and representation, attribute weights, progression curves and thresholds, teaching, how soon rust begins, how far proficiency can fall, recovery rates and how to display progress. Attribute development, aging and advanced trait progression remain later work.
+**Open.** Final aptitude categories, weights, frequency and strength of exceptional traits, attribute weights, progression curves and thresholds, teaching, how soon rust begins, how far proficiency can fall, recovery rates and how to display progress. Attribute development, aging and advanced trait progression remain later work.
 
 ## Competing motivations
 
