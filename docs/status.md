@@ -6,7 +6,7 @@
 
 **Verified.** 500-seed model comparisons, reversed resident order, economic invariants, conflict resolution, and both O1 regression suites. O2a observer checks pass headlessly. The [economy results](o2a-build.md#labor-and-economy-findings) reveal demand shortages and repeated selection: 159 of 500 seeds have at least one worker without a shift throughout the visible week; 67 in neutral hiring.
 
-**Design update.** [Personal values](simulation.md#personal-values) can evolve more slowly than relationships. How interests develop independently of skills remains open.
+**Design update.** [Personal values](simulation.md#personal-values) can evolve more slowly than relationships. [Activity interests](simulation.md#activity-interests) range from strong aversion to passion. Most start neutral. The rules for changing interests remain open.
 
 **Next task.** Continue O2a playtesting; O2b is explicitly on hold until authorized. Review comprehension, vacancy scarcity and access to work first. The [hybrid learning aptitude direction](simulation.md#skill-progression-and-aptitude) is confirmed; a small progression experiment is proposed for O2b. O2b adds [directional relationship growth](simulation.md#relationships-over-time), [revelations](o2.md#revelations) (including mistaken beliefs and new or revised ambitions), and a specific-memory comparison. Numerical triggers and bonuses remain provisional. O2.5 is the scalability review before connecting settlements.
 

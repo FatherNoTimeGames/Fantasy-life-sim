@@ -47,6 +47,14 @@ Rowan might care deeply about family yet lose trust in Tobin after a broken prom
 
 **Open.** Value categories, limits, starting weights and what experiences can change them. The [O2a hiring rules](o2a-build.md#implemented-slice) still give every worker the same family preference.
 
+## Activity interests
+
+**Confirmed direction.** Interests range from strong aversion through neutral to passion. Most activities begin neutral. Characters can start with natural inclinations and develop or lose interest through experience. Keep enjoyment separate from aptitude, proficiency and ambitions. Success alone does not guarantee enjoyment.
+
+Mara might excel at farming and dislike the work. Rowan might enjoy it while still learning. Either could accept a farm shift to pay for supper. When interest affects a choice, the observer should be able to distinguish it from the need for wages.
+
+**Open.** How to group activities, which experiences change interest, how quickly preferences shift and how strongly they influence decisions. O2a still uses skill as a proxy for interest.
+
 ## Traits
 
 **Confirmed.** Traits affect both autonomous behavior and underlying gameplay mechanics. Mechanical benefits and drawbacks apply equally under player and NPC control. Traits can change the priorities of an NPC without forcing a player to make the corresponding decision. Values describe what matters to someone, ambitions define what they pursue, and traits describe their tendencies or characteristics. For example, a cautious apprentice may avoid dangerous work and have a relevant mechanical advantage or drawback, regardless of who controls them.
