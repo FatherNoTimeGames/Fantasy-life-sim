@@ -47,6 +47,14 @@ Rowan might care deeply about family yet lose trust in Tobin after a broken prom
 
 **Open.** Value categories, limits, starting weights and what experiences can change them. The [O2a hiring rules](o2a-build.md#implemented-slice) still give every worker the same family preference.
 
+## Personal conscience
+
+**Confirmed direction.** Characters can object to an action on moral grounds even when it would serve their interests, nobody would find out and no external penalty could follow. Most people should already resist seriously harming others. This gives ordinary cooperation a foundation even in a settlement without formal enforcement. Law and religion can further shape shared norms and behavior.
+
+**Provisional population balance.** Concentrate starting dispositions around ordinary to humane, with both extremes exceptionally rare. Weak restraint alone supplies no motive to harm anyone. Check how often people actually choose harmful actions over time as well as how often extreme dispositions appear at generation.
+
+**Open.** Whether to represent this through one general spectrum or several specific concerns, the labels and distribution, and how experience and institutions shape conscience. No implementation milestone is assigned.
+
 ## Activity interests
 
 **Confirmed direction.** Interests range from strong aversion through neutral to passion. Most activities begin neutral. Characters can start with natural inclinations and develop or lose interest through experience. Keep enjoyment separate from aptitude, proficiency and ambitions. Success alone does not guarantee enjoyment.
