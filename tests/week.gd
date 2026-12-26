@@ -31,4 +31,15 @@ func _init():
 		if a.people.any(func(p): return p.hunger >= 3):
 			droughts += 1
 	print("500 seeds: lower pay ",lower,", reversed ",flips,", no shift ",no_work,", hungry at least 3 days at end ",droughts,", missed ",missed,". Examples ",examples)
+	var reported = Model.new(9702)
+	while not reported.done():
+		reported.advance()
+	assert(reported.people[1].name == "Iven" and reported.people[2].name == "Edra")
+	var production_notes = 0
+	for entry in reported.journal:
+		assert("Oven used" not in entry)
+		if "Iven baked " in entry and "Fen harvested " in entry:
+			production_notes += 1
+	assert(production_notes == 9)
+	print("Seed 9702 production journal: named producers on all nine days.")
 	quit(int(flips == 0))

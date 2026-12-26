@@ -25,3 +25,9 @@ godot --headless -s tests/ui.gd
 [Economy checks](../tests/week.gd) compare duplicate runs for seeds 1 through 500, including 3,500 visible days. Lower wages won 291 times, including two choices that reversed when the remembered gift was omitted (seed 19 and seed 279, both day six). There were 308 days without a shift and 81 missed meals including prehistory. No resident finished with three consecutive missed meals. This leaves a question for observation about whether generosity matters often enough. Other seeds and longer runs may behave differently.
 
 [Observer checks](../tests/ui.gd) cover the first decision in seed 1783, changed output after the diagnostic replay, restoration, observation without interference, speed, default label fit, focus activation, pointer selection and seed controls. Headless checks cannot judge device ergonomics or visual finish.
+
+## Playtest · December 26, 2026
+
+Tanner explained Mara's preference for Iven in seed 1783, identifying family loyalty, financial urgency and gratitude. He correctly explained the reversal when her remembered gift was omitted. In fresh seed 9702, he also reported that Edra's choices were understandable. The journal phrase "Oven used" looked like a misspelling of Iven. Production entries now name the farmer and baker directly. The regression check covers all nine production days including prehistory in seed 9702.
+
+Choice explanation is supported by this playtest and the earlier automated tests. Review the low incidence of decisive favors as more relationships are introduced. Treat the reason for a fresh seed's decisions as demonstrated; Tanner has not yet described a specific downstream consequence from that seed.

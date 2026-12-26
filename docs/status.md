@@ -1,8 +1,8 @@
 # Status
 
-**O1 · Individual agency.** First Godot 4.8 observer ready for playtest. [Run it](../README.md) · [Design index](README.md) · [Tests and results](o1-build.md)
+**O1 · Individual agency.** First Godot 4.8 observer playtested. Tanner understood choices in seeds 1783 and 9702. Clarified the journal's production labels. [Run it](../README.md) · [Design index](README.md) · [Tests and results](o1-build.md)
 
-**Next task.** Observe the first choice in seed 1783. Predict which employer loses help when the gift is ignored. Try a fresh week and explain one unexpected consequence using the journal. Review legibility, repetition and the rarity of decisive favors with Tanner before deciding whether to expand under the [O1 criteria](observer.md).
+**Next task.** Discuss whether to expand to the O2 generated-lives experiment, using [the O1 criteria](observer.md) and [playtest findings](o1-build.md#playtest--december-26-2026). The observer successfully explains individual choices. A specific downstream consequence in the fresh seed remains unreported. Favors rarely decide shifts in this small economy. O2 scope and its test are open.
 
 **Decisions.** [Steam Deck and Android tablet workflow](vision.md#engine-and-platforms). [Scheduled decisions](simulation.md#what-makes-a-person-choose), [evolving ambitions](simulation.md#personal-ambitions), [traits](simulation.md#traits) and [competing needs](simulation.md#competing-motivations) remain the design direction. O1 uses a narrow subset.
 
