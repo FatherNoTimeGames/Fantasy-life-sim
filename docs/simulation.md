@@ -53,7 +53,11 @@ Rowan might care deeply about family yet lose trust in Tobin after a broken prom
 
 Mara might excel at farming and dislike the work. Rowan might enjoy it while still learning. Either could accept a farm shift to pay for supper. When interest affects a choice, the observer should be able to distinguish it from the need for wages.
 
-**Open.** How to group activities, which experiences change interest, how quickly preferences shift and how strongly they influence decisions. O2a still uses skill as a proxy for interest.
+**Confirmed hybrid approach.** A small set of shared activity characteristics lets general preferences influence the appeal of unfamiliar activities. Experience can develop an interest or aversion specific to an activity, even when it runs against that initial inclination. This lets new activities draw on existing preferences without assigning everyone an opinion about every task.
+
+For example, Rowan's preference for working outdoors alone might attract him to both fishing and hunting. He could come to dislike hunting while continuing to enjoy fishing and solitary outdoor work.
+
+**Open.** Which characteristics to use, how to combine general preferences with personal experience, which experiences change interest, how quickly preferences shift and how strongly they influence decisions. O2a still uses skill as a proxy for interest.
 
 ## Traits
 
