@@ -28,7 +28,7 @@ Each row is a proposal, contingent on reviewing the previous result and cost.
 
 | Stage | One question | Evidence to expand |
 | --- | --- | --- |
-| O2 · A past | Can a generated past explain a present opportunity? | In a small settlement, trace a vacancy and the favored applicant to earlier family or workplace events across seeds. |
+| [O2 · A past](o2.md) | Generated history and employment | See the [current proposal](o2.md) for scope and evidence. |
 | O3 · A road | Can distant trouble change an ordinary plan? | Two settlements and one shipment. Trace a missed delivery to a changed local price or shift before news of the cause arrives. |
 | O4 · Distance | Can routine work be batched safely? | Compare the same route in full and reduced detail. Switch focus mid-trip. Preserve named lives, cargo, balances and promises, explain any drift and measure the saving. |
 | O5 · A border | Can independent rulers change a civilian's options? | Two small realms choose whether to contest a crossing. Follow a levy or truce into a household without a scripted local penalty. |

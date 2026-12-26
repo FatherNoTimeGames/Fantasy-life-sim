@@ -2,6 +2,8 @@ extends SceneTree
 const Model = preload("../hamlet.gd")
 func _init():
 	var flips = 0
+	var remembered_by_offer_count = [0, 0, 0]
+	var any_reversal = 0
 	var lower = 0
 	var missed = 0
 	var droughts = 0
@@ -18,6 +20,12 @@ func _init():
 			assert(a.settled == before + due)
 			assert(a.people == b.people and a.journal == b.journal and a.choice == b.choice)
 			if a.phase == 2:
+				if a.choice.favor >= 0:
+					var offer_count = int(a.offers[0] > 0) + int(a.offers[1] > 0)
+					remembered_by_offer_count[offer_count] += 1
+					if a.hired != a.choice.without.best:
+						assert(offer_count == 2)
+						any_reversal += 1
 				if a.hired < 0:
 					no_work += 1
 				elif a.offers[a.hired] < a.offers[1-a.hired]:
@@ -30,6 +38,9 @@ func _init():
 		missed += a.missed
 		if a.people.any(func(p): return p.hunger >= 3):
 			droughts += 1
+	print("Remembered favor with zero, one, two offers ", remembered_by_offer_count,
+		" | all reversals ", any_reversal, " | lower-pay reversals ", flips)
+	assert(any_reversal >= flips)
 	print("500 seeds: lower pay ",lower,", reversed ",flips,", no shift ",no_work,", hungry at least 3 days at end ",droughts,", missed ",missed,". Examples ",examples)
 	var reported = Model.new(9702)
 	while not reported.done():

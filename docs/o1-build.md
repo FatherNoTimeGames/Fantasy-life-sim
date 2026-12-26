@@ -32,4 +32,9 @@ Tanner explained Mara's preference for Iven in seed 1783, identifying family loy
 
 Tanner noticed Oren did not offer Mara work in seed 25540. Oren starts day one with six grain, equal to his reserve goal. He skips hiring, then sells grain to Nell. At dawn on day two he has three grain and offers six coins for help. The same reserve rule also applies to the bakery. This provides a concrete example of how trade changes tomorrow's employment opportunities.
 
-Choice explanation is supported by this playtest and the earlier automated tests. Review the low incidence of decisive favors as more relationships are introduced. Treat the reason for a fresh seed's decisions as demonstrated; Tanner has not yet described a specific downstream consequence from that seed.
+Choice explanation is supported by this playtest and the earlier automated tests. The reserve example above connects an observed hiring decision to a trade in a fresh seed.
+
+
+## Opportunity to act on a favor
+
+The same 500-seed check counts visible decision points with an active favor. Of 194 such days, 112 offered no work, 69 offered one shift and 13 offered both. A favor reversed the worker’s preference in three of those 13 comparisons, including the two lower-wage reversals reported above. An active favor may last several days. These counts measure decisions, not unique gifts. The small sample gives little reason to increase the weight yet.

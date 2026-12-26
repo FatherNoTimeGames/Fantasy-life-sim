@@ -1,8 +1,10 @@
 # Status
 
-**O1 · Individual agency.** First Godot 4.8 observer playtested. Tanner understood choices in seeds 1783 and 9702 and noticed a change in job availability in seed 25540. Clarified the oven label. [Run it](../README.md) · [Design index](README.md) · [Tests and results](o1-build.md)
+**O2 · Generated lives.** Design in progress. [O2 proposal](o2.md) · [Design index](README.md) · [Run O1](../README.md)
 
-**Next task.** Discuss whether to expand to the O2 generated-lives experiment, using [the O1 criteria](observer.md) and [playtest findings](o1-build.md#playtest--december-26-2026). The observer successfully explains individual choices. Seed 25540 demonstrates a reserve and trade changing employment availability. Favors rarely decide shifts in this small economy. O2 scope and its test are open.
+**Next decision.** Choose the initial population for [the hiring experiment](o2.md#scope-decision). The first recommended test adds one worker. O2 gameplay and its expansion criteria remain provisional.
+
+**O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains the runnable build.
 
 **Decisions.** [Steam Deck and Android tablet workflow](vision.md#engine-and-platforms). [Scheduled decisions](simulation.md#what-makes-a-person-choose), [evolving ambitions](simulation.md#personal-ambitions), [traits](simulation.md#traits) and [competing needs](simulation.md#competing-motivations) remain the design direction. O1 uses a narrow subset.
 
@@ -10,4 +12,4 @@
 
 ## Audits
 
-Reviewed all project files and internal links for the O1 handoff against [e1d7ce0](https://github.com/FatherNoTimeGames/Fantasy-life-sim/commit/e1d7ce0e6457ce6bb61d76fe5572d3143b51ba1d). The O1 implementation commit is the first commit after this baseline. Count from the baseline using Git history. Check affected links and dependencies each commit and repeat the full audit at 20 commits or the next major milestone.
+Last full review baseline [46b9d14](https://github.com/FatherNoTimeGames/Fantasy-life-sim/commit/46b9d14d3e02001768586194170fcd3df0e707f8) at the O1 to O2 transition. Count subsequent commits from that revision using Git history. Check affected links and dependencies every commit. Repeat the full audit after 20 commits or at the next major milestone.
