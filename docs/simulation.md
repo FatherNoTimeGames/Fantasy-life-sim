@@ -65,6 +65,14 @@ For example, an apprentice can work through an uncomfortable evening to save for
 
 **Open.** Which needs to include, their urgency curves, consequences, and how priorities combine. No numerical formula or forced interruption threshold is set.
 
+## Relationships over time
+
+**Design direction.** Shared experiences can change how people feel about each other. Personality affects how strongly that relationship influences a particular choice. A family tie can remain intact through estrangement. A favor can be repaid while affection lasts.
+
+**Provisional.** Track each person's view of the other separately. Compare a single overall opinion with two judgments, personal affection and confidence in someone's reliability. A worker can like an employer who rarely keeps a promise. A farmer can trust an applicant to do excellent work while disliking their company. Compare job-specific skill using actual work evidence. Avoid scoring the same shift twice as both competence and reliability.
+
+A remembered gift can prompt immediate repayment. Test the relationship again after the obligation ends. Repetition alone should not guarantee ever-increasing preference. Consider diminishing changes for routine exchanges and larger effects for meaningful sacrifices. Record which experiences changed an opinion and distinguish an unknown applicant from an unreliable one.
+
 ## One shift
 
 1. **Finish due work.** Apply each completed action once. Advance in coarse time blocks initially. Speed controls how fast the observer sees blocks, leaving their order intact.
