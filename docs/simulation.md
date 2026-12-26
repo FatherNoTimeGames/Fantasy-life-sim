@@ -53,6 +53,14 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 
 
+## Competing motivations
+
+**Confirmed.** Needs, obligations, values and ambitions compete for attention. A person can knowingly neglect a need in pursuit of an ambition or another priority. As an unmet need worsens, its urgency increases and physical consequences accumulate under the same rules for NPCs and the player. This allows sacrifice, obsession and poor judgment without making neglect costless. Physical incapacity constrains feasible actions regardless of motivation.
+
+For example, an apprentice can work through an uncomfortable evening to save for a forge, but hunger and fatigue increasingly affect the decision to continue and may reduce their ability to work. The observer should be able to distinguish an action chosen despite a competing need from an action made impossible by physical condition.
+
+**Open.** Which needs to include, their urgency curves, consequences, and how priorities combine. No numerical formula or forced interruption threshold is set.
+
 ## One shift
 
 1. **Finish due work.** Apply each completed action once. Advance in coarse time blocks initially. Speed controls how fast the observer sees blocks, leaving their order intact.
