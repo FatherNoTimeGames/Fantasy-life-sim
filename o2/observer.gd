@@ -188,16 +188,7 @@ func decision_view():
 			if a.is_empty():
 				continue
 			var role: String = w.workplaces[job].role
-			if individual_motivations:
-				detail_lines.append("%s: %s · score %+.1f = pay %.1f + family %d + interest %+d + ambition %d − rest %d" %
-					[role,"willing" if a.willing else "declined",a.score,a.pay,a.family,a.interest,a.pursuit,a.rest])
-				detail_lines.append("Pay ×%.1f = 1 + savings %.1f (security %d/4) + hunger %d. Family value %d/4." %
-					[a.urgency,a.savings,a.security,a.hunger,a.family_value])
-				detail_lines.append("Interest %+d · %s · specific interest %+d" % [a.interest,a.interest_detail.features,a.interest_detail.specific])
-			else:
-				detail_lines.append("%s: %s · score %+d = pay %d (×%d) + family %d + skill interest %+d + ambition %d − rest %d" %
-				[role,"willing" if a.willing else "declined",a.score,a.pay,a.urgency,a.family,a.interest,a.pursuit,a.rest])
-			detail_lines.append("Claimed %s skill %d (actual %d; observer only)." % [role,a.claim,p.skills[role]])
+			describe_worker(p,role,a)
 		var pref: Array = w.preferences.get(id,[])
 		var names := []
 		for job in pref:
@@ -213,15 +204,7 @@ func decision_view():
 			for worker in order:
 				var a: Dictionary = w.assessments[job][worker]
 				var option: Dictionary = w.application[worker][job]
-				detail_lines.append("%s · rank %d · score %.2f = expected %.2f × 3 − uncertainty %.2f + kin %.2f" %
-					[w.people[worker].name,order.find(worker)+1,a.score,a.expected,a.risk,a.family] if not a.neutral else
-					"%s · rank %d · neutral score (rotating tie)" % [w.people[worker].name,order.find(worker)+1])
-				if individual_motivations:
-					detail_lines.append("Family value %d/4 · kin preference %.2f" % [Motivation.value(w.people[id],"Family"),a.family])
-				detail_lines.append("Claim %d · credibility %.0f%% · lifting bonus %d · uncapped estimate %.2f · capacity %d" %
-					[option.claim,a.credibility*100,a.strength,a.estimate,v.capacity])
-				detail_lines.append("%d comparable past shifts%s" % [a.count,
-					" · observed average %.2f · latest event #%d" % [float(a.evidence.total)/a.count,a.evidence.last_event+1] if a.count else " · no firsthand output evidence"])
+				describe_employer(w.people[id],w.people[worker],v,order.find(worker)+1,a,option)
 	if w.phase == 2:
 		detail_lines.append("Next: employers propose in rank order; a worker may keep their preferred shift. Rejected owners try again.")
 		return
@@ -230,6 +213,29 @@ func decision_view():
 	for p in w.matching.proposals:
 		detail_lines.append("%s → %s · %s" % [w.workplaces[p.job].role,w.people[p.worker].name,
 			("replaced "+w.workplaces[p.prior].role if p.prior != -1 else "accepted") if p.accepted else "rejected for "+w.workplaces[p.prior].role])
+
+func describe_worker(p: Dictionary, role: String, a: Dictionary):
+	if individual_motivations:
+		detail_lines.append("%s: %s · score %+.1f = pay %.1f + family %d + interest %+d + ambition %d − rest %d" %
+			[role,"willing" if a.willing else "declined",a.score,a.pay,a.family,a.interest,a.pursuit,a.rest])
+		detail_lines.append("Pay ×%.1f = 1 + savings %.1f (security %d/4) + hunger %d. Family value %d/4." %
+			[a.urgency,a.savings,a.security,a.hunger,a.family_value])
+		detail_lines.append("Interest %+d · %s · specific interest %+d" % [a.interest,a.interest_detail.features,a.interest_detail.specific])
+	else:
+		detail_lines.append("%s: %s · score %+d = pay %d (×%d) + family %d + skill interest %+d + ambition %d − rest %d" %
+		[role,"willing" if a.willing else "declined",a.score,a.pay,a.urgency,a.family,a.interest,a.pursuit,a.rest])
+	detail_lines.append("Claimed %s skill %d (actual %d; observer only)." % [role,a.claim,p.skills[role]])
+
+func describe_employer(owner: Dictionary, applicant: Dictionary, v: Dictionary, rank: int, a: Dictionary, option: Dictionary):
+	detail_lines.append("%s · rank %d · score %.2f = expected %.2f × 3 − uncertainty %.2f + kin %.2f" %
+		[applicant.name,rank,a.score,a.expected,a.risk,a.family] if not a.neutral else
+		"%s · rank %d · neutral score (rotating tie)" % [applicant.name,rank])
+	if individual_motivations:
+		detail_lines.append("Family value %d/4 · kin preference %.2f" % [Motivation.value(owner,"Family"),a.family])
+	detail_lines.append("Claim %d · credibility %.0f%% · lifting bonus %d · uncapped estimate %.2f · capacity %d" %
+		[option.claim,a.credibility*100,a.strength,a.estimate,v.capacity])
+	detail_lines.append("%d comparable past shifts%s" % [a.count,
+		" · observed average %.2f · latest event #%d" % [float(a.evidence.total)/a.count,a.evidence.last_event+1] if a.count else " · no firsthand output evidence"])
 
 func person_view():
 	var w = world

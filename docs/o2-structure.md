@@ -70,7 +70,7 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 ## O2b playtest plan
 
-**Confirmed scope.** O2b.1 is [implemented and playtested](o2b1-build.md), with a [character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet) requested. Later increments remain on hold. Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
+**Confirmed scope.** O2b.1 is [implemented and playtested](o2b1-build.md), with the [O2b.1.1 character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet) implemented and awaiting device playtest. Later increments remain on hold. Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
 
 | Increment | What changes | Playtest question |
 | --- | --- | --- |

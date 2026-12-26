@@ -6,12 +6,14 @@ A simulation-first medieval fantasy life sim, currently a four-person employment
 
 Download the repository ZIP from GitHub, extract it in a writable folder such as Documents, then import the root [project.godot](project.godot) in Godot 4.8 Standard. Press Run Project (F5). No plugins or external assets are required. Use landscape orientation.
 
-### O2b.1 · Individual motivations (default)
+### O2b.1.1 · Character sheet (default)
 
-1. Start on seed 2. Follow Rowan and open **Person** to see his values, interests, traits and skills.
+1. Start on seed 2. Follow Rowan and open **Person** to see his complete character sheet. Neutral traits have category labels; preferences, specific interest contributions and overall interests are distinguished.
 2. **Step** twice. Under **Decision**, compare his reasons for the farm and bakery. His interest in physical work and farming can outweigh a higher wage.
 3. Step again to reveal which employer gets which worker. Continue through the remaining phases or choose **Next event** to jump to a significant journal entry.
-4. Try another seed with **Seed…**. For duration, stop and select MotivationObserver in [o2b1/observer.tscn](o2b1/observer.tscn). Adjust **History Days** and **Observation Days** in the Inspector. The closed economy struggles in long runs.
+4. Try another seed with **Seed…**. For duration, stop and select CharacterSheetObserver in [o2b1/refined_observer.tscn](o2b1/refined_observer.tscn). Adjust **History Days**, **Observation Days** or **Text Pixels** in the Inspector. Text defaults to 14 Godot pixels (roughly 10.5 pt at 96 DPI). The closed economy struggles in long runs.
+
+The previous O2b.1 presentation is preserved: open [o2b1/observer.tscn](o2b1/observer.tscn) and press F6. Both use the same simulation.
 
 [O2b.1 implementation and results](docs/o2b1-build.md)
 
