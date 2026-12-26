@@ -93,9 +93,17 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Confirmed.** Every character has a position on a small set of personality spectrums. Each spectrum represents opposing tendencies with one current descriptor. Optional traits describe distinctive characteristics that only some people possess. This gives everyone a common basis for decisions while preserving individual differences. Whether a trait can change during life is a separate question from whether everyone has it.
 
-**Confirmed.** [Trust toward strangers](#trust-toward-strangers) and [compassion](#personal-conscience) are universal spectrums.
+**Confirmed.** [Trust toward strangers](#trust-toward-strangers), [compassion](#personal-conscience) and [reflectiveness](#reflectiveness) are universal spectrums.
 
 **Open.** Additional pairs, optional traits and the display of neutral positions remain open. For O2, evaluate each proposed spectrum against a concrete hiring or work decision.
+
+### Reflectiveness
+
+**Confirmed direction.** Everyone falls on a spectrum from unreflective to reflective. Starting populations should lean slightly toward the unreflective side. Reflectiveness influences how often a person revisits an experience or questions an assumption. Intelligence helps them interpret the evidence they consider. Neither guarantees an accurate conclusion.
+
+A skilled baker might rarely question a poor first impression of a worker. A more reflective baker may reconsider sooner, but could still draw the wrong conclusion from a batch limited by scarce grain.
+
+**Open.** Exact distribution, labels, and which experiences prompt reflection beyond [self-assessment](#self-perception).
 
 ### Trust toward strangers
 
@@ -113,7 +121,7 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 Practice can improve skill without changing self-perception. What people notice about their own output, whether they have a meaningful comparison, and what others choose to tell them all shape the evidence available. A kind employer might privately recognize weak performance but spare the worker criticism. Silence leaves the worker without that feedback. A clear result may still speak for itself. Characters can also experience [mistaken revelations](o2.md#revelations) about themselves.
 
-**Open.** When people reflect, how they interpret praise or criticism, and which circumstances prompt someone to give feedback.
+**Open.** Which events prompt [reflection](#reflectiveness), how they interpret praise or criticism, and which circumstances prompt someone to give feedback.
 
 #### Skill progression and aptitude
 
