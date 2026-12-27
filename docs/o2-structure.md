@@ -59,6 +59,18 @@ O1 charges six coins for bread. Two workers buying one loaf each need twelve coi
 
 Count days with zero, one and two vacancies. Separate no offers, declined work, lost contests and missed meals despite employment. Record repeat hires, longest unemployment and hunger by person. Compare the same seeds with a neutral hiring preference to distinguish favoritism from insufficient demand. Check coins, grain, bread, capacity and time after every settlement.
 
+## Business planning and employment
+
+**Confirmed direction.** In ordinary conditions, steady work should cover basic needs, allow modest savings and leave room for occasional time off. Local circumstances can produce hardship or prosperity. The [current economy](o2b1-build.md#verification-and-economy-review) remains a stress case.
+
+Owners can build surplus for expected local sales and visiting merchants. A minimum reserve protects against shortages. Reaching it alone should never rule out profitable production. Owners must reason from information available to them. Forecasting, merchant prices and the treatment of competing local needs remain open.
+
+Keep casual shifts alongside continuing jobs. Both parties must agree to the terms. Guaranteed pay continues during downtime until the agreement ends. Under variable work, the worker keeps the position, earns pay for assigned shifts and can take other work on free days. These terms give someone who values security a reason to accept lower pay. Continuing jobs persist between decisions. Reconsideration triggers, notice and inability to pay remain open.
+
+If Rowan accepts a regular farm job, Alys can still offer Mara a shift or work alone. Mara can decline. Track paid days and unmet demand alongside public vacancies, since a filled job can produce a day with no openings.
+
+**Provisional sequence.** Test whether anticipated sales sustain profitable hiring with four residents, then test continuing jobs through a slowdown. Consider a fifth resident and subsistence options separately if the labor market stalls. No implementation approved yet.
+
 ## Build sequence
 
 - **O2a · Hiring (implemented; playtest in progress).** [Build and findings](o2a-build.md). Keep O1 accessible. Make IDs and assignments independent of list order. Verify competing offers, fallback hiring, refusal, no double payment and identical outcomes across observer focus and speeds.
@@ -70,7 +82,7 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 ## O2b playtest plan
 
-**Confirmed scope.** O2b.1 is [implemented and playtested](o2b1-build.md), with the [O2b.1.1 character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet) implemented and awaiting device playtest. Later increments remain on hold. Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
+**Confirmed scope.** O2b.1 is [implemented and playtested](o2b1-build.md), with the [O2b.1.1 character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet) accepted for now. Later increments remain on hold. Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
 
 | Increment | What changes | Playtest question |
 | --- | --- | --- |

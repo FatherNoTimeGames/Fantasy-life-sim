@@ -1,6 +1,6 @@
 # Status
 
-**O2b.1.1 · Character sheet implemented; awaiting device playtest.** [Run](../README.md#o2b11--character-sheet-default) · [Build and results](o2b1-build.md) · [Plan](o2-structure.md#o2b-playtest-plan)
+**O2b.1.1 · Character sheet accepted for now. Economy design in discussion.** [Run](../README.md#o2b11--character-sheet-default) · [Build and results](o2b1-build.md) · [Plan](o2-structure.md#o2b-playtest-plan)
 
 **Confirmed scope.** Four adults, two owners and two laborers. O2b.1.1 is the default project scene. O2b.1 was playtested and its original presentation, O2a and O1 remain independently runnable.
 
@@ -12,7 +12,7 @@
 
 **History.** [Ambitions](simulation.md#personal-ambitions) can acquire new purposes. Rarely, a character can forget the original motive while the world retains its history. Emotional impressions can outlast factual recall. Age and attribute effects remain open. [The mother and son](magic.md#the-mother-and-son) illustrates this in a possible future scenario. [Starting relationships](simulation.md#relationships-over-time) combine generated experiences with simulated history. [Starting worldviews](simulation.md#experience-and-worldview) draw on upbringing, culture, religion and community. Individuals can disagree. Wider knowledge systems remain deferred beyond O2b.
 
-**Next task.** Playtest the [character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet). Review employment scarcity before deciding whether to adjust the economy or proceed with shorter runs. O2b.2 remains on hold until authorized. O2.5 follows O2b.4 before expansion.
+**Next task.** Decide how owners estimate merchant demand under the agreed [business planning and employment direction](o2-structure.md#business-planning-and-employment). The experiment sequence is provisional. O2b.2 remains on hold until authorized. O2.5 follows O2b.4 before expansion.
 
 **O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains runnable through its own scene.
 
