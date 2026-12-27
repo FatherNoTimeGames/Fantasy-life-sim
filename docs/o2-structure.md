@@ -178,9 +178,17 @@ Tobin may knowingly retain Rowan indefinitely despite weak harvests, even at ser
 
 **Confirmed observer direction after playtesting.** Use actual columns for the two perspectives. Provide separate general and character-specific journal views, with the latter showing events relevant to the followed person. Add an overview with useful simulation charts and optional calculation details for selected entries. Keep these read-only and preserve decision-time evidence. The math view should use the inputs recorded when a decision occurred; current values must not be presented as old inputs.
 
-**Proposed follow-up.** O2b.2a.1 can improve the observer without changing the simulation outcomes. Place causes beside the comparison where space allows, or in a Causes subview. Reuse the journal with a person filter and a selectable entry details panel. Consider a small set of overview charts for paid work, unmet needs and employment access, with compact daily summaries only where needed. Confirm layout and chart scope before implementation.
+**Confirmed O2b.2a.1 observer pass.** Improve the whole observer for repeated tablet and Steam Deck use. Preserve the existing six phases, simulation behavior, seed outcomes, 10-point text preference and one active scene. The user authorizes reasonable usability improvements throughout the existing views. Maintain readable compact layouts, working controller and touch navigation, and access to existing information.
 
-**Open.** Exact chart selection, causes layout, calculation detail availability, thresholds for descriptive labels and what information a future player can access.
+- Journal: compact rows, no unnecessary blank lines or double spacing. Separate columns for entry number, day (including prior/generated dates), event type and message. Keep alternating text colors and add a subtle horizontal separator between rows. Wrap long messages or open their details instead of dropping facts. Allow selection of the whole row with touch or controller. Preserve world-wide and followed-character views; show the active filter clearly.
+- Relationships: actual aligned directional columns for affection, trust and familiarity; use a right-side causes panel where readable or a dedicated subview. Keep anonymous entries selectable.
+- Details: reusable selected-entry detail view with original inputs, arithmetic, resulting values and decision explanation when recorded. Use explicit unavailable labels where the original calculation was not saved. Never recompute old decisions using today's character state. Connect relevant cause references to the journal.
+- Overview: useful compact graphs of current wages/work, missed meals, cash and/or job access. Use existing recorded facts and only add compact read-only daily summaries if needed. Start with daily values and totals; avoid a separate simulation for statistics.
+- Review the dashboard, Person, Decision, Jobs and Market tabs for wasted space, redundant headings, clarity, event navigation, paging, focus and tapping. Keep important actions reachable; do not change mechanics or introduce an art direction.
+
+**Acceptance.** The observer must continue to show the same decisions and economic outcomes for accepted seeds. Verify compact rows remain selectable, columns readable, character filters accurate, event details refer to original facts, graph totals reconcile, and changing the observed person or navigating has no effect on the simulation. Keep gameplay balancing (including affection sensitivity) separate.
+
+**Open.** Exact layout and chart selection are delegated to implementation judgment. Any expansion requiring new simulation mechanics returns to design review. Future player access to private facts and descriptive label thresholds remain open.
 
 #### Proposed checks before moving on
 

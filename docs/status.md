@@ -18,7 +18,7 @@
 
 **Relationship growth.** [Varied everyday experiences](simulation.md#relationship-growth-and-lasting-impressions) can build deep friendships without a single pivotal event.
 
-**Next task.** Playtest [O2b.2a](o2b2a-build.md#try-it) with seeds 16, 1 and 73. Review [seed 16 findings](o2b2a-build.md#playtest-findings), the [proposed observer follow-up](o2-structure.md#relationship-inspector), and employment access. Do not proceed to O2b.2b until this build is accepted.
+**Next task.** Playtest [O2b.2a](o2b2a-build.md#try-it) with seeds 16, 1 and 73. Review [seed 16 findings](o2b2a-build.md#playtest-findings) and the [agreed general O2b.2a.1 observer pass](o2-structure.md#relationship-inspector). Implement the UI-only follow-up upon authorization, then playtest and review employment access. Do not proceed to O2b.2b until this build is accepted.
 
 **Next increment.** [O2b.2b](o2-structure.md#o2b2-relationships-and-memories) significant experiences and favors, then O2b.2c communication. [O2.5](o2-structure.md#build-sequence) follows O2b.4.
 
