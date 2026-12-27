@@ -145,7 +145,15 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 | O2b.2b · Memories and favors | Identify [significant experiences](simulation.md#significance-of-an-experience) and lasting impressions. Apply [favors and repayment](simulation.md#favors-and-repayment) across activities. Add the [single-memory comparison](#observer-comparison). | Can hiding one memory from an employer change a hire and the other worker’s supper or next opportunity? |
 | O2b.2c · Communication | Add [voluntary statements, questions and responses](simulation.md#speaking-about-favors) about favors. Include [disclosure, refusal, deception and listener interpretation](simulation.md#answering-a-question). | Can I explain why two people still disagree about repayment after hearing the same exchange? |
 
-**Proposed checks before moving on**
+#### Employment reviews in O2b.2a
+
+**Confirmed.** Repeated poor performance triggers a review. At each review, both parties independently decide whether the arrangement is still worthwhile using their own evidence, financial circumstances, needs, personality, relationships and known alternatives. Apply the [same tradeoffs as hiring](o2.md#hiring). Preserve the [existing terms, notice and unpaid wages](#o2b13-continuing-employment).
+
+Tobin may knowingly retain Rowan indefinitely despite weak harvests, even at serious cost to the farm. Falling reserves may change his mind. There is no fixed allowance of extra chances or accumulating dissatisfaction score. Weak output alone says nothing about whether Rowan kept his word. Show why each party stayed or sought to leave and what cost they anticipated.
+
+**Proposed check.** Hold work history constant and compare reviews when the farm has ample reserves and when cash is tight. Look for a justified decision to retain Rowan and another to let him go. Verify that reconsidering the same evidence neither counts a poor shift twice nor creates a new incident each morning. Check that Rowan can still decide to leave.
+
+#### Proposed checks before moving on
 
 - **2a.** Show each person’s starting view and the events behind later changes. Keep a reference to each cause so 2b can revisit it. Inspect [recognition](simulation.md#attention-and-recognition) from both sides of the bakery counter. Check that repeat visits can refresh one impression without revealing a name or creating a relationship. Stop visits and verify that the impression expires. Repeat after a meaningful introduction and verify that the relationship survives. Verify that knowing a person well can coexist with low trust and that ordinary trade alone cannot create a close friendship. Compare a trusting and suspicious character with the same payment or attendance evidence. Check that repeated firsthand evidence can outweigh the baseline disposition and that a known late payer remains a late payer regardless of affection. Check access to first shifts, employer costs and food shortages against the accepted baseline.
 - **2b.** Find both a changed decision and one where other considerations prevail. Replaying the original should reproduce the same outcome. Use voluntary food sharing as a second opportunity to return a kindness outside hiring.
