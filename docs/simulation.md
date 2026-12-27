@@ -331,6 +331,8 @@ For example, Alys shares food with Tobin during a shortage. Later he gives her a
 
 **Confirmed growth.** Repeated routine interactions give diminishing gains to affection and trust until they reach a ceiling for that kind of interaction. Meaningful experiences can take a relationship further. Ordinary trade can build familiarity and confidence without making every regular customer a close friend. A routine exchange leaves a stronger existing bond intact.
 
+**Confirmed initial event scope for O2b.2a.** Reuse existing activities and commitments: ordinary purchases and repeat contact may build familiarity and limited goodwill; reliably keeping commitments (including timely payment and agreed attendance) may build trust; observed breaches or misleading claims may reduce trust; voluntary kindness may build affection. Each observer's circumstances and personality influence the magnitude. Poor output alone is not a breach of trust: distinguish competence from reliability and use only observable evidence when judging a claim or an unmet commitment. Defer deeper memory interpretation and favor accounting to O2b.2b. Review how these changes interact with existing hiring and work choices before setting numerical weights or implementing them.
+
 **Confirmed lasting impressions.** Routine ties can fade during long separations. A deeply meaningful experience can sustain affection, gratitude or resentment indefinitely unless later experiences challenge it. Remembering someone fondly can coexist with uncertainty about who they are today. See [the mother and son](magic.md#the-mother-and-son) for a long-term example.
 
 **Open.** How quickly old assessments lose relevance and what can change an enduring impression.
