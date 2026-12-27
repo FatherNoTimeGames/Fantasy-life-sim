@@ -157,6 +157,12 @@ Tobin may knowingly retain Rowan indefinitely despite weak harvests, even at ser
 
 **Proposed check.** Hold work history constant and compare reviews when the farm has ample reserves and when cash is tight. Look for a justified decision to retain Rowan and another to let him go. Verify that reconsidering the same evidence neither counts a poor shift twice nor creates a new incident each morning. Check that Rowan can still decide to leave.
 
+#### Relationship inspector
+
+**Confirmed for O2b.2a.** Keep the Person tab as the character sheet. Add a Relationships tab where the observer selects a person to compare both perspectives side by side. Show affection, trust and familiarity with descriptive labels and numerical values during development. Leave absent relationships visibly distinct from neutral judgments. Show recent changes with dates and causes, and link them to decisions they actually influenced. Keep [unnamed impressions](simulation.md#attention-and-recognition) separate and selectable. The observer can compare both views without changing what either resident knows.
+
+**Open.** Thresholds for descriptive labels and what information a future player can access.
+
 #### Proposed checks before moving on
 
 - **2a · Relationship growth.** Compare equal numbers of encounters over the same period. In one case Mara only buys bread from Alys. In another they also work together and share food. Look for [gradual friendship](simulation.md#relationship-growth-and-lasting-impressions) without a pivotal event. Check that each change follows from the experience and each person’s response. Varying activities alone earns no bonus.
@@ -165,4 +171,4 @@ Tobin may knowingly retain Rowan indefinitely despite weak harvests, even at ser
 - **2b.** Find both a changed decision and one where other considerations prevail. Replaying the original should reproduce the same outcome. Use voluntary food sharing as a second opportunity to return a kindness outside hiring.
 - **2c.** Show what was said, what each person believed and which evidence each could access. Check that changing private intent alone leaves the listener’s judgment unchanged when all observable evidence stays the same.
 
-**O2b.2a.** Follow the [first contact rules](simulation.md#first-contact) and distinguish generated ties from encounters during simulated prehistory. How often to generate each kind of tie and how to show both perspectives remain open. Existing job offers, skill claims and merchant forecasts continue throughout all three increments.
+**O2b.2a.** Follow the [first contact rules](simulation.md#first-contact) and distinguish generated ties from encounters during simulated prehistory. Starting tie frequencies remain open. See the [relationship inspector](#relationship-inspector) for both perspectives. Existing job offers, skill claims and merchant forecasts continue throughout all three increments.
