@@ -224,7 +224,15 @@ When an experience crosses the significance threshold for that person, they inte
 
 **Provisional check.** Compare daily bread purchases with a baker repeatedly setting aside the last loaf for a struggling neighbor. Regular purchases should still respect routine ceilings. If the neighbor comes to see a pattern of kindness, count the pattern once and preserve the original transactions. A significant memory need not produce a [revelation](o2-structure.md#revelation-triggers).
 
-**Open.** Tune the weights, threshold and criteria for recognizing a pattern. Decide when a gift creates a felt obligation to reciprocate.
+**Open.** Tune the weights, threshold and criteria for recognizing a pattern.
+
+### Favors and repayment
+
+**Confirmed for O2b.2.** Distinguish gratitude, a recipient’s sense of obligation and a giver’s expectation of a return. Each person independently judges whether a favor exists, how important it is and whether it has been repaid. They draw on their own knowledge, personality, values, relationship, other obligations and perceptions of significance, sacrifice and intent. Either person can expect nothing in return. Gratitude or affection can outlast repayment.
+
+Alys gives Mara a loaf when Mara has no supper. Later Mara passes up a better offer to help at the bakery. Mara might feel she has repaid Alys. If Alys never heard about the other offer, she might see an ordinary paid shift and still expect help. Neither can read the other’s private judgment. The loaf transfer and [wages due](o2-structure.md#o2b13-continuing-employment) remain facts regardless of what either person believes.
+
+**Open.** What makes an act count toward repayment in each person’s eyes, particularly when the helper also benefits or has already promised to do the work?
 
 ### Relationship growth and lasting impressions
 

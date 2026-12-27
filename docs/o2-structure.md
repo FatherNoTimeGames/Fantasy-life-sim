@@ -7,7 +7,7 @@
 | Current shortcut | O2 replacement | Why it matters |
 | --- | --- | --- |
 | The third person is always the worker | Stable person and workplace IDs. Store occupation and shift assignment separately. | The same hiring rules can serve both workers. Reordering a list cannot change who someone is. |
-| One employer index represents a favor | Record each known person's affection, trust evidence and outstanding favor in the observer's own relationship records. Create entries only on meaningful contact or generated ties. | Strangers need no preallocated records. Unknown reliability stays distinct from distrust. |
+| One employer index represents a favor | Keep affection, trust evidence and each participant’s [view of favors](simulation.md#favors-and-repayment) in their own relationship records. Create entries only on meaningful contact or generated ties. | Strangers need no preallocated records. People can disagree about repayment. |
 | One winning job for one worker | Local vacancies, willing applicants and one confirmed assignment per person per shift. | An employer gains a choice and a worker can decline. |
 | Insert formatted prose at the front of one history list | Append dated facts with participant IDs, quantities and a cause. Format visible entries on demand. | The same event can explain both a vacancy and a personal memory without copying prose into every biography. |
 | Replay everything from the seed | Keep seed replay as a check. For an interactive comparison, keep one temporary snapshot before the contested decision. | Comparing two hires should eventually cost one decision and its consequences, independent of world age. |
