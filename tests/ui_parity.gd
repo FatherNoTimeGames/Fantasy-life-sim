@@ -20,16 +20,14 @@ func capture(ui):
 			state[key] = value
 	hash.update(var_to_bytes(state))
 
-func run():
-	var ui = load(SCENE).instantiate()
-	root.add_child(ui)
-	await process_frame
+func fingerprint(ui) -> String:
+	hash = HashingContext.new()
 	hash.start(HashingContext.HASH_SHA256)
-	for seed_value in [2,37,119]:
+	for seed_value in [2,16,73]:
 		ui.current_seed = seed_value
 		ui.reset()
 		while true:
-			for tab in [0,1,2,3,4]:
+			for tab in [0,1,2,3,4,5]:
 				ui.open_tab(tab)
 				for person in (1 if tab in [2,3] else 4):
 					ui.follow(person)
@@ -40,15 +38,19 @@ func run():
 			if ui.world.done():
 				break
 			ui.single_step()
-	var actual := hash.finish().hex_encode()
-	if OS.get_cmdline_user_args().has("--capture"):
-		print("UI fingerprint ",actual)
-		quit()
-		return
-	var expected := "2e3b303a86710d96106521d5c8351a48e766c9cd42878a266892ddcc23ca33c5"
-	if actual != expected:
-		printerr("Observer fingerprint differs: ",actual)
-		quit(1)
-	else:
-		print("Observer labels, controls and layout match O2b.1.3 across three seeds.")
-		quit()
+	return hash.finish().hex_encode()
+
+func run():
+	var a = load(SCENE).instantiate()
+	root.add_child(a)
+	await process_frame
+	var first := fingerprint(a)
+	a.queue_free()
+	await process_frame
+	var b = load(SCENE).instantiate()
+	root.add_child(b)
+	await process_frame
+	var second := fingerprint(b)
+	assert(first==second)
+	print("Independent observer fingerprints match across three seeds and all six tabs.")
+	quit()

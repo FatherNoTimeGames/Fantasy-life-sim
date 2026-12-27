@@ -1,7 +1,7 @@
 extends SceneTree
-## Compare the active world with captured O2b.1.3 results. No observer is involved.
+## Compare two independent active runs. Old-build parity is preserved at the O2b.1.4 commit.
 const World = preload("res://simulation/hamlet.gd")
-const REFERENCE = "res://tests/o2b13_reference.tsv"
+
 
 # Sort property names so the snapshot is independent of where a field is declared.
 # Preserve all array and dictionary ordering inside the world, including event records.
@@ -28,39 +28,18 @@ func fingerprint(state: Dictionary) -> String:
 	return hash.finish().hex_encode()
 
 func _init():
-	var args := OS.get_cmdline_user_args()
-	var capture := args.has("--capture")
-	var rows: PackedStringArray = []
-	for seed_value in range(1,501):
-		var w := World.new(seed_value,false,90,0)
-		var values: PackedStringArray = [str(seed_value),fingerprint(snapshot(w))]
-		w = World.new(seed_value,false,90,2)
-		values.append(fingerprint(snapshot(w)))
+	for seed_value in range(1,51):
+		var a := World.new(seed_value,false,90,0)
+		var b := World.new(seed_value,false,90,0)
+		assert(fingerprint(snapshot(a))==fingerprint(snapshot(b)))
+		a = World.new(seed_value,false,90,2)
+		b = World.new(seed_value,false,90,2)
+		assert(fingerprint(snapshot(a))==fingerprint(snapshot(b)))
 		for horizon in [7,30,90]:
-			while w.day <= horizon:
-				w.advance()
-			var state := snapshot(w)
-			# Include formatted event text for the observer as well as structured facts.
-			var journal: Array[String] = []
-			for event in w.events:
-				journal.append(w.format_event(event))
-			state["journal_text"] = journal
-			values.append(fingerprint(state))
-		rows.append("\t".join(values))
-	var result := "\n".join(rows)+"\n"
-	if capture:
-		print(result.trim_suffix("\n"))
-	else:
-		var expected := FileAccess.get_file_as_string(REFERENCE)
-		if result != expected:
-			var old_rows := expected.split("\n")
-			for i in rows.size():
-				if i>=old_rows.size() or rows[i]!=old_rows[i]:
-					printerr("First differing seed: ",i+1)
-					printerr("Expected: ",old_rows[i] if i<old_rows.size() else "missing")
-					printerr("Actual:   ",rows[i])
-					break
-			quit(1)
-			return
-		print("500 seeds match O2b.1.3 at generation, after prehistory, and days 7, 30, 90.")
+			while a.day<=horizon:
+				a.advance()
+				b.advance()
+			assert(fingerprint(snapshot(a))==fingerprint(snapshot(b)))
+			assert(a.events==b.events)
+	print("50 seeds match independent O2b.2a replay at generation, after prehistory and days 7, 30, 90.")
 	quit()

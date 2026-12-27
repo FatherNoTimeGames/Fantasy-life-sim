@@ -2,6 +2,9 @@ extends RefCounted
 ## The active hamlet. Decisions and state belong here; the observer reads them.
 const Hiring = preload("employment/hiring.gd")
 const Motivation = preload("characters/motivations.gd")
+const Relationships = preload("characters/relationships.gd")
+var social: Relationships
+var review_today := {}
 const PHASES = ["Dawn", "Applications", "Hiring", "Work", "Market", "Supper"]
 const BREAD = 6
 const GRAIN = 3
@@ -86,12 +89,14 @@ var payments := {}
 
 ## World creation and clock
 
-func _init(seed_value: int, neutral := false, visible_days := 7, history_days := 2, settings = null, policy = null):
+func _init(seed_value: int, neutral := false, visible_days := 7, history_days := 2, settings = null, policy = null, relationship_settings = null):
 	rules = policy if policy!=null else Terms.new()
 	generate_residents(seed_value,neutral,visible_days)
 	cfg = settings if settings != null else Economy.new()
 	prior_days = history_days
 	day = 1-prior_days
+	social = relationship_settings.duplicate() if relationship_settings!=null else Relationships.new()
+	generate_shared_history(seed_value)
 	route = Route.new(seed_value,cfg,day)
 	for id in WORKERS:
 		work_history[id] = {"paid":0,"declined":0,"lost":0,"no_offer":0}
@@ -135,6 +140,60 @@ func generate_residents(seed_value: int, neutral: bool, visible_days: int):
 	people[relative].kin = worker
 	people[worker].kin = relative
 
+## Generated experiences precede the actively simulated days. No transactions are replayed.
+func generate_shared_history(seed_value: int):
+	var history_rng := RandomNumberGenerator.new()
+	history_rng.seed = seed_value * 3571 + 41
+	var pairs := []
+	var ids := people.keys()
+	ids.sort()
+	for i in ids.size():
+		for j in range(i+1,ids.size()):
+			var a: int = ids[i]
+			var b: int = ids[j]
+			if people[a].kin==b or history_rng.randf()<social.prior_contact_chance:
+				pairs.append([a,b])
+	var start := day
+	var generated := []
+	for pair in pairs:
+		var kin: bool = people[pair[0]].kin==pair[1]
+		generated.append({"when":start-30,"pair":pair,"kind":"shared","kin":kin})
+		for i in history_rng.randi_range(1,3):
+			var kept := history_rng.randf()<0.82
+			generated.append({"when":start-23+i*7,"pair":pair,"kind":("gift" if history_rng.randf()<0.6 else "kept") if kept else "promise","helper":pair[i%2],"other":pair[1-i%2]})
+	generated.sort_custom(func(a,b): return a.when<b.when or (a.when==b.when and a.pair[0]*100+a.pair[1]<b.pair[0]*100+b.pair[1]))
+	for g in generated:
+		day = g.when
+		var pair: Array = g.pair
+		if g.kind=="shared":
+			var context := "grew up as siblings" if g.kin else "met while helping with local work"
+			record("history",pair,"%s and %s %s." % [people[pair[0]].name,people[pair[1]].name,context],{"origin":"generated"})
+			encounter(pair[0],pair[1],"shared",0.20,0.20,true,true)
+		elif g.kind=="gift":
+			record("history",pair,"%s helped %s with a small task in the past." % [people[g.helper].name,people[g.other].name],{"origin":"generated"})
+			encounter(g.helper,g.other,"gift",0.15,0.65,true,true)
+		elif g.kind=="kept":
+			record("history",pair,"%s kept an agreed meeting with %s in the past." % [people[g.helper].name,people[g.other].name],{"origin":"generated"})
+			observe(g.other,g.helper,"promise",1.0,true,true)
+		else:
+			record("history",pair,"%s did not keep an agreed meeting with %s in the past." % [people[g.helper].name,people[g.other].name],{"origin":"generated"})
+			observe(g.other,g.helper,"promise",-1.0,true,true)
+	day = start
+
+func observe(observer: int, subject: int, kind: String, quality: float, meaningful := false, named := false, description := "", context := ""):
+	if not people.has(observer) or not people.has(subject):
+		return
+	var e: Dictionary = events.back()
+	var change := social.observe(people[observer],people[subject],kind,e.id,day,quality,meaningful,named,description,context)
+	if not change.is_empty():
+		if not e.facts.has("relationships"):
+			e.facts.relationships = []
+		e.facts.relationships.append({"observer":observer,"subject":subject,"kind":kind,"delta":change.delta})
+
+func encounter(a: int,b: int,kind: String,quality_a: float,quality_b: float,meaningful := false,named := false, description_a := "",description_b := ""):
+	observe(a,b,kind,quality_a,meaningful,named,description_a)
+	observe(b,a,kind,quality_b,meaningful,named,description_b)
+
 func roll(high: int) -> int:
 	return rng.randi_range(0,high)
 
@@ -168,7 +227,7 @@ func advance_to_significant() -> int:
 		count += 1
 		for i in range(start,events.size()):
 			var event: Dictionary = events[i]
-			if event.kind in ["gift","end","run_end","visit","agreement","arrears"] or (event.kind == "hire" and event.facts.ranked.size() > 1) or (event.kind == "proposal" and (not event.facts.accepted or event.facts.prior != -1)) or (event.kind == "supper" and event.args[0] != "Everyone ate."):
+			if event.kind in ["gift","end","run_end","visit","agreement","arrears"] or (event.kind=="review" and event.facts.reason!="routine review") or (event.kind == "hire" and event.facts.ranked.size() > 1) or (event.kind == "proposal" and (not event.facts.accepted or event.facts.prior != -1)) or (event.kind == "supper" and event.args[0] != "Everyone ate."):
 				return count
 	return count
 
@@ -180,11 +239,14 @@ func contract(id: int) -> Dictionary:
 			return c
 	return {}
 
-func change(c: Dictionary, action: String, why: String):
+func change(c: Dictionary, action: String, why: String, responsible := -1):
 	changes.append(events.size())
 	record("agreement",[c.owner,c.worker],"#%d · %s and %s · %s · %s" %
 		[c.serial,people[c.owner].name,people[c.worker].name,action,why],
-		{"action":action,"reason":why,"terms":c.duplicate(true),"days":day-c.start})
+		{"action":action,"reason":why,"terms":c.duplicate(true),"days":day-c.start,"responsible":responsible})
+	if action=="breach" and responsible!=-1:
+		var harmed: int = c.worker if responsible==c.owner else c.owner
+		observe(harmed,responsible,"breach",-1.0,true,true,"","attendance" if responsible==c.worker else "commitment")
 
 func start(t: Dictionary):
 	assert(not active.has(t.job) and contract(t.worker).is_empty())
@@ -195,8 +257,8 @@ func start(t: Dictionary):
 	active[c.job] = c
 	change(c,"started","%s at %dc · %s" % [c.mode,c.wage,c.why])
 
-func end(c: Dictionary, kind: String, why: String):
-	change(c,kind,why)
+func end(c: Dictionary, kind: String, why: String, responsible := -1):
+	change(c,kind,why,responsible)
 	active.erase(c.job)
 
 func give_notice(c: Dictionary, why: String):
@@ -212,6 +274,16 @@ func idle_reason(c: Dictionary) -> String:
 		return "Suspended by agreement"
 	return "Guaranteed day off" if c.mode=="Guaranteed" else "No assigned shift"
 
+func work_margin(job: int) -> int:
+	return cfg.grain_price if job==FARM else cfg.loaf_price-cfg.grain_price
+
+func worker_value(w: Dictionary, terms: Dictionary, freq: float) -> Dictionary:
+	return rules.value(w,terms,freq,social.view(w,terms.owner,"payment"))
+
+func assess(owner: Dictionary, observed: Dictionary, v: Dictionary, past: Dictionary) -> Dictionary:
+	return Hiring.assessment(owner,observed,v,past,neutral_hiring,social.view(owner,observed.id,"attendance"),
+		social.probability(owner,observed.id,"claim"))
+
 func review(c: Dictionary, busy: bool):
 	if c.end!=null or c.resume!=null or day==c.start:
 		return
@@ -222,10 +294,6 @@ func review(c: Dictionary, busy: bool):
 	var quiet: bool = c.idle>=rules.quiet_days and not busy
 	var poor: bool = c.poor>=rules.poor_shifts
 	var urgent: bool = w.hunger>=2 and c.idle>0 and c.mode=="Variable"
-	if day<c.review and not (short_pay or quiet or poor or urgent or debt>0):
-		return
-	c.review = day+rules.review_days
-	var support: int = w.disposition + (Motivation.value(w,"Family") if w.kin==owner.id else 0)
 	var reason := "routine review"
 	if debt>0 or short_pay:
 		reason = "payroll shortfall"
@@ -235,34 +303,85 @@ func review(c: Dictionary, busy: bool):
 		reason = "sustained low demand"
 	elif urgent:
 		reason = "worker needs income"
+	var pressure_key := [reason,debt,short_pay,urgent]
+	if day<c.review and (reason=="routine review" or c.get("pressure",[])==pressure_key):
+		return
+	c.pressure = pressure_key
+	c.review = day+rules.review_days
 	c.last_review = stamp(day)+" · "+reason
-	var leave: bool = (debt>0 and (support<1 or w.hunger>0 or debt>=2*c.wage)) or (urgent and not busy)
-	var dismiss: bool = poor or (quiet and (c.mode=="Guaranteed" or c.idle>=rules.quiet_days*2))
-	if leave or dismiss:
+	var place: Dictionary = workplaces[c.job]
+	var capacity := 4+cfg.shift_bonus
+	# Forecast normal capacity, since recent demand already accounts for current lack of inputs.
+	var v := {"role":place.role,"capacity":capacity,"batch_bonus":cfg.shift_bonus,"tight":owner.coins<20,"margin":work_margin(c.job)}
+	var prior: Dictionary = evidence.get(owner.id,{}).get(w.id,{})
+	var observed: Dictionary = c.get("observed",{"id":w.id,"claim":c.claim,"strength":3,"charisma":3,"persuasion":2})
+	var assessment := assess(owner,observed,v,prior)
+	var freq: float = frequency[c.job]
+	var employer := rules.employer_value(owner,c,assessment,freq,work_margin(c.job))
+	var employee := worker_value(w,c,freq)
+	# An empty variable position can still be kept while seeking a side shift.
+	# Compare staying with solo production / time free, accounting for the sunk notice cost.
+	var owner_floor := -0.75
+	var worker_floor := -rules.switching_cost if c.mode=="Guaranteed" else -rules.switching_cost*0.5
+	var dismiss: bool = employer.score<owner_floor and (poor or quiet or short_pay or debt>0 or c.shifts>=2)
+	var leave: bool = employee.score<worker_floor and (urgent or debt>0 or quiet or c.shifts>=2)
+	# Give both parties a chance to accept a sustainable alternative before ending.
+	var proposal := {}
+	var choice := "retain"
+	if c.mode=="Guaranteed" and (short_pay or debt>0 or (c.idle>=2 and not busy)) and owner.coins<c.wage*rules.payroll_days:
+		var revised := c.duplicate()
+		revised.mode = "Variable"
+		revised.wage += 1
+		var new_owner := rules.employer_value(owner,revised,assessment,freq,work_margin(c.job))
+		var new_worker := worker_value(w,revised,freq)
+		# Affection can justify a concession to the other party.
+		var concession: float = maxf(0.0,employee.social)+maxf(0.0,employee.family)*0.5
+		proposal = {"terms":revised.mode,"wage":revised.wage,"owner":new_owner.score,"worker":new_worker.score,
+			"concession":concession}
+		if new_owner.score>employer.score and new_owner.score>=owner_floor and new_worker.score>=maxf(worker_floor,employee.score-concession):
+			choice = "variable"
+	elif c.mode=="Variable" and busy and freq>=rules.steady_need and owner.coins>=c.wage*rules.payroll_days and c.shifts>=2 and Motivation.value(w,"Security")>=2:
+		var revised := c.duplicate()
+		revised.mode = "Guaranteed"
+		var new_owner := rules.employer_value(owner,revised,assessment,freq,work_margin(c.job))
+		var new_worker := worker_value(w,revised,freq)
+		var concession: float = maxf(0.0,employer.personal)
+		proposal = {"terms":revised.mode,"wage":revised.wage,"owner":new_owner.score,"worker":new_worker.score,
+			"concession":concession}
+		if new_owner.score>=maxf(owner_floor,employer.score-concession) and new_worker.score>=maxf(worker_floor,employee.score):
+			choice = "guaranteed"
+	if choice=="retain" and (dismiss or leave):
+		choice = "end"
+	if choice=="retain" and (short_pay or debt>0) and not c.paused_since_pay and not busy and w.coins>=cfg.loaf_price:
+		if employee.score>=worker_floor and employee.score<=maxf(0.0,employee.social+employee.family) and employer.score<0.0:
+			choice = "pause"
+	var facts := {"reason":reason,"owner":employer,"worker":employee,"owner_floor":owner_floor,"worker_floor":worker_floor,
+		"dismiss":dismiss,"leave":leave,"choice":choice,"proposal":proposal,"debt":debt,"serial":c.serial}
+	review_today[c.job] = facts
+	changes.append(events.size())
+	record("review",[c.owner,c.worker],"#%d · %s review · employer %.1f (%s), worker %.1f (%s) · %s." %
+		[c.serial,reason,employer.score,"end" if dismiss else "stay",employee.score,"leave" if leave else "stay",choice],facts.duplicate(true))
+	if choice=="end":
 		var cause: String = ("worker leaves · " if leave else "employer ends job · ")+reason
 		if c.notice==0:
 			end(c,"agreed ending",cause)
-		elif (not busy and (leave or w.coins>=w.goal)) or (debt>0 and owner.coins<c.wage):
+		elif (leave and dismiss) or (not busy and (leave or w.coins>=w.goal)) or (debt>0 and owner.coins<c.wage):
 			end(c,"mutual release",cause)
 		elif dismiss and owner.honesty<0 and owner.coins<c.wage:
-			end(c,"breach",cause)
+			end(c,"breach",cause,owner.id)
 		else:
 			give_notice(c,cause)
-	elif (short_pay or debt>0) and not c.paused_since_pay and support>=1 and w.coins>=cfg.loaf_price and not busy:
-		# Owner needs relief, worker has a buffer and is prepared to wait.
-		c.resume = day+rules.pause_days
-		c.paused_since_pay = true
-		var proposer: String = w.name if debt>0 else owner.name
-		change(c,"suspended",proposer+" requested unpaid pause until "+stamp(c.resume)+" · both agreed")
-	elif c.mode=="Guaranteed" and (short_pay or debt>0 or (c.idle>=2 and not busy)) and owner.coins<c.wage*rules.payroll_days and w.ambition>0 and w.coins>=w.goal:
+	elif choice=="variable":
 		c.mode = "Variable"
 		c.wage += 1
-		change(c,"revised","owner proposed fewer paid days, worker accepted %dc per shift" % c.wage)
-	elif c.mode=="Variable" and busy and frequency[c.job]>=rules.steady_need and owner.coins>=c.wage*rules.payroll_days and c.shifts>=2 and Motivation.value(w,"Security")>=2:
+		change(c,"revised","both accepted fewer paid days at %dc per shift" % c.wage)
+	elif choice=="guaranteed":
 		c.mode = "Guaranteed"
-		change(c,"revised","worker values security · steady work and reserves allow guaranteed %dc/day" % c.wage)
-	else:
-		record("review",[c.owner,c.worker],"#%d · %s · terms retained after %s." % [c.serial,c.role,reason])
+		change(c,"revised","both accepted guaranteed %dc/day" % c.wage)
+	elif choice=="pause":
+		c.resume = day+rules.pause_days
+		c.paused_since_pay = true
+		change(c,"suspended","both agreed to unpaid pause until "+stamp(c.resume))
 
 ## Staffing and applications
 
@@ -278,6 +397,8 @@ func clear_offers():
 	paid_today.clear()
 
 func post_offers():
+	social.expire(day)
+	review_today.clear()
 	today.clear()
 	outcomes.clear()
 	for job in JOBS:
@@ -288,6 +409,7 @@ func post_offers():
 				changes.append(events.size())
 				record("repayment",[owner.id,id],"%s repaid %dc to %s. Still due %dc." %
 					[owner.name,paid,people[id].name,ledger.balance(owner.id,id)],{"amount":paid})
+				observe(id,owner.id,"repayment",1.0,true,true)
 		if active.has(job):
 			var c: Dictionary = active[job]
 			if c.end!=null and c.end<=day:
@@ -334,7 +456,7 @@ func calculate_openings():
 		else:
 			open = true
 			vacancies[job] = {"id":job,"owner":p.id,"role":place.role,"wage":wage,"capacity":capacity,
-				"tight":stock<=2 or p.coins<20,"base":base,"batch_bonus":cfg.shift_bonus}
+				"tight":stock<=2 or p.coins<20,"base":base,"batch_bonus":cfg.shift_bonus,"margin":margin}
 		opening_reason[job] = reason+" · "+why
 		plan[good] = {"job":job,"open":open,"wage":wage,"stock":stock,"goal":p.goal,"local":local,
 			"target":target,"days":days,"estimate":expected,"said":route.intention.get(good,-1),
@@ -387,18 +509,22 @@ func apply():
 			var v: Dictionary = vacancies[job]
 			var owner: Dictionary = people[v.owner]
 			var past: Dictionary = evidence.get(owner.id,{}).get(id,{})
-			var target: bool = not c.is_empty() and (not past.is_empty() or owner.kin==id or owner.ambition>=2)
+			var target: bool = not c.is_empty() and (not past.is_empty() or owner.kin==id or owner.ambition>=2 or social.affection(social.relation(owner.id,id))>=30.0)
 			var free: bool = not c.is_empty() and not scheduled(c) and (c.mode=="Variable" or c.resume!=null)
 			var looking: bool = c.is_empty() or free or w.hunger>0 or w.coins<w.goal or c.review==day+rules.review_days
 			if not c.is_empty() and ((c.end!=null and not free) or not (target or looking)):
 				continue
 			var observed := {"id":id,"claim":Hiring.claim(w,v.role),"strength":w.strength,"charisma":w.charisma,"persuasion":w.persuasion}
-			var a := Hiring.assessment(owner,observed,v,past,neutral_hiring)
+			var a := assess(owner,observed,v,past)
 			var offer := rules.offer(owner,v,a,frequency[job],target)
 			offer.worker = id
 			offer.claim = observed.claim
+			offer.observed = observed.duplicate()
 			var result := consider(w,c,offer,free)
 			application[id][job] = result
+			var economic := rules.employer_value(owner,result.terms,a,frequency[job],work_margin(job))
+			a.economics = economic
+			a.score = 0.0 if neutral_hiring else economic.score
 			assessments[job][id] = a
 			if result.willing:
 				scores[job] = result.score
@@ -414,20 +540,20 @@ func apply():
 			stats.contested += 1
 
 func consider(w: Dictionary, c: Dictionary, offer: Dictionary, free: bool) -> Dictionary:
-	var estimate := rules.value(w,offer,offer.frequency)
+	var estimate := worker_value(w,offer,offer.frequency)
 	var path := "new hire"
 	var hurdle := 0.0
 	var incumbent := 0.0
 	var current := {}
 	if not c.is_empty():
-		current = rules.value(w,c,frequency[c.job])
+		current = worker_value(w,c,frequency[c.job])
 		current.role = c.role
 		current.mode = c.mode
 		current.wage = c.wage
 		incumbent = current.score
 		var debt := ledger.balance(c.owner,w.id)
 		current.debt = debt
-		hurdle = incumbent + rules.switching_cost - minf(debt, c.wage)
+		hurdle = incumbent + rules.switching_cost
 		path = rules.departure(c,w,people[c.owner],scheduled(c),offer.wait,debt)
 		if c.end!=null or c.resume!=null or offer.mode=="Casual" or estimate.score<=hurdle or path=="cannot start in time":
 			if free:
@@ -435,7 +561,7 @@ func consider(w: Dictionary, c: Dictionary, offer: Dictionary, free: bool) -> Di
 				offer.notice = 0
 				offer.wage = vacancies[offer.job].wage
 				offer.why = "one free day"
-				estimate = rules.value(w,offer,1.0)
+				estimate = worker_value(w,offer,1.0)
 				path = "side shift"
 				hurdle = 0.0
 			elif c.end!=null or c.resume!=null or offer.mode=="Casual":
@@ -449,6 +575,17 @@ func consider(w: Dictionary, c: Dictionary, offer: Dictionary, free: bool) -> Di
 
 func choose():
 	matching = Hiring.match_shifts(vacancies.keys(),rankings,preferences)
+	matching.affection_changed = compare_affection()
+	for id in WORKERS:
+		for job in JOBS:
+			if not application.get(id,{}).has(job):
+				continue
+			var option: Dictionary = application[id][job]
+			if option.willing or option.terms.targeted:
+				var employer: int = option.terms.owner
+				record("contact",[employer,id],"%s and %s discussed %s work." % [people[employer].name,people[id].name,option.terms.role],
+					{"direct":option.terms.targeted,"applied":option.willing,"job":job})
+				encounter(employer,id,"application",0.25,0.25,true,true)
 	for proposal in matching.proposals:
 		var v: Dictionary = vacancies[proposal.job]
 		var worker: Dictionary = people[proposal.worker]
@@ -473,7 +610,7 @@ func choose():
 			record("reserved",[t.owner,id],"%s will start at %s on %s after notice." % [people[id].name,t.role,stamp(old.end)])
 		else:
 			if not old.is_empty():
-				end(old,a.path,"accepted "+t.role)
+				end(old,a.path,"accepted "+t.role,id if a.path=="breach" else -1)
 			start(t)
 	for job in JOBS:
 		var owner: Dictionary = people[workplaces[job].owner]
@@ -482,7 +619,7 @@ func choose():
 		var id: int = commitments.get(job,{}).get("worker",-1)
 		owner.intent = "Working with "+people[id].name if id!=-1 else "Working alone"
 		note("hire",[owner.id,id] if id!=-1 else [owner.id],[owner.name,owner.intent],
-			{"job":job,"worker":id,"ranked":rankings.get(job,[]).duplicate(),"assessments":assessments.get(job,{}).duplicate(true)})
+			{"job":job,"worker":id,"ranked":rankings.get(job,[]).duplicate(),"assessments":assessments.get(job,{}).duplicate(true),"affection_changed":matching.affection_changed.has(job),"without_affection_worker":matching.without_affection.get(job,-1)})
 	for id in WORKERS:
 		if not today.has(id):
 			var c := contract(id)
@@ -490,6 +627,37 @@ func choose():
 				people[id].intent = idle_reason(c)
 			else:
 				people[id].intent = "No vacancy" if vacancies.is_empty() else ("Declined work" if preferences[id].is_empty() else "Lost competition")
+
+# A narrow comparison on frozen terms. Re-rank willing and unwilled alternatives with
+# affection removed, preserving kinship, reliability, offer formation and notice constraints.
+func compare_affection() -> Array:
+	var alt_ranks := {}
+	var alt_preferences := {}
+	var scores_by_job := {}
+	for job in vacancies:
+		scores_by_job[job] = {}
+	for id in WORKERS:
+		var worker_scores := {}
+		for job in application.get(id,{}):
+			var opt: Dictionary = application[id][job]
+			var score: float = opt.score-opt.social*opt.load
+			var hurdle: float = opt.hurdle
+			if not opt.current.is_empty() and opt.path!="side shift":
+				hurdle -= opt.current.social*opt.current.load
+			if score>maxf(0.0,hurdle) and opt.path not in ["already committed","cannot start in time"]:
+				worker_scores[job] = score
+				var a: Dictionary = assessments[job][id]
+				scores_by_job[job][id] = 0.0 if neutral_hiring else a.score-a.social*maxf(0.25,1.0 if opt.terms.mode=="Casual" else frequency[job])
+		alt_preferences[id] = Hiring.ranked(worker_scores.keys(),worker_scores,day)
+	for job in vacancies:
+		alt_ranks[job] = Hiring.ranked(scores_by_job[job].keys(),scores_by_job[job],day)
+	var alternative := Hiring.match_shifts(vacancies.keys(),alt_ranks,alt_preferences)
+	matching.without_affection = alternative.by_job.duplicate()
+	var changed := []
+	for job in vacancies:
+		if matching.by_job.get(job,-1)!=alternative.by_job.get(job,-1):
+			changed.append(job)
+	return changed
 
 func schedule(t: Dictionary):
 	var v: Dictionary = need[t.job]
@@ -554,6 +722,8 @@ func produce_and_pay():
 				"Output evidence recorded." if comparable else "Capacity reached; no firm ability inference."],
 				{"job":job,"worker":worker.id,"wage":shift.wage,"claim":claim_value,
 				"actual":extra,"capacity":shift.capacity,"comparable":comparable})
+			observe(owner.id,worker.id,"attendance",1.0,true,true)
+			observe(worker.id,owner.id,"shared",0.12,true,true)
 		else:
 			note("work",[owner.id],[owner.name,base,place.good],{"job":job,"base":base})
 		var total := base + extra
@@ -618,6 +788,8 @@ func finish_work():
 		outcomes[id] = {"result":result,"paid":paid,"due":due,"owner":owner_id}
 		record("payroll",[owner_id,id] if owner_id!=-1 else [id],"%s · %s · %dc received of %dc due." %
 			[people[id].name,result.replace("_"," "),paid,due],outcomes[id].duplicate())
+		if due>0:
+			observe(id,owner_id,"payment",2.0*float(paid)/due-1.0,true,true)
 		if day<=0:
 			continue
 		var h: Dictionary = work_history[id]
@@ -669,6 +841,7 @@ func transfer(seller: Dictionary,buyer: Dictionary,good: String,qty: int,price: 
 	record("sale",[seller.id,buyer.id],"%s bought %d %s from %s for %dc (%dc each)." %
 		[buyer.name,qty,good,seller.name,cost,price],
 		{"good":good,"quantity":qty,"price":price,"flow":flow,"seller":seller.id,"buyer":buyer.id})
+	encounter(seller.id,buyer.id,"sale",0.5,0.5,false,false,"Regular customer", "Local "+("farmer" if good=="grain" else "baker"))
 
 func trade():
 	var visiting: bool = day==route.next_day
@@ -775,6 +948,7 @@ func supper():
 					donor.bread -= 1
 					p.bread += 1
 					note("gift",[donor_id,id],[donor.name,p.name])
+					encounter(donor_id,id,"gift",0.25,1.0,true,false)
 					break
 	var hungry := []
 	for id in OWNERS + WORKERS:
@@ -796,7 +970,7 @@ func supper():
 ## Event records and invariants
 
 func stamp(d: int) -> String:
-	return "Day %d" % d if d > 0 else "Prior %d" % (d + prior_days)
+	return "Day %d" % d if d > 0 else ("Before prehistory (%d days before Day 1)" % (1-d) if d+prior_days<=0 else "Prior %d" % (d + prior_days))
 
 func note(kind: String, actors: Array, args: Array, facts := {}):
 	events.append({"id":events.size(),"day":day,"phase":phase,"kind":kind,"actors":actors,

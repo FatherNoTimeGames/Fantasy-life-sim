@@ -6,6 +6,11 @@
 
 [ext_resource type="Script" path="res://simulation/employment/terms.gd" id="3"]
 
+[ext_resource type="Script" path="res://simulation/characters/relationships.gd" id="4"]
+
+[sub_resource type="Resource" id="Relationships"]
+script = ExtResource("4")
+
 [sub_resource type="Resource" id="Employment"]
 script = ExtResource("3")
 
@@ -24,3 +29,4 @@ starting_seed = 2
 individual_motivations = true
 economy = SubResource("Economy")
 employment = SubResource("Employment")
+relationship_settings = SubResource("Relationships")

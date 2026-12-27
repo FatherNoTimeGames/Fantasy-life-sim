@@ -1,13 +1,17 @@
 extends SceneTree
 const World = preload("res://simulation/hamlet.gd")
 var examples := {}
+const Relationships = preload("res://simulation/characters/relationships.gd")
 
 func _init():
 	var args := OS.get_cmdline_user_args()
 	var count := int(args[0]) if args.size() else 500
 	var totals := {7:{},30:{},90:{}}
+	var settings := Relationships.new()
+	if args.has("--no-affection"):
+		settings.affection_weight = 0.0
 	for seed_value in range(1,count+1):
-		var w := World.new(seed_value,false,90)
+		var w := World.new(seed_value,false,90,2,null,null,settings)
 		var cash := [w.people[11].coins,w.people[12].coins]
 		var missed: int = w.missed
 		var fresh := {}
@@ -17,7 +21,8 @@ func _init():
 		for prior in w.events:
 			if prior.kind=="paid":
 				fresh.erase(prior.actors)
-		var metrics := {"unknown":fresh.size(),"new_pairs":0,"wages":0,"ended":0,"duration":0,
+		var starting_ties: int = w.social.entered
+		var metrics := {"changed_hires":0,"review_affection":0,"review_kept_at_cost":0,"unknown":fresh.size(),"new_pairs":0,"wages":0,"ended":0,"duration":0,
 			"direct":0,"pauses":0,"unpaid":0,"repaid":0,"worked":0,"changes":0,"starts":0,"guaranteed idle":0,"variable idle":0}
 		for d in range(1,91):
 			var start: int = w.events.size()
@@ -27,6 +32,16 @@ func _init():
 				var e: Dictionary = w.events[i]
 				var f: Dictionary = e.facts
 				match e.kind:
+					"hire":
+						if f.affection_changed:
+							metrics.changed_hires += 1
+							if not examples.has("affection"):
+								examples["affection"] = [seed_value,w.format_event(e),f]
+					"review":
+						if f.owner.score>=f.owner_floor and f.owner.score-f.owner.social*f.owner.social_load<f.owner_floor:
+							metrics.review_affection += 1
+						if f.choice=="retain" and f.owner.benefit<f.owner.cost and f.owner.personal>0:
+							metrics.review_kept_at_cost += 1
 					"paid":
 						metrics.worked += 1
 						if fresh.erase(e.actors):
@@ -68,6 +83,8 @@ func _init():
 			row.losses = int(row.farm_net<0)+int(row.baker_net<0)
 			row.owed = w.ledger.total()
 			row.active = w.active.size()
+			row.starting_ties = starting_ties
+			row.new_ties = w.social.entered-starting_ties
 			for c in w.active.values():
 				row.age = row.get("age",0)+d+1-c.start
 			for key in row:

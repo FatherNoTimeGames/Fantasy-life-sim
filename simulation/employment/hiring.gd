@@ -36,11 +36,12 @@ static func worker_score(worker: Dictionary, vacancy: Dictionary) -> Dictionary:
 	return {"pay": pay, "urgency": urgency, "family": family, "interest": interest,
 		"pursuit": pursuit, "rest": rest, "score": pay + family + interest + pursuit - rest}
 
-static func assessment(owner: Dictionary, applicant: Dictionary, vacancy: Dictionary, evidence: Dictionary, neutral := false) -> Dictionary:
+static func assessment(owner: Dictionary, applicant: Dictionary, vacancy: Dictionary, evidence: Dictionary, neutral := false, social := {}, claim_trust := -1.0) -> Dictionary:
 	# Only communicated or observed facts enter here. No applicant skills, honesty,
 	# private motives or hunger are passed to this function.
 	var expertise: int = owner.skills[vacancy.role]
-	var credibility := clampf(0.45 + 0.08 * owner.disposition + 0.06 * (applicant.charisma - 3)
+	var belief: float = (0.88+0.025*owner.disposition) if claim_trust<0.0 else claim_trust
+	var credibility := clampf(0.45 + 1.6*(belief-0.88) + 0.06 * (applicant.charisma - 3)
 		+ 0.06 * (applicant.persuasion - 2) - 0.08 * (expertise - 2), 0.1, 0.9)
 	var strength: int = strength_bonus(vacancy.role, applicant.strength)
 	var estimate := lerpf(2.0, float(applicant.claim), credibility) + strength + float(vacancy.get("batch_bonus",0))
@@ -49,17 +50,21 @@ static func assessment(owner: Dictionary, applicant: Dictionary, vacancy: Dictio
 		# Firsthand comparable output already includes strength. Blend rather than add.
 		estimate = lerpf(estimate, float(evidence.total) / count, minf(0.9, count * 0.35))
 	var expected := minf(estimate, vacancy.capacity)
-	var risk_weight: float = 0.6 + 0.3 * int(vacancy.tight) + 0.15 * maxi(0,-owner.disposition)
+	var risk_weight: float = 0.6 + 0.3 * int(vacancy.tight)
 	var risk: float = risk_weight / (1 + count)
 	var family := 1.5 if owner.kin == applicant.id else 0.0
 	if owner.has("motivation"):
 		family = 0.75 * Motivation.value(owner,"Family") if owner.kin == applicant.id else 0.0
-	var score := expected * 3.0 - risk + family
+	var reliability: float = social.get("reliability",clampf(0.88+0.025*owner.disposition,0.65,0.96))
+	var personal: float = social.get("social",0.0)
+	var practical := expected * reliability * float(vacancy.get("margin",3)) - risk
+	var score := practical + family + personal
 	if neutral:
 		score = 0.0
 	return {"credibility": credibility, "strength": strength, "estimate": estimate,
 		"expected": expected, "risk": risk, "family": family, "count": count,
-		"score": score, "neutral": neutral, "evidence": evidence.duplicate(true)}
+		"score": score, "neutral": neutral, "evidence": evidence.duplicate(true), "reliability":reliability,
+		"social":personal,"practical":practical,"relationship":social.duplicate(true),"claim_trust":belief}
 
 static func ranked(ids: Array, scores: Dictionary, day: int) -> Array:
 	var ordered := ids.duplicate()

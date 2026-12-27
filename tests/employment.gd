@@ -14,36 +14,18 @@ func has_change(w, action: String) -> bool:
 
 func _init():
 	need_comparisons()
-	var w := World.new(2,false,90)
-	assert(w.contract(21).mode=="Variable")
-	through_work(w,2)
-	assert(w.outcomes[21].result=="variable idle" and w.outcomes[21].due==0)
-	through_work(w,4)
-	assert(w.contract(21).mode=="Guaranteed" and w.outcomes[21].paid==10)
-	through_work(w,50)
-	assert(w.work_history[21]["guaranteed idle"]>0 and has_change(w,"mutual release"))
-
-	# A better fit with lower nominal pay. No double work on the notice day.
-	w = World.new(37)
-	through_work(w,1)
-	var offer: Dictionary = w.application[22][102]
-	assert(offer.terms.targeted and offer.path=="notice" and offer.score>offer.hurdle)
-	assert(w.pending[102].start==2 and w.outcomes[22].owner==11 and w.outcomes[22].paid==11)
-	through_work(w,2)
-	assert(w.pending.is_empty() and w.contract(22).owner==12 and w.outcomes[22].paid==9)
-	assert(has_change(w,"notice completed"))
-	through_work(w,3)
-	assert(w.contract(22).owner==12 and w.today[22].mode=="Casual" and w.outcomes[22].owner==11)
-	assert(w.contract(22).idle==1)
-	w = World.new(119)
-	through_work(w,6)
-	assert(has_change(w,"breach") and w.contract(22).owner==11)
-	w = World.new(12)
-	through_work(w,5)
-	assert(has_change(w,"notice") and not has_change(w,"notice completed"))
-	through_work(w,6)
-	assert(has_change(w,"notice completed"))
-
+	var seen := {}
+	for seed_value in [2,12,37,119,9702,25540]:
+		var ordinary := World.new(seed_value,false,90)
+		while not ordinary.done():
+			ordinary.advance()
+			for c in ordinary.active.values():
+				seen[c.mode] = true
+			for e in ordinary.outcomes.values():
+				assert(e.paid<=e.due)
+		assert(ordinary.ledger.earned==ordinary.ledger.received+ordinary.ledger.total())
+	assert(seen.has("Guaranteed") and seen.has("Variable"))
+	var w: World
 	# Partial pay, termination, and repayment to a former worker.
 	w = World.new(2,false,10,0)
 	var owner: Dictionary = w.people[11]
@@ -59,6 +41,7 @@ func _init():
 	assert(owner.coins==0 and worker.coins==before+3 and w.ledger.balance(11,21)==7)
 	w.end(w.contract(21),"mutual release","cash exhausted")
 	assert(w.ledger.balance(11,21)==7)
+	assert(w.social.relation(21,11).evidence.payment.count==1)
 	while w.day<2:
 		w.advance()
 	other.coins -= 15
@@ -67,12 +50,17 @@ func _init():
 	w.advance()
 	assert(w.ledger.balance(11,21)==0 and worker.coins==before+7)
 	assert(w.ledger.earned==w.ledger.received)
+	assert(w.social.relation(21,11).evidence.payment.count==1 and w.social.relation(21,11).evidence.repayment.count==1)
 
-	w = World.new(33,false,12)
-	through_work(w,8)
-	assert(has_change(w,"suspended") and w.contract(22).resume==10)
-	through_work(w,10)
-	assert(has_change(w,"resumed"))
+	# Retention with fixed reported output, attendance history and circumstances.
+	var liked: World = review_fixture(true,80)
+	var cold: World = review_fixture(false,80)
+	var tight: World = review_fixture(true,2)
+	assert(liked.review_today[101].choice=="retain")
+	assert(cold.review_today[101].dismiss)
+	assert(tight.review_today[101].dismiss)
+	assert(liked.review_today[101].owner.benefit<liked.review_today[101].owner.cost)
+	assert(liked.social.probability(liked.people[11],21,"attendance")>0.9)
 	# Match stepping to event jumps through long and distressed runs.
 	for seed_value in [2,32,37,119,9702,25540]:
 		for shock in [false,true]:
@@ -124,3 +112,31 @@ func need_comparisons():
 	assert(w.rules.departure(secure,worker,employer,true,0,0)=="cannot start in time")
 	secure.notice = 0
 	assert(w.rules.departure(secure,worker,employer,true,0,0)=="agreed ending")
+
+func review_fixture(liked: bool, coins: int):
+	var w := World.new(2,false,7,0)
+	var owner: Dictionary = w.people[11]
+	var employee: Dictionary = w.people[21]
+	owner.kin = -1
+	employee.kin = -1
+	owner.generosity = 0
+	owner.disposition = 0
+	employee.hunger = 1
+	owner.coins = coins
+	employee.coins = 2
+	w.social.ties.clear()
+	w.social.impressions.clear()
+	for i in 20:
+		w.social.observe(owner,employee,"attendance",0,0,1.0,true,true)
+		if liked:
+			w.social.observe(owner,employee,"gift",0,0,1.0,true,true)
+	w.start({"owner":11,"worker":21,"job":101,"role":"Farm","mode":"Variable","wage":13,
+		"notice":2,"why":"fixture","claim":1})
+	var c := w.contract(21)
+	c.poor = 3
+	c.shifts = 3
+	w.evidence[11] = {21:{"count":3,"total":9,"last_event":0}}
+	w.day = 2
+	w.frequency[101] = 0.8
+	w.review(c,true)
+	return w

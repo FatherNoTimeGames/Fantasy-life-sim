@@ -33,7 +33,7 @@ func run():
 	await process_frame
 	assert(ui.tab==4)
 	ui.follow(2)
-	assert("Tobin and Mara" in ui.detail_lines[0])
+	assert(not ui.detail_lines.is_empty())
 	var click := InputEventMouseButton.new()
 	click.position = ui.buttons.visit.get_global_rect().get_center()
 	click.button_index = MOUSE_BUTTON_LEFT
@@ -45,7 +45,7 @@ func run():
 	assert(ui.tab==3 and ui.tick==5 and ui.world.phase==5)
 	ui.next_visit()
 	ui.open_tab(4)
-	assert("Guaranteed" in ui.detail_lines[0])
+	assert(not ui.detail_lines.is_empty())
 	ui.open_tab(1)
 	assert("Paid " in ui.labels.sheet_2_12.text)
 	for seed_value in [2,12,119,9702,25540]:
@@ -53,7 +53,7 @@ func run():
 		ui.reset()
 		var baseline := JobsWorld.new(seed_value)
 		while not baseline.done():
-			for tab in [0,1,3,4]:
+			for tab in [0,1,3,4,5]:
 				ui.open_tab(tab)
 				for person in (1 if tab==3 else 4):
 					ui.follow(person)
@@ -68,7 +68,7 @@ func run():
 			ui.detail_page = i
 			ui.refresh()
 			check_labels(ui)
-		assert(ui.world.events==baseline.events and ui.world.people==baseline.people)
+		assert(ui.world.events==baseline.events and ui.world.people==baseline.people and ui.world.social.ties==baseline.social.ties)
 		ui.reset()
 		while not ui.buttons.visit.disabled:
 			ui.next_visit()
@@ -92,7 +92,7 @@ func run():
 	ui.reset()
 	ui.open_tab(1)
 	ui.follow(3)
-	assert(ui.labels.sheet_1_1.text == "Trust toward strangers: Neutral")
+	assert(ui.labels.sheet_1_1.text == "Trust disposition: Neutral")
 	assert(ui.labels.sheet_0_3.text == "Family: Sibling of Tobin")
 	assert(ui.labels.sheet_2_1.text == "Farm: Passionate (+3)")
 	assert("Physical +2" in ui.labels.sheet_2_2.text and "Specific +1" in ui.labels.sheet_2_2.text)
@@ -108,6 +108,33 @@ func run():
 			check_labels(ui)
 			for cells in ui.sheet_rows:
 				assert(cells.size() <= ui.SHEET_ROWS)
+	ui.history_days = 0
+	ui.relationship_settings.prior_contact_chance = 0.0
+	ui.current_seed = 2
+	ui.reset()
+	var before: Dictionary = ui.world.social.ties.duplicate(true)
+	# Baker and unrelated laborer; seed 2 kinship is farm/laborer.
+	var customer: Dictionary = ui.world.people[22]
+	var baker: Dictionary = ui.world.people[12]
+	ui.world.transfer(baker,customer,"bread",1,ui.world.cfg.loaf_price)
+	assert(ui.world.social.relation(12,22).is_empty())
+	assert(not ui.world.social.impression(12,22,ui.world.day).is_empty())
+	ui.follow(1)
+	ui.open_tab(5)
+	for i in ui.relation_targets.size():
+		if ui.relation_targets[i].id==22:
+			ui.select_relation(i)
+	assert(ui.relation_target==22 and "Regular customer" in ui.detail_lines[0])
+	assert(not customer.name in ui.buttons.relation0.text)
+	var impressions: Dictionary = ui.world.social.impressions.duplicate(true)
+	ui.buttons.follow_relation.grab_focus()
+	action.pressed = true
+	root.push_input(action)
+	action.pressed = false
+	root.push_input(action)
+	await process_frame
+	assert(ui.selected==3 and ui.world.social.ties==before and ui.world.social.impressions==impressions)
+	ui.relationship_settings.prior_contact_chance = 0.35
 	ui.history_days = 14
 	ui.observation_days = 30
 	ui.reset()

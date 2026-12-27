@@ -156,7 +156,7 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 | Increment | Confirmed scope | Proposed playtest question |
 | --- | --- | --- |
-| O2b.2a · Relationships | Generate [starting ties and shared experiences](simulation.md#relationships-over-time). Track affection, trust and familiarity in both directions. Let ordinary interactions change them with [diminishing gains](simulation.md#relationship-growth-and-lasting-impressions). | Can I explain why two people see each other differently and predict a choice that one of those opinions influences? |
+| [O2b.2a · Relationships](o2b2a-build.md) | Generate [starting ties and shared experiences](simulation.md#relationships-over-time). Track affection, trust and familiarity in both directions. Let ordinary interactions change them with [diminishing gains](simulation.md#relationship-growth-and-lasting-impressions). | Can I explain why two people see each other differently and predict a choice that one of those opinions influences? |
 | O2b.2b · Memories and favors | Identify [significant experiences](simulation.md#significance-of-an-experience) and lasting impressions. Apply [favors and repayment](simulation.md#favors-and-repayment) across activities. Add the [single-memory comparison](#observer-comparison). | Can hiding one memory from an employer change a hire and the other worker’s supper or next opportunity? |
 | O2b.2c · Communication | Add [voluntary statements, questions and responses](simulation.md#speaking-about-favors) about favors. Include [disclosure, refusal, deception and listener interpretation](simulation.md#answering-a-question). | Can I explain why two people still disagree about repayment after hearing the same exchange? |
 

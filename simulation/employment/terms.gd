@@ -21,14 +21,11 @@ func offer(owner: Dictionary, v: Dictionary, assessment: Dictionary, frequency: 
 	var mode := "Casual"
 	var rate: int = v.wage
 	var reserve: int = owner.coins / rate
-	var confidence: float = assessment.estimate - assessment.risk + 0.2*owner.ambition + 0.15*owner.disposition
+	var confidence: float = assessment.estimate*assessment.reliability - assessment.risk + 0.2*owner.ambition + (assessment.social+assessment.family)*0.12
 	var why := "occasional demand"
 	if frequency>=recurring_need:
 		why = "limited funds or uncertain output"
-		var weak_record: bool = assessment.count>=poor_shifts and float(assessment.evidence.total)/assessment.count<v.batch_bonus+2
-		if weak_record:
-			why = "low observed output, one shift only"
-		elif reserve>=2 and confidence>=variable_confidence:
+		if reserve>=2 and confidence>=variable_confidence:
 			mode = "Variable"
 			why = "recurring work, pay per shift"
 			if frequency>=steady_need and reserve>=payroll_days and confidence>=guarantee_confidence:
@@ -45,21 +42,26 @@ func offer(owner: Dictionary, v: Dictionary, assessment: Dictionary, frequency: 
 	return {"job":v.id,"owner":v.owner,"role":v.role,"mode":mode,"wage":rate,"notice":notice,
 		"frequency":frequency,"targeted":targeted,"why":why,"wait":wait_days if not v.tight else 0}
 
-func value(worker: Dictionary, terms: Dictionary, frequency: float) -> Dictionary:
+func value(worker: Dictionary, terms: Dictionary, frequency: float, social := {}) -> Dictionary:
 	var a := Hiring.worker_score(worker,terms)
 	var guarantee: bool = terms.mode=="Guaranteed"
 	var casual: bool = terms.mode=="Casual"
 	var load_factor := 1.0 if casual else frequency
-	var income: float = terms.wage * (1.0 if guarantee else load_factor)
-	var stability: float = 0.0 if casual else a.security*(0.65 if guarantee else 0.15)
-	var appeal: float = a.interest+a.pursuit+a.family-a.rest
+	var promised: float = terms.wage * (1.0 if guarantee else load_factor)
+	var reliability: float = social.get("reliability",clampf(0.88+0.025*worker.disposition,0.65,0.96))
+	var income := promised*reliability
+	var personal: float = social.get("social",0.0)
+	var stability: float = 0.0 if casual else a.security*(0.65 if guarantee else 0.15)*reliability
+	var appeal: float = a.interest+a.pursuit+a.family+personal-a.rest
 	# A casual offer is valued for today. A continuing offer uses daily equivalents.
 	var flexibility := 0.0
 	var score: float = income*a.urgency+appeal*load_factor+stability
 	if not casual and not guarantee:
 		flexibility = maxf(0.0,terms.wage*0.25)*(1.0-load_factor)
 	return {"score":score+flexibility,"flexibility":flexibility,"load":load_factor,"income":income,"security":stability,"urgency":a.urgency,
-		"family":a.family,"interest":a.interest,"rest":a.rest,"ambition":a.pursuit}
+		"family":a.family,"interest":a.interest,"rest":a.rest,"ambition":a.pursuit,
+		"promised":promised,"reliability":reliability,"social":personal,"relationship":social.duplicate(true),
+		"practical":score+flexibility-(a.family+personal)*load_factor}
 
 func departure(c: Dictionary, worker: Dictionary, owner: Dictionary, busy: bool, wait: int, owed: int) -> String:
 	if c.notice==0:
@@ -71,3 +73,16 @@ func departure(c: Dictionary, worker: Dictionary, owner: Dictionary, busy: bool,
 	if worker.honesty<0 and (worker.hunger>0 or worker.ambition>=2):
 		return "breach"
 	return "cannot start in time"
+
+func employer_value(owner: Dictionary, terms: Dictionary, assessment: Dictionary, frequency: float, margin: int) -> Dictionary:
+	var load_factor := 1.0 if terms.mode=="Casual" else frequency
+	var wage: float = terms.wage*(1.0 if terms.mode=="Guaranteed" else load_factor)
+	var output: float = assessment.expected*assessment.reliability*load_factor
+	var benefit := output*margin
+	var pressure := 1.0+clampf((terms.wage*payroll_days-owner.coins)/float(terms.wage*payroll_days),0.0,1.0)
+	var practical: float = (benefit-wage)*(pressure if benefit<wage else 1.0)-assessment.risk*load_factor
+	var personal: float = (assessment.family+assessment.social)*maxf(0.25,load_factor)
+	return {"score":practical+personal,"practical":practical,"benefit":benefit,"cost":wage,
+		"output":output,"family":assessment.family,"social":assessment.social,"personal":personal,
+		"social_load":maxf(0.25,load_factor),"pressure":pressure,"reliability":assessment.reliability,"relationship":assessment.relationship,
+		"risk":assessment.risk*load_factor}

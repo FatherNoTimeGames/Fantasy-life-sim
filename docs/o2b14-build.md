@@ -1,5 +1,7 @@
 # O2b.1.4 · Foundation consolidation
 
+**Historical build.** To reproduce its original parity checks, use the [preserved O2b.1.4 revision](https://github.com/FatherNoTimeGames/Fantasy-life-sim/tree/c313455c1868b704455fd0e425526e4f367df690). The active project now uses O2b.2a, which intentionally changes decisions and has its own [results](o2b2a-build.md).
+
 **Implemented and verified headlessly.** [Run](../README.md) · [Design](o2-structure.md#o2b14-foundation-consolidation) · [Status](status.md)
 
 This milestone asks whether we can work on one active project while preserving the behavior of O2b.1.3. No relationship mechanics were added. The accepted employment and economy scenarios still apply.

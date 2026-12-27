@@ -45,6 +45,10 @@ const Settings = preload("res://simulation/economy/settings.gd")
 const Policy = preload("res://simulation/employment/terms.gd")
 @export var employment: Policy = Policy.new()
 const World = preload("res://simulation/hamlet.gd")
+const Relationships = preload("res://simulation/characters/relationships.gd")
+@export var relationship_settings: Relationships = Relationships.new()
+var relation_target := -1
+var relation_targets := []
 
 ## Initialization and scene construction
 
@@ -56,7 +60,7 @@ func _ready():
 	buttons.step.grab_focus()
 
 func create_world():
-	return World.new(current_seed,neutral_hiring,observation_days,history_days,economy,employment)
+	return World.new(current_seed,neutral_hiring,observation_days,history_days,economy,employment,relationship_settings)
 
 func style(color: Color, edge := Color.TRANSPARENT) -> StyleBoxFlat:
 	var s = StyleBoxFlat.new()
@@ -108,11 +112,20 @@ func build():
 	build_character_sheet()
 	build_market_controls()
 	button("jobs","Jobs",Rect2(467,222,100,50),open_tab.bind(4))
+	button("relationships","Relationships",Rect2(563,222,136,50),open_tab.bind(5))
+	for i in 5:
+		var b: Button = buttons[["decision","person","journal","market","jobs"][i]]
+		b.position.x = 43+i*100
+		b.size.x = 94
+	buttons.relationships.position.x = 543
 	buttons.jobs.add_theme_font_size_override("font_size",text_pixels)
-	for i in 4:
-		var b: Button = buttons[["decision","person","journal","market"][i]]
-		b.position.x = 43+i*106
-		b.size.x = 100
+	buttons.relationships.add_theme_font_size_override("font_size",text_pixels)
+	labels.heading.position.x = 693
+	labels.heading.size.x = 457
+	for i in 3:
+		var b: Button = button("relation"+str(i),"",Rect2(52+i*245,281,235,37),select_relation.bind(i))
+		b.add_theme_font_size_override("font_size",text_pixels)
+	button("follow_relation","Follow person",Rect2(802,281,348,37),follow_relation).add_theme_font_size_override("font_size",text_pixels)
 
 func build_dashboard():
 	label("title",Rect2(30,12,310,46),32)
@@ -177,6 +190,7 @@ func reset():
 	detail_page = 0
 	tick = 0
 	world = create_world()
+	relation_target = -1
 	refresh()
 
 func new_seed():
@@ -211,6 +225,8 @@ func show_seed_entry():
 			child.theme = theme
 
 func follow(i: int):
+	if selected!=i:
+		relation_target = -1
 	selected = i
 	detail_page = 0
 	refresh()
@@ -299,7 +315,8 @@ func refresh():
 	refresh_dashboard()
 	refresh_character_sheet()
 	refresh_market_controls()
-	labels.title.text = world.village+" · O2b.1.4"
+	refresh_relationship_controls()
+	labels.title.text = world.village+" · O2b.2a"
 
 func refresh_dashboard():
 	var w = world
@@ -322,6 +339,7 @@ func refresh_dashboard():
 		tabs.append("market")
 	if buttons.has("jobs"):
 		tabs.append("jobs")
+	tabs.append("relationships")
 	for i in tabs.size():
 		buttons[tabs[i]].add_theme_stylebox_override("normal",style(Color("345957"),MINT) if tab == i else style(PANEL))
 	detail_lines.clear()
@@ -331,15 +349,17 @@ func refresh_dashboard():
 		2: pass
 		3: market_view()
 		4: jobs_view()
-	page_count = maxi(1,ceili((w.events.size() if tab == 2 else detail_lines.size())/8.0))
+		5: relationships_view()
+	page_count = maxi(1,ceili((w.events.size() if tab == 2 else detail_lines.size())/float(7 if tab==5 else 8)))
 	if tab == 2:
 		detail_page = clampi(detail_page,0,page_count-1)
 		journal_view()
 	var pages := page_count
 	detail_page = clampi(detail_page,0,pages-1)
 	for i in 8:
-		var index := i if tab == 2 else detail_page*8+i
+		var index := i if tab == 2 else detail_page*(7 if tab==5 else 8)+i
 		labels["line"+str(i)].text = detail_lines[index] if index < detail_lines.size() else ""
+		labels["line"+str(i)].position.y = 322+45*i if tab==5 else 283+45*i
 	labels.page.text = "Page %d / %d   ·   %s" % [detail_page+1,pages,"Neutral employer rankings" if neutral_hiring else "Normal hiring"]
 	if detail_page == 0 and buttons.prev.has_focus():
 		buttons.decision.grab_focus()
@@ -353,7 +373,7 @@ func refresh_character_sheet():
 	for l in sheet_labels:
 		l.visible = viewing_sheet
 	for i in 8:
-		labels["line"+str(i)].visible = not viewing_sheet
+		labels["line"+str(i)].visible = not viewing_sheet and (tab!=5 or i<7)
 	for id in ["prev","next"]:
 		if viewing_sheet and buttons[id].has_focus():
 			buttons.person.grab_focus()
@@ -426,7 +446,7 @@ func show_character_sheet():
 
 	var middle := []
 	section(middle,"Traits")
-	entry(middle,"Trust toward strangers: "+descriptor(p.disposition,"Suspicious","Trusting"))
+	entry(middle,"Trust disposition: "+descriptor(p.disposition,"Suspicious","Trusting"))
 	entry(middle,"Generosity: "+descriptor(p.generosity,"Selfish","Generous"))
 	entry(middle,"Honesty: "+descriptor(p.honesty,"Dishonest","Honest"))
 	entry(middle,"Ambition: "+descriptor(p.ambition,"Content","Ambitious"))
@@ -537,17 +557,22 @@ func decision_view():
 			detail_lines.append("Expected %.1fc/day × urgency %.1f · work %.0f%% of days · security %.2f · flexibility %.2f" %
 				[a.income,a.urgency,a.load*100,a.security,a.flexibility] if t.mode!="Casual" else "Today only · %dc × urgency %.1f" % [t.wage,a.urgency])
 			var parts := []
-			for k in ["family","interest","ambition","rest"]:
+			for k in ["family","social","interest","ambition","rest"]:
 				signed_part(parts,k,-a[k] if k=="rest" else a[k])
 			detail_lines.append("On workdays · "+" · ".join(parts))
+			detail_lines.append("Pay reliability %.0f%% · trust disposition prior %.0f%% · personal trust %+.1f · affection %+.1f" % [a.reliability*100,a.relationship.baseline*100,a.relationship.trust,a.relationship.affection])
 			if not a.current.is_empty():
 				var old: Dictionary = a.current
-				detail_lines.append("Current · %s · %s · expected %.1fc/day · family %d · interest %d · outstanding %dc" %
-					[old.role,terms_text(old),old.income,old.family,old.interest,old.debt])
+				detail_lines.append("Current · %s · %s · expected %.1fc/day · kin %d · affection contribution %+.1f · pay reliability %.0f%% · owed %dc" %
+					[old.role,terms_text(old),old.income,old.family,old.social,old.reliability*100,old.debt])
 			if rank:
 				describe_employer(world.people[t.owner],world.people[worker],world.vacancies[job],rank,world.assessments[job][worker],a)
 	if not shown:
 		detail_lines.append("No new offer to compare for "+name_text+". Open Jobs for standing terms and history.")
+	if not world.matching.is_empty():
+		for job in world.matching.affection_changed:
+			var alternative: int = world.matching.without_affection.get(job,-1)
+			detail_lines.append("%s without affection on the same offers: %s." % [world.workplaces[job].role,world.people[alternative].name if alternative!=-1 else "no match"])
 	if world.phase==2:
 		detail_lines.append("Next step resolves competing offers. A new employer may have to wait for notice to finish.")
 	for proposal in world.matching.get("proposals",[]):
@@ -578,9 +603,12 @@ func describe_employer(owner: Dictionary, applicant: Dictionary, v: Dictionary, 
 	if a.neutral:
 		detail_lines.append("%s · rank %d · neutral score (rotating tie)" % [applicant.name,rank])
 	else:
-		var kin := " + kin %.2f" % a.family if not is_zero_approx(a.family) else ""
-		detail_lines.append("%s · rank %d · score %.2f = expected %.2f × 3 − uncertainty %.2f%s" %
-			[applicant.name,rank,a.score,a.expected,a.risk,kin])
+		var e: Dictionary = a.economics
+		detail_lines.append("%s · rank %d · score %.2f = practical %.2f + relationship %+.2f" %
+			[applicant.name,rank,a.score,e.practical,e.personal])
+		detail_lines.append("Expected contribution %.2f/day · value %.2fc · wage cost %.2fc · loss pressure %.2f" % [e.output,e.benefit,e.cost,e.pressure])
+		detail_lines.append("Attendance %.0f%% · personal trust %+.1f · affection %+.1f · uncertainty %.2f" %
+			[a.reliability*100,a.relationship.trust,a.relationship.affection,e.risk])
 	if not is_zero_approx(a.family):
 		detail_lines.append("Family value %d/4 · kin preference %.2f" % [Motivation.value(owner,"Family"),a.family])
 	var lifting := " · lifting bonus %d" % a.strength if a.strength else ""
@@ -602,7 +630,7 @@ func jobs_view():
 		detail_lines.append("#%d · %s and %s · %s · %s · since %s" % [c.serial,world.people[c.owner].name,
 			world.people[c.worker].name,c.role,terms_text(c),world.stamp(c.start)])
 		var freq: float = world.frequency[c.job]
-		var estimate: Dictionary = employment.value(world.people[c.worker],c,freq)
+		var estimate: Dictionary = world.worker_value(world.people[c.worker],c,freq)
 		detail_lines.append("When active · expected %.1fc/day · recent need %.0f%% · %d shifts worked · %d consecutive idle days" %
 			[estimate.income,freq*100,c.shifts,c.idle])
 		var timing: String = "next review "+world.stamp(c.review)
@@ -611,6 +639,8 @@ func jobs_view():
 		elif c.resume!=null:
 			timing = "unpaid pause until "+world.stamp(c.resume)
 		detail_lines.append("%d days’ notice · %s · %s" % [c.notice,timing,c.last_review])
+		if world.review_today.has(c.job):
+			append_review(world.review_today[c.job])
 	for t in world.pending.values():
 		if id in [t.owner,t.worker]:
 			detail_lines.append("Reserved · %s and %s · %s · %s from %s" % [world.people[t.owner].name,world.people[t.worker].name,t.role,terms_text(t),world.stamp(t.start)])
@@ -636,6 +666,8 @@ func jobs_view():
 		var e: Dictionary = world.events[world.changes[i]]
 		if id in e.actors:
 			detail_lines.append(world.format_event(e))
+			if e.kind=="review":
+				append_review(e.facts)
 
 ## Market and journal views
 
@@ -696,3 +728,118 @@ func journal_view():
 				reasons.append("%s %.2f" % [w.people[worker].name,e.facts.assessments[worker].score])
 			line += " Ranked: "+", ".join(reasons)
 		detail_lines.append(line)
+
+func append_review(f: Dictionary):
+	detail_lines.append("Employer · expected %.2fc output − %.2fc wages · practical %.2f · personal %+.2f · score %.2f vs %.2f" %
+		[f.owner.benefit,f.owner.cost,f.owner.practical,f.owner.personal,f.owner.score,f.owner_floor])
+	detail_lines.append("Worker · expected %.2fc/day of %.2fc promised · affection %+.2f · score %.2f vs %.2f · owed %dc" %
+		[f.worker.income,f.worker.promised,f.worker.social,f.worker.score,f.worker_floor,f.debt])
+	if not f.proposal.is_empty():
+		detail_lines.append("Alternative %s %dc · employer %.2f · worker %.2f · concession %.2f" %
+			[f.proposal.terms,f.proposal.wage,f.proposal.owner,f.proposal.worker,f.proposal.concession])
+
+## Relationship comparison. The observer may follow an unnamed impression without revealing a name.
+func refresh_relationship_controls():
+	for i in 3:
+		var b: Button = buttons["relation"+str(i)]
+		b.visible = tab==5 and i<relation_targets.size()
+		if not b.visible and b.has_focus():
+			buttons.relationships.grab_focus()
+	buttons.follow_relation.visible = tab==5 and relation_target!=-1
+	if not buttons.follow_relation.visible and buttons.follow_relation.has_focus():
+		buttons.relationships.grab_focus()
+
+func select_relation(index: int):
+	if index<relation_targets.size():
+		relation_target = relation_targets[index].id
+		detail_page = 0
+		running = false
+		refresh()
+
+func follow_relation():
+	if relation_target!=-1:
+		follow(IDS.find(relation_target))
+
+func relation_label(n: float, low: String, high: String) -> String:
+	if absf(n)<10.0: return "Neutral"
+	if absf(n)>=65.0: return "Very "+(high if n>0 else low)
+	if absf(n)>=30.0: return high if n>0 else low
+	return "Slightly "+(high if n>0 else low)
+
+func relationships_view():
+	var id: int = IDS[selected]
+	var p: Dictionary = world.people[id]
+	labels.heading.text = "Relationships · "+p.name
+	relation_targets.clear()
+	for target in IDS:
+		if target==id:
+			continue
+		var r: Dictionary = world.social.relation(id,target)
+		var i: Dictionary = world.social.impression(id,target,world.day)
+		if not r.is_empty():
+			relation_targets.append({"id":target,"label":world.social.descriptor(r,world.people[target]),"kind":"Known"})
+		elif not i.is_empty():
+			relation_targets.append({"id":target,"label":i.description,"kind":"Noticed"})
+	relation_targets.sort_custom(func(a,b): return a.kind<b.kind or (a.kind==b.kind and a.id<b.id))
+	var valid := false
+	for item in relation_targets:
+		if item.id==relation_target:
+			valid = true
+	if not valid:
+		relation_target = relation_targets[0].id if not relation_targets.is_empty() else -1
+	for i in relation_targets.size():
+		var b: Button = buttons["relation"+str(i)]
+		var item: Dictionary = relation_targets[i]
+		b.text = item.kind+" · "+item.label
+		b.add_theme_stylebox_override("normal",style(Color("345957"),MINT) if item.id==relation_target else style(PANEL))
+	if relation_target==-1:
+		detail_lines.append("No established relationships or recent impressions.")
+		detail_lines.append("Considering a vacancy does not create contact. Actual encounters can establish acquaintance.")
+		return
+	var t: Dictionary = world.people[relation_target]
+	var r: Dictionary = world.social.relation(id,t.id)
+	var imp: Dictionary = world.social.impression(id,t.id,world.day)
+	var label_text: String = world.social.descriptor(r,t) if not r.is_empty() else imp.description
+	var reverse: Dictionary = world.social.relation(t.id,id)
+	var other: Dictionary = world.social.impression(t.id,id,world.day)
+	detail_lines.append("%s's perspective → %s    |    %s's perspective → %s" % [p.name,label_text,label_text,world.social.descriptor(reverse,p) if not reverse.is_empty() else other.get("description","Stranger")])
+	append_pair(r,reverse,imp,other)
+	detail_lines.append("Recent causes · %s's view" % p.name)
+	append_causes(r,imp,r.get("name_known",false))
+	detail_lines.append("Recent causes · other person's view")
+	append_causes(reverse,other,r.get("name_known",false))
+
+func append_pair(a: Dictionary,b: Dictionary,ai: Dictionary,bi: Dictionary):
+	var values := []
+	for r in [a,b]:
+		if r.is_empty():
+			values.append(["No relationship","No relationship","Not acquainted"])
+		else:
+			var like: float = world.social.affection(r)
+			var trust_value: float = world.social.trust(r)
+			var familiar: float = r.familiarity
+			values.append([relation_label(like,"Cold","Warm")+" (%+.1f)" % like,
+				("No reliability evidence" if r.evidence.is_empty() else relation_label(trust_value,"Distrustful","Trusting")+" (%+.1f)" % trust_value),
+				("Very familiar" if familiar>=75 else ("Familiar" if familiar>=35 else "Acquainted"))+" (%.1f)" % familiar])
+	for i in 3:
+		detail_lines.append("%s   |   %s    ↔    %s" % [["Affection","Trust","Familiarity"][i],values[0][i],values[1][i]])
+	if not ai.is_empty() or not bi.is_empty():
+		detail_lines.append("Temporary impressions expire · %s | %s" % [world.stamp(ai.expires) if not ai.is_empty() else "—",world.stamp(bi.expires) if not bi.is_empty() else "—"])
+	detail_lines.append("Trust reflects observed commitments. Personal disposition and job-specific evidence contribute separately to predictions.")
+
+func append_causes(r: Dictionary,i: Dictionary, named: bool):
+	if r.is_empty():
+		if not i.is_empty():
+			# No names from omniscient event text in the anonymous impression list.
+			detail_lines.append("Noticed · "+world.stamp(world.events[i.last_event].day)+" · "+i.description)
+		else:
+			detail_lines.append("No retained personal evidence.")
+		return
+	for index in range(r.recent.size()-1,-1,-1):
+		var c: Dictionary = r.recent[index]
+		var e: Dictionary = world.events[c.event]
+		var cause: String = e.kind+" · "+c.kind if not named or not r.name_known else String(world.format_event(e)).get_slice("   ",1)
+		if not named and e.kind=="sale":
+			cause = "Sale · %d %s at %dc/unit" % [e.facts.quantity,e.facts.good,e.facts.price]
+		detail_lines.append("#%d · %s · %s · affection %+.1f, trust %+.1f, familiarity %+.1f" %
+			[c.event+1,world.stamp(e.day),cause,c.delta.x,c.delta.y,c.delta.z])
