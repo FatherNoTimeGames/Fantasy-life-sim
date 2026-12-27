@@ -56,4 +56,4 @@ The UI fingerprint compares visible text, visibility, positions, sizes, font siz
 
 **Future comparisons.** The full original test suites and cross-version scripts remain in the archive. The active parity fixture verifies the maintenance milestone. O2b.2a will intentionally change outcomes, so use the reference for comparison and retain tests of unaffected behavior without enforcing identical outcomes for new relationship decisions.
 
-**Pending.** Test touch, controller feel and physical readability on Android and Steam Deck. After reviewing the device playtest, continue O2b.2a with relationships, starting history and employment choices. No scalability work or additional features were introduced.
+**Playtest accepted.** The user reported that the build feels unchanged and approved continuing design. The tested device and input coverage were not specified. Touch, controller feel and physical readability on Android and Steam Deck remain unverified. Continue O2b.2a with relationships, starting history and employment choices. No scalability work or additional features were introduced.

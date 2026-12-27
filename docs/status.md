@@ -1,6 +1,6 @@
 # Status
 
-**O2b.1.4 · Foundation consolidation is implemented and verified headlessly.** [Run](../README.md#o2b14--foundation-consolidation-default) · [Build and results](o2b14-build.md) · [Design](o2-structure.md#o2b14-foundation-consolidation). Device playtest pending.
+**O2b.1.4 · Foundation consolidation is implemented and verified headlessly.** [Run](../README.md#o2b14--foundation-consolidation-default) · [Build and results](o2b14-build.md) · [Design](o2-structure.md#o2b14-foundation-consolidation). User accepted the unchanged feel in playtesting. Physical device coverage is unconfirmed.
 
 **Confirmed scope.** Four residents, two workplaces and Linn’s trading route. Casual shifts, variable and guaranteed jobs, direct offers, notice, review and unpaid wages now run in the default observer. Earlier scenes and comparisons remain runnable in the [archived project](https://github.com/FatherNoTimeGames/Fantasy-life-sim/tree/archive/o2b1.3). One scene is maintained in the active project.
 
@@ -18,9 +18,9 @@
 
 **Relationship growth.** [Varied everyday experiences](simulation.md#relationship-growth-and-lasting-impressions) can build deep friendships without a single pivotal event.
 
-**Next task.** Playtest O2b.1.4 on the tablet and Steam Deck. Compare the accepted seed examples and test navigation. Resume O2b.2a after reviewing the results. Keep all gameplay unchanged in O2b.1.4.
+**Next task.** Resume O2b.2a design. Review the remaining design boundaries and acceptance checks before authorizing implementation. Keep physical device checks open; no further consolidation changes are planned.
 
-**Next increment.** Resume [O2b.2a](o2-structure.md#o2b2-relationships-and-memories), including the [relationship inspector](o2-structure.md#relationship-inspector). Starting tie frequencies and relationship weights remain adjustable. [O2.5](o2-structure.md#build-sequence) follows O2b.4.
+**Next increment.** [O2b.2a](o2-structure.md#o2b2-relationships-and-memories), including the [relationship inspector](o2-structure.md#relationship-inspector). Starting tie frequencies and relationship weights remain adjustable. [O2.5](o2-structure.md#build-sequence) follows O2b.4.
 
 **Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, long-term forgetting, aging, complex personality development and [magic](magic.md) remain outside O2b.2a. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 
