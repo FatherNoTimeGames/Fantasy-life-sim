@@ -14,7 +14,7 @@
 
 **Starting ties.** Generated experiences explain selected relationships. [Complete strangers](simulation.md#first-contact) have no personal relationship entries until meaningful contact. Infer [recognition](simulation.md#attention-and-recognition) from temporary impressions and existing personal history. [Subjective attraction](simulation.md#subjective-attraction) distinguishes initial interest from feelings that develop over time. Both forms of attraction are deferred beyond O2b.2a.
 
-**Next task.** Decide how to show an unnamed regular customer in the inspector. [Test both perspectives](o2-structure.md#o2b2-relationships-and-memories) as visits repeat or stop. Keep the four residents and compare employment access, employer costs and food shortages with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
+**Next task.** Show unnamed impressions as clickable descriptions that let the observer follow the individual without changing the character’s knowledge. [Test both perspectives](o2-structure.md#o2b2-relationships-and-memories) as visits repeat or stop. Keep the four residents and compare employment access, employer costs and food shortages with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
 
 **Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, long-term forgetting, aging, complex personality development and [magic](magic.md) remain outside O2b.2a. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 
