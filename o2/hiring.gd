@@ -43,7 +43,7 @@ static func assessment(owner: Dictionary, applicant: Dictionary, vacancy: Dictio
 	var credibility := clampf(0.45 + 0.08 * owner.disposition + 0.06 * (applicant.charisma - 3)
 		+ 0.06 * (applicant.persuasion - 2) - 0.08 * (expertise - 2), 0.1, 0.9)
 	var strength: int = strength_bonus(vacancy.role, applicant.strength)
-	var estimate := lerpf(2.0, float(applicant.claim), credibility) + strength
+	var estimate := lerpf(2.0, float(applicant.claim), credibility) + strength + float(vacancy.get("batch_bonus",0))
 	var count: int = evidence.get("count", 0)
 	if count:
 		# Firsthand comparable output already includes strength. Blend rather than add.

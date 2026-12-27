@@ -126,7 +126,7 @@ func advance():
 			p.intent = ("Run complete" if individual_motivations else "Week complete") if done() else "Getting ready for work"
 	check_balance()
 
-func post_offers():
+func clear_offers():
 	decision_day = day
 	vacancies.clear()
 	opening_reason.clear()
@@ -136,6 +136,9 @@ func post_offers():
 	rankings.clear()
 	matching.clear()
 	paid_today.clear()
+
+func post_offers():
+	clear_offers()
 	for job in [FARM,BAKERY]:
 		var place: Dictionary = workplaces[job]
 		var p: Dictionary = people[place.owner]
@@ -261,7 +264,7 @@ func work():
 		if commitments.has(job):
 			var shift: Dictionary = commitments[job]
 			var worker: Dictionary = people[shift.worker]
-			var potential: int = maxi(0,worker.skills[place.role] + Hiring.strength_bonus(place.role,worker.strength) - int(worker.hunger >= 2))
+			var potential: int = maxi(0,worker.skills[place.role] + vacancies[job].get("batch_bonus",0) + Hiring.strength_bonus(place.role,worker.strength) - int(worker.hunger >= 2))
 			extra = mini(potential,shift.capacity)
 			assert(not paid_today.has(worker.id))
 			owner.coins -= shift.wage
@@ -271,7 +274,7 @@ func work():
 			if day > 0:
 				stats.paid += 1
 			# A full bin can hide capability; don't treat capped output as a shortfall.
-			var comparable: bool = extra < shift.capacity or shift.capacity >= 4
+			var comparable: bool = extra < shift.capacity or shift.capacity >= 4 + vacancies[job].get("batch_bonus",0)
 			var claim_value: int = application[worker.id][job].claim
 			var event_id := events.size()
 			if comparable:
@@ -362,19 +365,22 @@ func advance_to_significant() -> int:
 		count += 1
 		for i in range(start,events.size()):
 			var event: Dictionary = events[i]
-			if event.kind in ["gift","end","run_end"] or (event.kind == "hire" and event.facts.ranked.size() > 1) or (event.kind == "proposal" and (not event.facts.accepted or event.facts.prior != -1)) or (event.kind == "supper" and event.args[0] != "Everyone ate."):
+			if event.kind in ["gift","end","run_end","visit"] or (event.kind == "hire" and event.facts.ranked.size() > 1) or (event.kind == "proposal" and (not event.facts.accepted or event.facts.prior != -1)) or (event.kind == "supper" and event.args[0] != "Everyone ate."):
 				return count
 	return count
 
 func check_balance():
+	check_local_balance(cash_total,initial_food + reaped - eaten)
+
+func check_local_balance(expected_cash: int, expected_food: int):
 	var coins := 0
 	var food := 0
 	for p in people.values():
 		assert(p.coins >= 0 and p.grain >= 0 and p.bread >= 0)
 		coins += p.coins
 		food += p.grain + p.bread
-	assert(coins == cash_total)
-	assert(food == initial_food + reaped - eaten)
+	assert(coins == expected_cash)
+	assert(food == expected_food)
 	var reserved := []
 	for shift in commitments.values():
 		assert(not reserved.has(shift.worker))

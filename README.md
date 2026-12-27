@@ -1,12 +1,21 @@
 # Fantasy Life Sim · The Hamlet
 
-A simulation-first medieval fantasy life sim, currently a four-person employment observer in Godot 4.8.
+A simulation-first medieval fantasy life sim, currently a four-resident trade and employment observer in Godot 4.8.
 
 ## Run on tablet or Steam Deck
 
 Download the repository ZIP from GitHub, extract it in a writable folder such as Documents, then import the root [project.godot](project.godot) in Godot 4.8 Standard. Press Run Project (F5). No plugins or external assets are required. Use landscape orientation.
 
-### O2b.1.1 · Character sheet (default)
+### O2b.1.2 · Business planning and trade (default)
+
+1. On seed 2 choose **Next visit**. The simulation pauses after the first market, before supper. Open the second Market page with **Next**. Compare Alys’s local requests with Linn’s bread offer. Step once and check the Journal for who missed supper.
+2. Choose **Next visit** again. On day 4 compare what Linn said, what Alys expected and what changed hands. Follow a laborer under **Person** to see paid work, days without openings, refusals and lost competitions.
+3. Try seed 1 on day 3. After dawn check **Decision** and **Market**. Could Oren have met the local target without hiring? See [the experiment and stress tests](docs/o2b12-build.md).
+4. To change visit frequency, stop, open [the trade scene](o2b12/observer.tscn), select **TradeObserver** and expand **Economy** in the Inspector. Change **Interval** from 3 to 5, then run again. Two prior days count toward the first trip. Restore 3 for the examples.
+
+### O2b.1.1 · Character sheet (preserved)
+
+Open [the original character sheet scene](o2b1/refined_observer.tscn) and press F6 for the closed economy.
 
 1. Start on seed 2. Follow Rowan and open **Person** to see his complete character sheet. Neutral traits have category labels; preferences, specific interest contributions and overall interests are distinguished.
 2. **Step** twice. Under **Decision**, compare his reasons for the farm and bakery. His interest in physical work and farming can outweigh a higher wage.

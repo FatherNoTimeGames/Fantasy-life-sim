@@ -48,8 +48,11 @@ func reset():
 	page = 0
 	detail_page = 0
 	tick = 0
-	world = HiringModel.new(current_seed,neutral_hiring,observation_days,individual_motivations,history_days)
+	world = create_world()
 	refresh()
+
+func create_world():
+	return HiringModel.new(current_seed,neutral_hiring,observation_days,individual_motivations,history_days)
 
 func next_event():
 	running = false
@@ -133,13 +136,17 @@ func refresh():
 		labels["role"+str(i)].text = p.role.to_upper() + (" · FOLLOWING" if i == selected else "")
 		labels["name"+str(i)].text = p.name
 		labels["stock"+str(i)].text = "%dc · %d grain · %d bread" % [p.coins,p.grain,p.bread]
-	for i in 3:
-		buttons[["decision","person","journal"][i]].add_theme_stylebox_override("normal",style(Color("345957"),MINT) if tab == i else style(PANEL))
+	var tabs := ["decision","person","journal"]
+	if buttons.has("market"):
+		tabs.append("market")
+	for i in tabs.size():
+		buttons[tabs[i]].add_theme_stylebox_override("normal",style(Color("345957"),MINT) if tab == i else style(PANEL))
 	detail_lines.clear()
 	match tab:
 		0: decision_view()
 		1: person_view()
 		2: pass
+		3: market_view()
 	page_count = maxi(1,ceili((w.events.size() if tab == 2 else detail_lines.size())/8.0))
 	if tab == 2:
 		detail_page = clampi(detail_page,0,page_count-1)
@@ -156,6 +163,9 @@ func refresh():
 		buttons.decision.grab_focus()
 	buttons.prev.disabled = detail_page == 0
 	buttons.next.disabled = detail_page == pages-1
+
+func market_view():
+	pass
 
 func decision_view():
 	var w = world
