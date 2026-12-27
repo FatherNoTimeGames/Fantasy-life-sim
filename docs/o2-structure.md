@@ -30,7 +30,7 @@ Keep actual outcomes, individual knowledge and observer explanations distinct. A
 
 For O2 retain the full short journal and compact personal summaries. Keep links to the event behind each significant change. Later, summarize routine repetitions while retaining unresolved promises, consequential changes and facts needed to explain them. Test compaction before discarding evidence.
 
-**Proposed O2 personality subset.** Use Suspicious–Trusting for initial credibility, Selfish–Generous for sharing, Dishonest–Honest for exaggeration and Content–Ambitious for willingness to pursue a better opportunity. Keep actual goals separate from the intensity of pursuit. Hold the other suggested spectrums until there is a decision to test. Avoid a second reward for the same family tie, strength, claim or work record.
+**Proposed O2 personality subset.** Use Suspicious–Trusting for initial credibility, Selfish–Generous for sharing, Dishonest–Honest for exaggeration and Content–Ambitious for willingness to pursue a better opportunity. In O2b.2, test [Reserved–Outspoken](simulation.md#reserved-and-outspoken) when a person considers voicing a judgment about repayment. Keep actual goals separate from the intensity of pursuit. Hold the other suggested spectrums until there is a decision to test. Avoid a second reward for the same family tie, strength, claim or work record.
 
 ## Observer comparison
 

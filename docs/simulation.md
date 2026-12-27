@@ -101,9 +101,19 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Confirmed.** Every character has a position on a small set of personality spectrums. Each spectrum represents opposing tendencies with one current descriptor. Optional traits describe distinctive characteristics that only some people possess. This gives everyone a common basis for decisions while preserving individual differences. Whether a trait can change during life is a separate question from whether everyone has it.
 
-**Confirmed.** [Trust toward strangers](#trust-toward-strangers), [compassion](#personal-conscience) and [reflectiveness](#reflectiveness) are universal spectrums.
+**Confirmed.** [Trust toward strangers](#trust-toward-strangers), [compassion](#personal-conscience), [reflectiveness](#reflectiveness) and [Reserved–Outspoken](#reserved-and-outspoken) are universal spectrums.
 
 **Open.** Additional pairs, optional traits and the display of neutral positions remain open. For O2, evaluate each proposed spectrum against a concrete hiring or work decision.
+
+### Reserved and outspoken
+
+**Confirmed.** Everyone has a tendency to volunteer or withhold personal thoughts. Use Very Reserved, Reserved, Slightly Reserved, Neutral, Slightly Outspoken, Outspoken and Very Outspoken. Neutral leaves the choice to the circumstances. Even at either extreme, a person can choose to speak or stay silent.
+
+Keep willingness to speak separate from honesty and persuasion. An honest, reserved worker may leave a misunderstanding uncorrected. An outspoken worker may raise the subject freely and still fail to convince the listener. Apply this trait once when deciding whether to voice a judgment. Speaking up alone adds no credibility.
+
+**Provisional O2b.2 test.** At an opportunity to [discuss a favor](#speaking-about-favors), weigh the relationship, urgency, sensitivity and expected consequences alongside the tendency to speak up. Hold Mara’s view of repayment fixed and vary her willingness to volunteer it. Alys can respond to what she hears and observes. The observer can inspect why Mara spoke or stayed silent.
+
+**Open.** Starting distribution, how the tendency develops and how a direct question changes the decision.
 
 ### Reflectiveness
 
@@ -242,7 +252,7 @@ Alys gives Mara a loaf when Mara has no supper. Later Mara passes up a better of
 
 **Proposed O2b.2 check.** Hold the gift, completed shift and Mara’s private judgment fixed. Compare Mara telling Alys she considers them even with Mara saying nothing. Alys can observe the shift in both cases. Only in the first does she hear Mara’s claim. She learns about the rejected offer only if it is disclosed or she has independent evidence. The observer should be able to explain what each person knew.
 
-**Open.** Which personality tendencies and circumstances govern speaking up? Start with a small test around giving and returning help. Deliberate misrepresentation about favors and wider conversation remain separate scope decisions.
+**Open.** When should each person have a chance to speak or ask about repayment? See [Reserved–Outspoken](#reserved-and-outspoken) for the proposed test. Deliberate misrepresentation about favors and wider conversation remain separate scope decisions.
 
 ### Relationship growth and lasting impressions
 
