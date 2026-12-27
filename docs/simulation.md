@@ -240,7 +240,9 @@ Alys can recognize a regular bread buyer without knowing her name. The buyer may
 
 **Confirmed duration.** An unreinforced impression fades quickly. Repeated encounters can refresh one impression without storing each visit. Expiration leaves existing relationships and meaningful memories intact.
 
-**Provisional.** Check expiration when an impression is used and clear stale entries periodically. The exact duration and how to display an unnamed person remain open.
+**Confirmed inspector behavior.** Show temporary impressions separately from established relationships, using the description the observed character could give (such as “regular bread customer” or “tall stranger”), without displaying an unknown name. Selecting that description lets the simulation observer begin following the actual individual. This is observer navigation only: it does not reveal the identity to the original character, establish acquaintance, extend an impression, or alter simulation state. Verify that selecting an unnamed impression changes the followed person while the original character's knowledge remains unchanged.
+
+**Provisional.** Check expiration when an impression is used and clear stale entries periodically. The exact duration remains open.
 
 **Deferred.** A distinctive feature may catch someone’s attention or spark [personal interest](#subjective-attraction). A tall figure might stand out in a crowd, or an elf might be memorable to someone who rarely sees elves. Use existing encounters for the four-resident test. Leave out recognition rolls, mistaken identity, detailed facial recognition, continuous crowd comparisons and records of every passing encounter. These add work for each person encountered without helping test how relationships affect choices.
 
