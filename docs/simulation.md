@@ -238,11 +238,15 @@ Create a personal relationship entry for each participant who has meaningful con
 
 ### Subjective attraction
 
-**Confirmed direction.** Do not assign a universal attractiveness or beauty score to characters. Attraction is a directional, subjective judgment arising from the observer's personality, individual preferences and experience. A person might prefer blonde hair, tall or strong builds, glasses, visible scars or a particular physical condition; another may prefer the opposite or care about entirely different characteristics. These are examples of personal preferences, not predefined standards of beauty. Distinctiveness can draw attention without implying attraction.
+**Confirmed direction.** Attraction can give someone a reason to start an interaction. Personality and circumstances shape whether they approach, ask a friend for an introduction or let the moment pass. The other person may never notice or share that interest.
 
-Physical observations may shape initial interest before any introduction. As the observer learns more through interactions or other credible information, attraction can increase, diminish or change for reasons unrelated to appearance. A character who values intelligence or charisma may become attracted to someone only after discovering those qualities. Use what the observer actually knows or believes, not hidden objective attributes. Attraction, affection, trust, familiarity and recognition remain distinct; an observer's interest need not be mutual or result in pursuit.
+Attraction is subjective. There is no universal beauty score. An observer might be drawn to blonde hair, height, a strong build, glasses, scars or a particular physical condition. Someone else may prefer the opposite or care little about appearance. A distinctive feature can be memorable without being attractive.
 
-**Deferred.** Exact preference generation, representation, strength, change over time, and the mechanics of courtship remain open; do not implement an attractiveness gauge or add this system to the four-resident O2b.2a test.
+Interest can also arise or change later. Someone who values intelligence might first take an interest in a familiar customer after hearing her settle a difficult dispute. Use what the observer has seen, heard or come to believe about her. Hidden attributes supply no evidence.
+
+**Lasting consequences.** What happens between people shapes their relationship. Attraction itself gives no ongoing bonus to affection, trust or future decisions. If two people have the same conversation under otherwise identical conditions, the relationship changes should be the same whether attraction or chance brought them together.
+
+**Deferred.** Exact preference generation, representation, strength, change over time, and the mechanics of courtship remain open. Attraction is outside the four-resident O2b.2a test.
 
 ### General trust and relevant memories
 
