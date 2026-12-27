@@ -1,6 +1,6 @@
 # Status
 
-**O2b.1.3 · Continuing employment implemented. Awaiting playtest.** [Run](../README.md#o2b13--continuing-employment-default) · [Build and results](o2b13-build.md) · [Design](o2-structure.md#o2b13-continuing-employment)
+**O2b.1.3 · Continuing employment implemented. Accepted by Tanner for this iteration.** [Run](../README.md#o2b13--continuing-employment-default) · [Build and results](o2b13-build.md) · [Design](o2-structure.md#o2b13-continuing-employment)
 
 **Confirmed scope.** Four residents, two workplaces and Linn’s trading route. Casual shifts, variable and guaranteed jobs, direct offers, notice, review and unpaid wages now run in the default observer. [O2b.1.2](o2b12-build.md) and all earlier scenes remain runnable via F6.
 
@@ -8,7 +8,7 @@
 
 **Open questions.** Fewer unfamiliar employer-worker pairs shared a first shift. More owners finished below initial cash, though total owner cash rose substantially. Staffing still uses the trade scene’s base wage affordability test even for guaranteed workers. Wage, review and notice settings are provisional.
 
-**Next task.** Playtest [seeds 2, 37 and 119](o2b13-build.md#playtest). Can the observer explain a guaranteed idle day, a move to a lower wage and a breach of notice? Discuss the effects on access to work and employer costs before proceeding. [O2b.2](o2-structure.md#o2b-playtest-plan) remains on hold. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
+**Next task.** Design [O2b.2 relationships and memories](o2-structure.md#o2b-playtest-plan) with the four-resident economy intact. Review event-driven relationship changes and the single-memory comparison before implementation. Carry forward the employment access, employer cost and staffing questions as comparison measures. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
 
 **Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [personal history](simulation.md#experience-and-worldview), households, broader relationship changes and [magic](magic.md) remain outside this build. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 
