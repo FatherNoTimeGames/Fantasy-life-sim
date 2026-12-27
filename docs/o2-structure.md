@@ -122,14 +122,14 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 ### O2b.1.4 Foundation consolidation
 
-**Confirmed maintenance milestone before O2b.2a.** Can we maintain one active simulation and observer while reproducing the [accepted O2b.1.3 build](o2b13-build.md)? The current observer spans five generations of scripts and the simulation spans three. Relationships will affect decisions and displays across those layers. Consolidate now to give each rule one home.
+**Implemented maintenance milestone before O2b.2a.** See [verification and archive](o2b14-build.md). Can we maintain one active simulation and observer while reproducing the [accepted O2b.1.3 build](o2b13-build.md)? Before consolidation the observer spanned five generations of scripts and the simulation spanned three. Relationships will affect decisions and displays across those layers. Consolidate now to give each rule one home.
 
 **Implementation order**
 
-1. Tag and verify the pre-consolidation revision containing all six runnable scenes. Record how to launch each from the tag. Capture baseline results before changing scripts. Preserve earlier comparisons in the tagged project.
+1. Preserve and verify the pre-consolidation revision containing all six runnable scenes. Record how to launch each from that revision. Capture baseline results before changing scripts. Preserve earlier comparisons in the archived project.
 2. Trace the active overrides and initialization order. Consolidate the simulation by responsibility, retaining hiring, motivations, trade, employment terms and payroll. Preserve random draws, event order, balances and Inspector settings. Verify simulation parity before changing presentation.
 3. Consolidate the active observer, keeping the character sheet, decision explanations, journal, jobs, navigation, playback and input behavior. Adapt useful regression tests to the current project. Check the same simulations at different speeds and with different residents selected.
-4. Compare seeded runs against the tagged baseline. Retire obsolete entry points only after verification. Update paths, run instructions and historical links together. Use Git tags for historical builds going forward.
+4. Compare seeded runs against the archived baseline. Retire obsolete entry points only after verification. Update paths, run instructions and historical links together. Use verified Git revision references for historical builds going forward. Prefer tags when available.
 
 **Acceptance.** Use the same Godot version, settings, two prior days and seeds 1–500. Compare each seed at days 7, 30 and 90, including generated residents, job decisions, wages, outstanding balances, stocks, cash and meals. Check the [documented scenarios and totals](o2b13-build.md#results). Investigate any divergence even if aggregate totals match. Verify focus, touch, controller and layout on Android and Steam Deck during device playtesting. Keep outstanding device checks visible.
 

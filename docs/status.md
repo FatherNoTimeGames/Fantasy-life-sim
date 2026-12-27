@@ -1,10 +1,10 @@
 # Status
 
-**O2b.1.4 · [Foundation consolidation](o2-structure.md#o2b14-foundation-consolidation) is approved and ready to begin.** O2b.1.3 remains the accepted playable build. [Run](../README.md#o2b13--continuing-employment-default) · [Build and results](o2b13-build.md) · [Design](o2-structure.md#o2b13-continuing-employment)
+**O2b.1.4 · Foundation consolidation is implemented and verified headlessly.** [Run](../README.md#o2b14--foundation-consolidation-default) · [Build and results](o2b14-build.md) · [Design](o2-structure.md#o2b14-foundation-consolidation). Device playtest pending.
 
-**Confirmed scope.** Four residents, two workplaces and Linn’s trading route. Casual shifts, variable and guaranteed jobs, direct offers, notice, review and unpaid wages now run in the default observer. [O2b.1.2](o2b12-build.md) and all earlier scenes remain runnable via F6.
+**Confirmed scope.** Four residents, two workplaces and Linn’s trading route. Casual shifts, variable and guaranteed jobs, direct offers, notice, review and unpaid wages now run in the default observer. Earlier scenes and comparisons remain runnable in the [archived project](https://github.com/FatherNoTimeGames/Fantasy-life-sim/tree/archive/o2b1.3). One scene is maintained in the active project.
 
-**Verified.** In [500 matched seeds](o2b13-build.md#results) over 90 days, runs with a week without current pay fell from 270 to 180. Missed meals fell from 6,624 to 4,023. Most additional paid days came from guaranteed downtime. All 11 headless suites passed. Touch, controller feel and physical layout on Android and Steam Deck still need device testing.
+**Verified.** In [500 matched seeds](o2b13-build.md#results) over 90 days, runs with a week without current pay fell from 270 to 180. Missed meals fell from 6,624 to 4,023. Most additional paid days came from guaranteed downtime. O2b.1.4 matched all 500 seeds at generation, after prehistory and at days 7, 30 and 90. The active model and observer checks passed. Touch, controller feel and physical layout on Android and Steam Deck still need device testing.
 
 **Open questions.** Fewer unfamiliar employer-worker pairs shared a first shift. More owners finished below initial cash, though total owner cash rose substantially. Staffing still uses the trade scene’s base wage affordability test even for guaranteed workers. Wage, review and notice settings are provisional.
 
@@ -18,12 +18,12 @@
 
 **Relationship growth.** [Varied everyday experiences](simulation.md#relationship-growth-and-lasting-impressions) can build deep friendships without a single pivotal event.
 
-**Next task.** Preserve all six scenes in a verified Git tag and capture the O2b.1.3 baseline. Consolidate the simulation first, then the observer. Keep one active build going forward.
+**Next task.** Playtest O2b.1.4 on the tablet and Steam Deck. Compare the accepted seed examples and test navigation. Resume O2b.2a after reviewing the results. Keep all gameplay unchanged in O2b.1.4.
 
-**After consolidation.** Resume [O2b.2a](o2-structure.md#o2b2-relationships-and-memories), including the [relationship inspector](o2-structure.md#relationship-inspector). Starting tie frequencies and relationship weights remain adjustable. [O2.5](o2-structure.md#build-sequence) follows O2b.4.
+**Next increment.** Resume [O2b.2a](o2-structure.md#o2b2-relationships-and-memories), including the [relationship inspector](o2-structure.md#relationship-inspector). Starting tie frequencies and relationship weights remain adjustable. [O2.5](o2-structure.md#build-sequence) follows O2b.4.
 
 **Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, long-term forgetting, aging, complex personality development and [magic](magic.md) remain outside O2b.2a. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 
 ## Audits
 
-Reviewed [c696ef0](https://github.com/FatherNoTimeGames/Fantasy-life-sim/commit/c696ef075112b7eeba68f330b17df75848a1e114), 19 commits after 9a2731b. This documentation update completes the 20-commit cycle. Reviewed the design, build notes, playtest scope, local links and Godot dependencies. All 11 Godot 4.8 headless suites, both 500-seed comparisons and all six scene launch checks passed on the existing builds. O2b.2a remains in design. Count subsequent commits from c696ef0, including this update. Repeat at 20 commits or the next major milestone.
+Reviewed [61430c2](https://github.com/FatherNoTimeGames/Fantasy-life-sim/commit/61430c255e99f3b112240c676ef25a1575667abb) and the O2b.1.4 consolidation. This milestone update verifies the active project and references to the preserved build. Compared world snapshots and interface state with O2b.1.3 and ran the active regression checks. See [results](o2b14-build.md#verification). Physical device checks remain open. Count subsequent commits from 61430c2, including this update. Repeat at 20 commits or the next major milestone.

@@ -2,7 +2,7 @@
 
 **Confirmed prototype question.** Can an observer explain why a person accepted less pay, see the cost to someone else and predict when that choice would reverse?
 
-[Run the current build](../README.md) · [Implemented rules and checks](o1-build.md)
+[Run the original O1 build](https://github.com/FatherNoTimeGames/Fantasy-life-sim/blob/61430c255e99f3b112240c676ef25a1575667abb/README.md#o1--gift-and-loyalty-preserved) · [Implemented rules and checks](o1-build.md) · [Current build](../README.md)
 
 ## A week in one hamlet
 

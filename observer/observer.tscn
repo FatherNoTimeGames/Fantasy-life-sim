@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://observer/observer.gd" id="1"]
+
+[ext_resource type="Script" path="res://simulation/economy/settings.gd" id="2"]
+
+[ext_resource type="Script" path="res://simulation/employment/terms.gd" id="3"]
+
+[sub_resource type="Resource" id="Employment"]
+script = ExtResource("3")
+
+[sub_resource type="Resource" id="Economy"]
+script = ExtResource("2")
+
+[node name="HamletObserver" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+starting_seed = 2
+individual_motivations = true
+economy = SubResource("Economy")
+employment = SubResource("Employment")
