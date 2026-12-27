@@ -1,6 +1,6 @@
 # O2b.1.2 · Business planning and trade
 
-**Implemented, awaiting playtest.** [Run](../README.md#o2b12--business-planning-and-trade-default) · [Design question and boundaries](o2-structure.md#o2b12-experiment) · [Preserved baseline](o2b1-build.md)
+**Preserved for comparison with [continuing employment](o2b13-build.md).** [Run](../README.md#o2b12--business-planning-and-trade-preserved) · [Design question and boundaries](o2-structure.md#o2b12-experiment) · [Preserved baseline](o2b1-build.md)
 
 ## Playtest
 

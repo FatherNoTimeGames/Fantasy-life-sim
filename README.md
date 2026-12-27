@@ -6,7 +6,16 @@ A simulation-first medieval fantasy life sim, currently a four-resident trade an
 
 Download the repository ZIP from GitHub, extract it in a writable folder such as Documents, then import the root [project.godot](project.godot) in Godot 4.8 Standard. Press Run Project (F5). No plugins or external assets are required. Use landscape orientation.
 
-### O2b.1.2 · Business planning and trade (default)
+### O2b.1.3 · Continuing employment (default)
+
+1. Start on seed 2. Select Mara and open **Jobs**. She already works for Tobin. Compare day 2 after work with day 4 after dawn. What changed about her pay?
+2. Choose **Seed…** and enter **37**. Follow Bren, open **Decision** and press **Step** twice. Compare Nell’s offer with his existing farm job. Step again, then open **Jobs** to see when he can start. Follow him through day 3.
+3. Try **119** on day 6 for a different response to notice. **Next event** pauses on agreement changes and opens the Journal. The [playtest guide and results](docs/o2b13-build.md) explain the choices.
+4. To see a longer run, stop, open [the employment scene](o2b13/observer.tscn), select **EmploymentObserver** and set **Observation Days** to 14. On seed 2 check Mara’s pay after work on day 8. For a comparison, expand **Employment** and change **Max Notice** from 2 to 0. Restart seed 37. Restore 2 for the examples.
+
+### O2b.1.2 · Business planning and trade (preserved)
+
+Open [the trade scene](o2b12/observer.tscn) and press F6 to run the daily hiring comparison.
 
 1. On seed 2 choose **Next visit**. The simulation pauses after the first market, before supper. Open the second Market page with **Next**. Compare Alys’s local requests with Linn’s bread offer. Step once and check the Journal for who missed supper.
 2. Choose **Next visit** again. On day 4 compare what Linn said, what Alys expected and what changed hands. Follow a laborer under **Person** to see paid work, days without openings, refusals and lost competitions.

@@ -90,6 +90,15 @@ func post_offers():
 		plan[good] = {"job":job,"open":open,"wage":wage,"stock":stock,"goal":p.goal,"local":local,
 			"target":target,"days":days,"estimate":expected,"said":route.intention.get(good,-1),
 			"orders":history[good].orders,"weight":forecast_weight(p),"day":day,"why":why}
+	publish_openings()
+
+func publish_openings():
+	for job in [FARM,BAKERY]:
+		var place: Dictionary = workplaces[job]
+		var p: Dictionary = people[place.owner]
+		var good: String = place.good
+		var wage: int = plan[good].wage
+		var open: bool = plan[good].open
 		p.intent = "Offering %dc" % wage if open else "Working alone"
 		note("opening",[p.id],[p.name,"offers %dc" % wage if open else "passes",opening_reason[job]],plan[good].duplicate())
 	if day>0:
@@ -99,6 +108,9 @@ func work():
 	var before: int = people[12].bread
 	super.work()
 	baked += people[12].bread-before
+	finish_work()
+
+func finish_work():
 	if day>0:
 		for id in WORKERS:
 			var reason := "paid"

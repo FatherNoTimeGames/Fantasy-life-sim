@@ -264,7 +264,8 @@ func work():
 		if commitments.has(job):
 			var shift: Dictionary = commitments[job]
 			var worker: Dictionary = people[shift.worker]
-			var potential: int = maxi(0,worker.skills[place.role] + vacancies[job].get("batch_bonus",0) + Hiring.strength_bonus(place.role,worker.strength) - int(worker.hunger >= 2))
+			var bonus: int = shift.bonus if shift.has("bonus") else vacancies[job].get("batch_bonus",0)
+			var potential: int = maxi(0,worker.skills[place.role] + bonus + Hiring.strength_bonus(place.role,worker.strength) - int(worker.hunger >= 2))
 			extra = mini(potential,shift.capacity)
 			assert(not paid_today.has(worker.id))
 			owner.coins -= shift.wage
@@ -274,8 +275,8 @@ func work():
 			if day > 0:
 				stats.paid += 1
 			# A full bin can hide capability; don't treat capped output as a shortfall.
-			var comparable: bool = extra < shift.capacity or shift.capacity >= 4 + vacancies[job].get("batch_bonus",0)
-			var claim_value: int = application[worker.id][job].claim
+			var comparable: bool = extra < shift.capacity or shift.capacity >= 4 + bonus
+			var claim_value: int = shift.claim if shift.has("claim") else application[worker.id][job].claim
 			var event_id := events.size()
 			if comparable:
 				if not evidence.has(owner.id):
@@ -365,7 +366,7 @@ func advance_to_significant() -> int:
 		count += 1
 		for i in range(start,events.size()):
 			var event: Dictionary = events[i]
-			if event.kind in ["gift","end","run_end","visit"] or (event.kind == "hire" and event.facts.ranked.size() > 1) or (event.kind == "proposal" and (not event.facts.accepted or event.facts.prior != -1)) or (event.kind == "supper" and event.args[0] != "Everyone ate."):
+			if event.kind in ["gift","end","run_end","visit","agreement","arrears"] or (event.kind == "hire" and event.facts.ranked.size() > 1) or (event.kind == "proposal" and (not event.facts.accepted or event.facts.prior != -1)) or (event.kind == "supper" and event.args[0] != "Everyone ate."):
 				return count
 	return count
 

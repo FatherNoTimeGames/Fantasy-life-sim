@@ -139,6 +139,8 @@ func refresh():
 	var tabs := ["decision","person","journal"]
 	if buttons.has("market"):
 		tabs.append("market")
+	if buttons.has("jobs"):
+		tabs.append("jobs")
 	for i in tabs.size():
 		buttons[tabs[i]].add_theme_stylebox_override("normal",style(Color("345957"),MINT) if tab == i else style(PANEL))
 	detail_lines.clear()
@@ -147,6 +149,7 @@ func refresh():
 		1: person_view()
 		2: pass
 		3: market_view()
+		4: jobs_view()
 	page_count = maxi(1,ceili((w.events.size() if tab == 2 else detail_lines.size())/8.0))
 	if tab == 2:
 		detail_page = clampi(detail_page,0,page_count-1)
@@ -163,6 +166,9 @@ func refresh():
 		buttons.decision.grab_focus()
 	buttons.prev.disabled = detail_page == 0
 	buttons.next.disabled = detail_page == pages-1
+
+func jobs_view():
+	pass
 
 func market_view():
 	pass
