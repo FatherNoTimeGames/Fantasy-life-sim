@@ -63,13 +63,19 @@ Count days with zero, one and two vacancies. Separate no offers, declined work, 
 
 **Confirmed direction.** In ordinary conditions, steady work should cover basic needs, allow modest savings and leave room for occasional time off. Local circumstances can produce hardship or prosperity. The [current economy](o2b1-build.md#verification-and-economy-review) remains a stress case.
 
-Owners can build surplus for expected local sales and visiting merchants. A minimum reserve protects against shortages. Reaching it alone should never rule out profitable production. Owners must reason from information available to them. See [merchant forecasts](#merchant-forecasts) for the agreed information model. Merchant prices and the treatment of competing local needs remain open.
+Owners can build surplus for expected local sales and visiting merchants. A minimum reserve protects against shortages. Reaching it alone should never rule out profitable production. Owners must reason from information available to them. See [merchant forecasts](#merchant-forecasts) for the agreed information model. Merchant prices remain open.
 
 Keep casual shifts alongside continuing jobs. Both parties must agree to the terms. Guaranteed pay continues during downtime until the agreement ends. Under variable work, the worker keeps the position, earns pay for assigned shifts and can take other work on free days. These terms give someone who values security a reason to accept lower pay. Continuing jobs persist between decisions. Reconsideration triggers, notice and inability to pay remain open.
 
 If Rowan accepts a regular farm job, Alys can still offer Mara a shift or work alone. Mara can decline. Track paid days and unmet demand alongside public vacancies, since a filled job can produce a day with no openings.
 
 **Provisional sequence.** Test whether anticipated sales sustain profitable hiring with four residents, then test continuing jobs through a slowdown. Consider a fifth resident and subsistence options separately if the labor market stalls. No implementation approved yet.
+
+### Allocation between local buyers and merchants
+
+**Confirmed.** Sellers allocate stock by individual judgment. Consider immediate financial returns, desired reserves, expected local and external demand, personal values, relationships and longer-term consequences. Ordinary sellers should generally find dependable local commercial relationships valuable, but can favor exports when their circumstances and priorities warrant it. A reserve is a seller's planning goal; it need not be a hard prohibition on selling. For O2b.1.2 approximate these choices using existing motivations, available demand information and relevant existing traits; do not implement broad moral or relationship dynamics. Show the reasons for any refusal, retained stock or sale.
+
+**Deferred.** Local laws, customs and cultural expectations can shape what sellers consider acceptable, as can richer morality and relationship systems. They may influence incentives, obligations or permitted transactions.
 
 ### Merchant forecasts
 
@@ -79,7 +85,7 @@ For the first experiment, represent one visiting trader with a stable identity, 
 
 **Deferred.** Formal advance contracts, wider rumor networks, detailed merchant attributes and skills, and fully simulated destination settlements. Eventually distinguish rumor, observation, informal intention and agreed obligation. The abstract market can later be replaced by actual distant economies.
 
-**Open.** Visit frequency, the size of purchases, cargo mix, price and wage balance, how owners prioritize local consumption versus export, and numerical forecast weights. Decide the next small test before implementation.
+**Open.** Visit frequency, the size of purchases, cargo mix, price and wage balance, numerical forecast weights and allocation weights. Decide the next small test before implementation.
 
 ## Build sequence
 
