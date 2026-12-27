@@ -147,7 +147,7 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 **Proposed checks before moving on**
 
-- **2a.** Show each person’s starting view and the events behind later changes. Keep a reference to each cause so 2b can revisit it. Use repeated bread purchases to test [recognition](simulation.md#attention-and-recognition) from the buyer’s and seller’s perspectives. Verify that knowing a person well can coexist with low trust and that ordinary trade alone cannot create a close friendship. Check access to first shifts, employer costs and food shortages against the accepted baseline.
+- **2a.** Show each person’s starting view and the events behind later changes. Keep a reference to each cause so 2b can revisit it. Inspect [recognition](simulation.md#attention-and-recognition) from both sides of the bakery counter. Check that repeat visits can refresh one impression without revealing a name or creating a relationship. Stop visits and verify that the impression expires. Repeat after a meaningful introduction and verify that the relationship survives. Verify that knowing a person well can coexist with low trust and that ordinary trade alone cannot create a close friendship. Check access to first shifts, employer costs and food shortages against the accepted baseline.
 - **2b.** Find both a changed decision and one where other considerations prevail. Replaying the original should reproduce the same outcome. Use voluntary food sharing as a second opportunity to return a kindness outside hiring.
 - **2c.** Show what was said, what each person believed and which evidence each could access. Check that changing private intent alone leaves the listener’s judgment unchanged when all observable evidence stays the same.
 

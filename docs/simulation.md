@@ -228,15 +228,21 @@ Create a personal relationship entry for each participant who has meaningful con
 
 ### Attention and recognition
 
-**Confirmed direction.** Repeated minor encounters can build recognition without keeping a separate personal memory of every encounter. Alys may recognize a regular bread buyer before learning her name. Observable physical features can draw attention, make someone memorable or spark personal interest without an introduction.
+**Confirmed for O2b.2a.** Describe recognition from each observer’s perspective using the information already available. These descriptions require no separate score or progression through levels.
 
-**Confirmed duration.** A first glimpse leaves a short-lived impression. If the observer takes no action and has no further encounters, that initial recognition fades. Repeated encounters can build recognition even if nobody pursues a personal interest. Losing a passing impression leaves established knowledge and relationships intact.
+| Description | What the observer retains |
+|---|---|
+| Stranger | No personal record. Merely passing someone creates nothing. |
+| Noticed | A brief impression from an encounter that caught the observer’s attention. |
+| Known | An existing relationship or a meaningful personal memory identifies the person. |
 
-**Proposed interpretation.** Distinguish what stands out in the setting from what matters to the observer. A tall, broad figure might stand out above a crowd. An elf might catch the attention of someone who rarely sees elves. A king might notice a woman he finds attractive. His preferences, circumstances and willingness to act shape what he does next. The other person may never notice him. These examples illustrate the general rule. Crowds, new peoples, courtship and royalty are outside the four-resident test.
+Alys can recognize a regular bread buyer without knowing her name. The buyer may barely remember Alys. Recognition alone supplies no name, affection, trust, knowledge of ability or reciprocal acquaintance. A [meaningful conversation](#first-contact) can take two strangers straight to a personal relationship.
 
-**Provisional.** One striking encounter or several ordinary ones can leave a recognizable impression. Keep small, temporary summaries only for people actually noticed during existing encounters. Let a recognizable face be a one-sided observation until meaningful contact. Recognition alone supplies no name, mutual acquaintance, affection, trust or knowledge of hidden abilities. Remembering a striking feature can still leave the observer unsure which individual they saw.
+**Confirmed duration.** An unreinforced impression fades quickly. Repeated encounters can refresh one impression without storing each visit. Expiration leaves existing relationships and meaningful memories intact.
 
-**Open.** How to show a recognized face whose name is unknown, how quickly a brief impression fades and which physical cues to test first.
+**Provisional.** Check expiration when an impression is used and clear stale entries periodically. The exact duration and how to display an unnamed person remain open.
+
+**Deferred.** A distinctive feature may catch someone’s attention or spark [personal interest](#subjective-attraction). A tall figure might stand out in a crowd, or an elf might be memorable to someone who rarely sees elves. Use existing encounters for the four-resident test. Leave out recognition rolls, mistaken identity, detailed facial recognition, continuous crowd comparisons and records of every passing encounter. These add work for each person encountered without helping test how relationships affect choices.
 
 ### Subjective attraction
 
