@@ -237,6 +237,8 @@ A profession supplies opportunities, requirements and outputs. Reuse the same ch
 
 Two siblings might grow up hearing that the crown saved their village during a famine. One credits the king. The other remembers who actually brought food to their door and credits the butcher. The same relief effort can shape their choices differently.
 
+**Confirmed principle.** People make predictions using evidence they could have obtained. Separate actual world conditions, communicated information, expectations and outcomes. People can reason incorrectly about truthful information, and circumstances can change after a sincere prediction. Apply this to [merchant forecasts](o2-structure.md#merchant-forecasts) and later to other systems such as politics, military decisions and magic.
+
 **Provisional implementation.** Share common accounts and store individual exposure, significant experiences and departures from group views where needed. Preserve what a person could have learned at the time. Reconsider beliefs when relevant evidence arrives or the person reflects. Use the resulting belief in decisions without awarding the same event an extra bonus. Measure memory and processing costs before expanding the population.
 
 **Deferred beyond O2b.** Large-scale news, politics, folklore and superstition. How beliefs spread, persist and generalize from a particular person to a group or institution remains open.

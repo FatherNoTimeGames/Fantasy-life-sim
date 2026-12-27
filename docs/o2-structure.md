@@ -63,7 +63,7 @@ Count days with zero, one and two vacancies. Separate no offers, declined work, 
 
 **Confirmed direction.** In ordinary conditions, steady work should cover basic needs, allow modest savings and leave room for occasional time off. Local circumstances can produce hardship or prosperity. The [current economy](o2b1-build.md#verification-and-economy-review) remains a stress case.
 
-Owners can build surplus for expected local sales and visiting merchants. A minimum reserve protects against shortages. Reaching it alone should never rule out profitable production. Owners must reason from information available to them. Forecasting, merchant prices and the treatment of competing local needs remain open.
+Owners can build surplus for expected local sales and visiting merchants. A minimum reserve protects against shortages. Reaching it alone should never rule out profitable production. Owners must reason from information available to them. See [merchant forecasts](#merchant-forecasts) for the agreed information model. Merchant prices and the treatment of competing local needs remain open.
 
 Keep casual shifts alongside continuing jobs. Both parties must agree to the terms. Guaranteed pay continues during downtime until the agreement ends. Under variable work, the worker keeps the position, earns pay for assigned shifts and can take other work on free days. These terms give someone who values security a reason to accept lower pay. Continuing jobs persist between decisions. Reconsideration triggers, notice and inability to pay remain open.
 
@@ -71,9 +71,19 @@ If Rowan accepts a regular farm job, Alys can still offer Mara a shift or work a
 
 **Provisional sequence.** Test whether anticipated sales sustain profitable hiring with four residents, then test continuing jobs through a slowdown. Consider a fifth resident and subsistence options separately if the labor market stalls. No implementation approved yet.
 
+### Merchant forecasts
+
+**Confirmed direction for O2b.1.2.** A recurring merchant has limited funds and cargo capacity, trades against an abstract external market and uses observed prior sales and communicated purchase intentions to estimate future demand. A shopkeeper combines their own history of demand with the merchant's intentions, considering uncertainty and relevant personal traits. Actual demand can change before the next visit. Neither seller nor merchant has privileged knowledge of future conditions. A sincere estimate that proves wrong is different from a broken agreement or deliberate deception.
+
+For the first experiment, represent one visiting trader with a stable identity, limited resources and a recurring route. Preserve four local residents and two businesses. Keep forecast, observed information and actual transaction distinguishable in the observer. Record external transfers of money and goods so trade remains auditable. See the [shared knowledge model](simulation.md#experience-and-worldview).
+
+**Deferred.** Formal advance contracts, wider rumor networks, detailed merchant attributes and skills, and fully simulated destination settlements. Eventually distinguish rumor, observation, informal intention and agreed obligation. The abstract market can later be replaced by actual distant economies.
+
+**Open.** Visit frequency, the size of purchases, cargo mix, price and wage balance, how owners prioritize local consumption versus export, and numerical forecast weights. Decide the next small test before implementation.
+
 ## Build sequence
 
-- **O2a · Hiring (implemented; playtest in progress).** [Build and findings](o2a-build.md). Keep O1 accessible. Make IDs and assignments independent of list order. Verify competing offers, fallback hiring, refusal, no double payment and identical outcomes across observer focus and speeds.
+- **O2a · Hiring (implemented; preserved).** [Build and findings](o2a-build.md). Keep O1 accessible. Make IDs and assignments independent of list order. Verify competing offers, fallback hiring, refusal, no double payment and identical outcomes across observer focus and speeds.
 - **O2b · Personal history.** [Four approved increments](#o2b-playtest-plan). Review each before proceeding and check the [expansion criteria](o2.md#scope-decision) before growing the hamlet.
 - **O2.5 · Scalability review before O3.** Measure ordinary runs without rendering or journal formatting. Compare many small isolated hamlets with a crowded local hiring pool separately. Replicating four-person worlds alone conceals expensive candidate comparisons. Increase population and history length independently. Track time per simulated day, decisions and applications processed, peak memory, history growth and generation time. Include save size and reload time once persistence exists.
 
@@ -82,7 +92,7 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 ## O2b playtest plan
 
-**Confirmed scope.** O2b.1 is [implemented and playtested](o2b1-build.md), with the [O2b.1.1 character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet) accepted for now. Later increments remain on hold. Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
+**Confirmed scope.** O2b.1 is [implemented and playtested](o2b1-build.md), with the [O2b.1.1 character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet) accepted for now. Later personal-history increments remain on hold pending the [economic experiment](#business-planning-and-employment). Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
 
 | Increment | What changes | Playtest question |
 | --- | --- | --- |
@@ -93,4 +103,4 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 **Duration and controls.** Configure prehistory and observation length independently. Retain two prior days and seven visible days for regression tests. Check wages, food supply and prolonged exclusion before relying on longer runs. Keep learning and relationship rates independent of the observation window. Let the observer advance to the next significant event while all intervening phases still run. Exact event filters and longer presets remain open.
 
-**Boundaries.** Keep dated records, separate historical facts from individual beliefs, and reuse activity descriptions and sparse local relationships. Preserve room for attribute modifiers and distinct identity, memory and capabilities. Defer full attribute development, skill rust, aging, death, detailed childhood, marriage, reproduction, institutions, rumor networks, magic, movement, combat and player control. Run O2.5 after O2b.4 before expanding the population or connecting settlements.
+**Boundaries.** Keep dated records, separate historical facts from individual beliefs, and reuse activity descriptions and sparse local relationships. Preserve room for attribute modifiers and distinct identity, memory and capabilities. Defer full attribute development, skill rust, aging, death, detailed childhood, marriage, reproduction, institutions, rumor networks, magic, movement, combat and player control. Run O2.5 after O2b.4 before expanding the simulated population or connecting fully simulated settlements. The proposed merchant is an abstract trade connection; an additional local worker remains subject to a separate scope decision.
