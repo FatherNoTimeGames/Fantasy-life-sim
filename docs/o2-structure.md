@@ -79,7 +79,9 @@ If Rowan accepts a regular farm job, Alys can still offer Mara a shift or work a
 
 **Confirmed recruiting.** Employers may advertise available positions or approach a particular worker, including someone already employed. Workers may seek alternatives or consider a direct offer while employed. Reuse known local opportunities and existing hiring evidence; consider new offers and significant changes at decision points rather than continually scanning the population. The worker must weigh the alternative against the current agreement.
 
-**Open.** Reevaluation triggers, release from an agreement, notice, termination and inability to pay. Preserve the four residents and merchant rules while testing continuing employment separately from further economic expansion.
+**Confirmed ending agreements.** Continuing arrangements can specify a notice period for either party. The employer or worker may honor notice, request an early mutual release or break the agreement. A worker considering a new offer must account for any existing notice and the new employer's available start date. Honor wages and duties due under the existing terms. Record agreed ending, completed notice, mutual release or breach with reasons and parties. Later relationships, reputation, laws and memory can interpret these events. For this increment, preserve the records and defer broad social/legal consequences.
+
+**Open.** Reevaluation triggers and inability to pay. Preserve the four residents and merchant rules while testing continuing employment separately from further economic expansion.
 
 ### Allocation between local buyers and merchants
 
