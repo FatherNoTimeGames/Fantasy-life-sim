@@ -8,9 +8,9 @@
 
 **Open questions.** Fewer unfamiliar employer-worker pairs shared a first shift. More owners finished below initial cash, though total owner cash rose substantially. Staffing still uses the trade scene’s base wage affordability test even for guaranteed workers. Wage, review and notice settings are provisional.
 
-**Confirmed for O2b.2.** [General trust and relevant memories](simulation.md#general-trust-and-relevant-memories) guide specific predictions. The four-resident economy stays intact.
+**Confirmed for O2b.2.** [General trust and relevant memories](simulation.md#general-trust-and-relevant-memories) guide specific predictions. [Perceived responsibility and intent](simulation.md#interpreting-consequential-experiences) can change trust and affection. The four-resident economy stays intact.
 
-**Next task.** Decide when a specific experience changes broader trust. Review the [single-memory comparison](o2-structure.md#observer-comparison) before implementation. Carry forward the employment access, employer cost and staffing questions as comparison measures. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
+**Next task.** Decide when an experience calls for deeper interpretation for each participant. Review the [single-memory comparison](o2-structure.md#observer-comparison) before implementation. Carry forward the employment access, employer cost and staffing questions as comparison measures. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
 
 **Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, broader relationship changes and [magic](magic.md) remain outside this build. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 

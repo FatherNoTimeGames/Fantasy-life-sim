@@ -206,7 +206,15 @@ Use general trust as a starting point. Specific evidence can change the predicti
 
 **Provisional.** Update a compact summary of routine experiences as they happen and keep significant incidents individually identifiable. For example, a memorable late payment is one of the late payments in the summary. This keeps the cost of an ordinary decision independent of the length of the world journal.
 
-**Open.** When does a specific disappointment change broader trust? How should personality, perceived responsibility and later attempts to make amends affect that judgment?
+### Interpreting consequential experiences
+
+**Confirmed for O2b.2.** What a person experiences informs their practical expectations. How much responsibility they assign to someone and what they believe that person intended can change general trust and affection. Someone can be responsible for a mistake without intending harm. Personality, circumstances, prior dealings and the existing relationship shape the interpretation. The person can be uncertain or wrong. Only evidence available to that person may inform the judgment.
+
+If Tobin pays late, Mara may plan around the risk of another delay. She might believe he had little control over the shortage, blame him for careless planning or suspect he deliberately withheld her wages. These beliefs can differ even when the amount and date of repayment are identical. Apply the same distinction to [an employer judging a poor shift](o2.md#interpreting-a-shortfall).
+
+Keep routine updates simple. Reserve the deeper judgment for consequential experiences. In the observer, changing hidden intent alone while keeping the evidence and character's prior beliefs fixed must leave the character's judgment unchanged.
+
+**Open.** Which experiences warrant deeper interpretation for each participant? How should attempts to make amends influence an earlier judgment?
 
 ### Relationship growth and lasting impressions
 
