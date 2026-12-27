@@ -1,6 +1,6 @@
 # O2b.2a · Architecture review
 
-**Reviewed baseline.** [O2b.1.4 at 7abfa70](https://github.com/FatherNoTimeGames/Fantasy-life-sim/tree/7abfa705dd6d8015d83ccec06a5eecf83731494d). The [agreed scope and playtest question](o2-structure.md#o2b2-relationships-and-memories) stand. This is a design review. All implementation recommendations below are provisional.
+**Reviewed baseline.** [O2b.1.4 at 7abfa70](https://github.com/FatherNoTimeGames/Fantasy-life-sim/tree/7abfa705dd6d8015d83ccec06a5eecf83731494d). The [agreed scope and playtest question](o2-structure.md#o2b2-relationships-and-memories) stand. This is a design review. Implementation recommendations remain provisional unless confirmed in the linked design.
 
 ## When does an application count as meeting?
 
@@ -15,7 +15,7 @@ Godot 4.8 headless, default settings, seeds 1–500. Count distinct employer–w
 | Actual proposal or targeted approach | 1,191 | 4 |
 | Worked shift | 988 | 2 |
 
-**Open decision.** Recommend the third rule for a substantive employment exchange. A worker privately considering public terms creates no contact. A submitted claim can give the employer a brief impression. An actual offer or direct conversation can establish acquaintance even when declined. Distinguish a targeted calculation from a delivered approach if those diverge. Treat an explicit introduction as meaningful regardless of hiring. Keep name knowledge separate. Waiting for the first shift would discard genuine unsuccessful introductions.
+**Decision settled.** The second row is the closest baseline proxy for active applications, although a targeted calculation alone does not prove an approach was delivered. Use the [confirmed employment contact rule](simulation.md#first-contact). Rural employment in fourteenth-century England commonly used oral agreements ([historical research](https://www.cambridge.org/core/journals/continuity-and-change/article/regulation-of-the-rural-market-in-waged-labour-in-fourteenth-century-england/C7726EC8A2D0C628ACFF49428FDA95A7)). The hamlet may naturally become acquainted quickly. The counts above diagnose the distinction between calculations and encounters, rather than setting a target number of strangers. Test unfamiliarity in controlled scenarios.
 
 Record one exchange per pair per opportunity, even when the same approach appears in terms, proposals and an agreement. Freeze both sides’ evaluation inputs for the matching round. Resolve new contact afterward so candidate order cannot change what another candidate knew. Follow the [first contact rules](simulation.md#first-contact) for each participant.
 

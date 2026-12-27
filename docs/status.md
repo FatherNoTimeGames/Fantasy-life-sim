@@ -18,7 +18,7 @@
 
 **Relationship growth.** [Varied everyday experiences](simulation.md#relationship-growth-and-lasting-impressions) can build deep friendships without a single pivotal event.
 
-**Next task.** The [O2b.2a architecture review](o2b2a-review.md) is complete. Decide when an application constitutes personal contact before authorizing implementation. Keep physical device checks open; no further consolidation changes are planned.
+**Next task.** The [O2b.2a architecture review](o2b2a-review.md) is complete. [Face-to-face applications](simulation.md#first-contact) are agreed. O2b.2a design is ready for implementation upon authorization, using the review's proposed implementation and acceptance order. Keep physical device checks open; no further consolidation changes are planned.
 
 **Next increment.** [O2b.2a](o2-structure.md#o2b2-relationships-and-memories), including the [relationship inspector](o2-structure.md#relationship-inspector). Starting tie frequencies and relationship weights remain adjustable. [O2.5](o2-structure.md#build-sequence) follows O2b.4.
 
