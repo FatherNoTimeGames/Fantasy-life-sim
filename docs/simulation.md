@@ -101,7 +101,7 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Confirmed.** Every character has a position on a small set of personality spectrums. Each spectrum represents opposing tendencies with one current descriptor. Optional traits describe distinctive characteristics that only some people possess. This gives everyone a common basis for decisions while preserving individual differences. Whether a trait can change during life is a separate question from whether everyone has it.
 
-**Confirmed.** [Trust toward strangers](#trust-toward-strangers), [compassion](#personal-conscience), [reflectiveness](#reflectiveness) and [Reserved–Outspoken](#reserved-and-outspoken) are universal spectrums.
+**Confirmed.** [Trust disposition](#trust-disposition), [compassion](#personal-conscience), [reflectiveness](#reflectiveness) and [Reserved–Outspoken](#reserved-and-outspoken) are universal spectrums.
 
 **Open.** Additional pairs and optional traits remain open. The [observer sheet](o2b1-build.md#playtest-follow-up--character-sheet) labels neutral positions by category. For O2, evaluate each proposed spectrum against a concrete hiring or work decision.
 
@@ -133,9 +133,9 @@ A skilled baker might rarely question a poor first impression of a worker. A mor
 
 **Open.** Exact distribution, labels, and which experiences prompt reflection beyond [self-assessment](#self-perception).
 
-### Trust toward strangers
+### Trust disposition
 
-**Confirmed.** Everyone has a baseline tendency to believe unfamiliar people. Represent it as one trait with opposing directions. Show only the current descriptor in the trait list, such as Suspicious or Very Trusting. The trait influences how readily a character accepts an unverified claim. [Personal trust](#relationships-over-time) describes the history between two particular people and gains influence as they deal with each other. A suspicious person can trust a longtime friend.
+**Confirmed.** Everyone has a baseline disposition toward trusting people, including people they already know. Keep the Suspicious–Trusting spectrum as a personality trait. The inspector category for O2b.2a is Trust disposition. Retain the current descriptor, such as Suspicious or Very Trusting, and show Neutral when applicable. The trait influences how readily a character accepts a claim or gives someone the benefit of the doubt when evidence is inconclusive. [Personal trust](#relationships-over-time) is a separate directional judgment of a particular person. Their actual experiences increasingly determine that judgment, so a suspicious person can trust a longtime friend and a trusting person can learn to distrust a relative. Avoid applying both the baseline and personal experience twice when interpreting the same evidence.
 
 **Provisional scale.** Slightly, ordinary and very apply on each side. From one end to the other, display Very Suspicious, Suspicious, Slightly Suspicious, Neutral, Slightly Trusting, Trusting or Very Trusting. A neutral character has a baseline with no bias in either direction. A skeptical response to an unsupported claim creates no adverse record for the stranger.
 
@@ -222,7 +222,7 @@ Familiarity describes how well someone believes they know another person. Derive
 
 **Confirmed for O2b.2a.** Generate shared experiences for selected ties before simulating the prior days. Use the same relationship rules for generated experiences and later encounters. Ordinary ties should be more common than complicated histories. Select plausible existing connections first (for example, kinship or shared work), then generate a small set of experiences for them rather than assigning arbitrary scores to every pair. Some residents can begin as complete strangers. Include at least one established tie and one stranger pair in controlled test scenarios, without requiring those patterns in every generated world. The simulated prehistory duration remains configurable; two prior days are the existing regression baseline, not a cap. They have no entry in each other’s personal relationship lists. A first meaningful encounter during the simulated prior days may change that before day one.
 
-Create a personal relationship entry for each participant who has meaningful contact. Use their [disposition toward strangers](#trust-toward-strangers) where personal evidence is lacking. A neutral entry can describe someone familiar. First contact can establish familiarity without providing evidence of reliability or affection. Further encounters update the existing entry.
+Create a personal relationship entry for each participant who has meaningful contact. Use their [trust disposition](#trust-disposition) where personal evidence is lacking. A neutral entry can describe someone familiar. First contact can establish familiarity without providing evidence of reliability or affection. Further encounters update the existing entry.
 
 **Proposed check.** Rowan and Alys start with no shared history. Inspecting either resident or considering a public vacancy leaves their lists unchanged. When Rowan introduces himself to Alys and discusses the opening, both can form a first impression even if she hires someone else. Check that each sees only what they learned. Keep [knowledge gained through reports](#experience-and-worldview) distinct from personal acquaintance.
 
@@ -262,9 +262,9 @@ Attraction is subjective. There is no universal beauty score. An observer might 
 
 ### General trust and relevant memories
 
-**Confirmed for O2b.2.** Keep one general trust judgment in each direction. When making a particular prediction, draw on relevant experiences the person knows about. This lets Mara trust Tobin with a secret yet doubt he will pay on time. A separate trust score for every possible activity would make each new profession more expensive to support.
+**Confirmed for O2b.2.** Keep one overall interpersonal trust judgment in each direction. When making a particular prediction, draw on relevant experiences the person knows about. This lets Mara trust Tobin with a secret yet doubt he will pay on time. A separate trust score for every possible activity would make each new profession more expensive to support.
 
-Use general trust as a starting point. Specific evidence can change the prediction. Count each observation once in that judgment, even if it contributed to a broader impression and is also remembered individually. Repayment settles the amount due. Mara can still remember that she went hungry while waiting. Hiding that memory in the [observer comparison](o2-structure.md#observer-comparison) must leave the actual payments intact.
+Use interpersonal trust as a starting point for a specific prediction. Specific evidence can change the prediction. Count each observation once in that judgment, even if it contributed to a broader impression and is also remembered individually. Repayment settles the amount due. Mara can still remember that she went hungry while waiting. Hiding that memory in the [observer comparison](o2-structure.md#observer-comparison) must leave the actual payments intact.
 
 **Provisional.** Update a compact summary of routine experiences as they happen and keep significant incidents individually identifiable. For example, a memorable late payment is one of the late payments in the summary. This keeps the cost of an ordinary decision independent of the length of the world journal.
 
