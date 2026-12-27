@@ -1,6 +1,6 @@
 # Fantasy Life Sim · design index
 
-[Status](status.md) · [O2b.1.3 jobs and results](o2b13-build.md) · [O2b.1.2 economy and results](o2b12-build.md) · [Run the observer](../README.md) · [O1 build and checks](o1-build.md) · [O2a build and checks](o2a-build.md) · [O2b.1 build and checks](o2b1-build.md)
+[Status](status.md) · [O2b.1.4 consolidation](o2-structure.md#o2b14-foundation-consolidation) · [O2b.1.3 jobs and results](o2b13-build.md) · [O2b.1.2 economy and results](o2b12-build.md) · [Run the observer](../README.md) · [O1 build and checks](o1-build.md) · [O2a build and checks](o2a-build.md) · [O2b.1 build and checks](o2b1-build.md)
 
 - [Vision](vision.md) owns confirmed goals and boundaries.
 - [Simulation](simulation.md) covers decisions, knowledge and distance. [Favors and repayment](simulation.md#favors-and-repayment) apply across activities.

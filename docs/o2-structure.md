@@ -120,9 +120,24 @@ For the first experiment, represent one visiting trader with a stable identity, 
 Start with a four-person baseline, then try tens, hundreds and thousands as practical. Stop at device limits. Compare sustained tablet and Steam Deck results with the desired simulation speed before setting budgets. If costs grow unexpectedly, identify whether applications, history or scheduling dominates and retest after changing one factor. No population capacity is promised. Distant simulation and continuity remain the later [O4 experiment](observer.md#later-experiments).
 
 
+### O2b.1.4 Foundation consolidation
+
+**Confirmed maintenance milestone before O2b.2a.** Can we maintain one active simulation and observer while reproducing the [accepted O2b.1.3 build](o2b13-build.md)? The current observer spans five generations of scripts and the simulation spans three. Relationships will affect decisions and displays across those layers. Consolidate now to give each rule one home.
+
+**Implementation order**
+
+1. Tag and verify the pre-consolidation revision containing all six runnable scenes. Record how to launch each from the tag. Capture baseline results before changing scripts. Preserve earlier comparisons in the tagged project.
+2. Trace the active overrides and initialization order. Consolidate the simulation by responsibility, retaining hiring, motivations, trade, employment terms and payroll. Preserve random draws, event order, balances and Inspector settings. Verify simulation parity before changing presentation.
+3. Consolidate the active observer, keeping the character sheet, decision explanations, journal, jobs, navigation, playback and input behavior. Adapt useful regression tests to the current project. Check the same simulations at different speeds and with different residents selected.
+4. Compare seeded runs against the tagged baseline. Retire obsolete entry points only after verification. Update paths, run instructions and historical links together. Use Git tags for historical builds going forward.
+
+**Acceptance.** Use the same Godot version, settings, two prior days and seeds 1–500. Compare each seed at days 7, 30 and 90, including generated residents, job decisions, wages, outstanding balances, stocks, cash and meals. Check the [documented scenarios and totals](o2b13-build.md#results). Investigate any divergence even if aggregate totals match. Verify focus, touch, controller and layout on Android and Steam Deck during device playtesting. Keep outstanding device checks visible.
+
+**Boundaries.** Preserve behavior throughout. Leave relationship mechanics and UI for O2b.2a and population benchmarks for [O2.5](#build-sequence). Avoid speculative frameworks or a rewrite.
+
 ## O2b playtest plan
 
-**Confirmed scope.** O2b.1 is [implemented and playtested](o2b1-build.md), with the [O2b.1.1 character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet) accepted for now. O2b.2 is in design following the [employment experiment](o2b13-build.md). See [general trust and relevant memories](simulation.md#general-trust-and-relevant-memories). Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
+**Confirmed scope.** O2b.1 is [implemented and playtested](o2b1-build.md), with the [O2b.1.1 character sheet follow-up](o2b1-build.md#playtest-follow-up--character-sheet) accepted for now. [Foundation consolidation](#o2b14-foundation-consolidation) follows the [employment experiment](o2b13-build.md) before implementing O2b.2. See [general trust and relevant memories](simulation.md#general-trust-and-relevant-memories). Can a person's experiences change a later decision and someone else's life? Keep the same four residents and two workplaces. Each increment must be independently playable. Review the results and cost before moving on.
 
 | Increment | What changes | Playtest question |
 | --- | --- | --- |
@@ -137,7 +152,7 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 ### O2b.2 Relationships and memories
 
-**Confirmed sequence.** Start from [O2b.1.3](o2b13-build.md). Keep the same four residents, two workplaces, merchant and daily phases. Review each increment before adding the next so the observer can isolate what changed a decision. Long-term forgetting, aging and complex personality development remain deferred.
+**Confirmed sequence.** Build on [O2b.1.4](#o2b14-foundation-consolidation) with [O2b.1.3](o2b13-build.md) as the behavioral baseline. Keep the same four residents, two workplaces, merchant and daily phases. Review each increment before adding the next so the observer can isolate what changed a decision. Long-term forgetting, aging and complex personality development remain deferred.
 
 | Increment | Confirmed scope | Proposed playtest question |
 | --- | --- | --- |

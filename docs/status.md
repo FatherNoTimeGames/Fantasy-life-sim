@@ -1,6 +1,6 @@
 # Status
 
-**O2b.2a · Starting relationships and change over time are in design.** O2b.1.3 remains the accepted playable build. [Run](../README.md#o2b13--continuing-employment-default) · [Build and results](o2b13-build.md) · [Design](o2-structure.md#o2b13-continuing-employment)
+**O2b.1.4 · [Foundation consolidation](o2-structure.md#o2b14-foundation-consolidation) is approved and ready to begin.** O2b.1.3 remains the accepted playable build. [Run](../README.md#o2b13--continuing-employment-default) · [Build and results](o2b13-build.md) · [Design](o2-structure.md#o2b13-continuing-employment)
 
 **Confirmed scope.** Four residents, two workplaces and Linn’s trading route. Casual shifts, variable and guaranteed jobs, direct offers, notice, review and unpaid wages now run in the default observer. [O2b.1.2](o2b12-build.md) and all earlier scenes remain runnable via F6.
 
@@ -18,7 +18,9 @@
 
 **Relationship growth.** [Varied everyday experiences](simulation.md#relationship-growth-and-lasting-impressions) can build deep friendships without a single pivotal event.
 
-**Next task.** Review the O2b.2a scope and implementation plan, including the [relationship inspector](o2-structure.md#relationship-inspector). Build on the accepted O2b.1.3 baseline. Leave starting tie frequencies and relationship weights adjustable for playtesting. Keep the [unnamed impression controls](simulation.md#attention-and-recognition) and [four-resident checks](o2-structure.md#o2b2-relationships-and-memories), including comparisons with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
+**Next task.** Preserve all six scenes in a verified Git tag and capture the O2b.1.3 baseline. Consolidate the simulation first, then the observer. Keep one active build going forward.
+
+**After consolidation.** Resume [O2b.2a](o2-structure.md#o2b2-relationships-and-memories), including the [relationship inspector](o2-structure.md#relationship-inspector). Starting tie frequencies and relationship weights remain adjustable. [O2.5](o2-structure.md#build-sequence) follows O2b.4.
 
 **Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, long-term forgetting, aging, complex personality development and [magic](magic.md) remain outside O2b.2a. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 
