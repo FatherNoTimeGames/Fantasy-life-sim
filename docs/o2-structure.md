@@ -30,7 +30,7 @@ Keep actual outcomes, individual knowledge and observer explanations distinct. A
 
 For O2 retain the full short journal and compact personal summaries. Keep links to the event behind each significant change. Later, summarize routine repetitions while retaining unresolved promises, consequential changes and facts needed to explain them. Test compaction before discarding evidence.
 
-**Proposed O2 personality subset.** Use Suspicious–Trusting for initial credibility, Selfish–Generous for sharing, Dishonest–Honest for exaggeration and Content–Ambitious for willingness to pursue a better opportunity. In O2b.2, test [Reserved–Outspoken](simulation.md#reserved-and-outspoken) when a person considers voicing a judgment about repayment. Keep actual goals separate from the intensity of pursuit. Hold the other suggested spectrums until there is a decision to test. Avoid a second reward for the same family tie, strength, claim or work record.
+**Proposed O2 personality subset.** Use Suspicious–Trusting for initial credibility, Selfish–Generous for sharing, Dishonest–Honest for exaggeration and Content–Ambitious for willingness to pursue a better opportunity. In O2b.2c, test [Reserved–Outspoken](simulation.md#reserved-and-outspoken) when a person considers voicing a judgment about repayment. Keep actual goals separate from the intensity of pursuit. Hold the other suggested spectrums until there is a decision to test. Avoid a second reward for the same family tie, strength, claim or work record.
 
 ## Observer comparison
 
@@ -114,7 +114,7 @@ For the first experiment, represent one visiting trader with a stable identity, 
 ## Build sequence
 
 - **O2a · Hiring (implemented; preserved).** [Build and findings](o2a-build.md). Keep O1 accessible. Make IDs and assignments independent of list order. Verify competing offers, fallback hiring, refusal, no double payment and identical outcomes across observer focus and speeds.
-- **O2b · Personal history.** [Four approved increments](#o2b-playtest-plan). Review each before proceeding and check the [expansion criteria](o2.md#scope-decision) before growing the hamlet.
+- **O2b · Personal history.** [Four main stages](#o2b-playtest-plan), with [three separate tests for O2b.2](#o2b2-relationships-and-memories). Review each before proceeding and check the [expansion criteria](o2.md#scope-decision) before growing the hamlet.
 - **O2.5 · Scalability review before O3.** Measure ordinary runs without rendering or journal formatting. Compare many small isolated hamlets with a crowded local hiring pool separately. Replicating four-person worlds alone conceals expensive candidate comparisons. Increase population and history length independently. Track time per simulated day, decisions and applications processed, peak memory, history growth and generation time. Include save size and reload time once persistence exists.
 
 Start with a four-person baseline, then try tens, hundreds and thousands as practical. Stop at device limits. Compare sustained tablet and Steam Deck results with the desired simulation speed before setting budgets. If costs grow unexpectedly, identify whether applications, history or scheduling dominates and retest after changing one factor. No population capacity is promised. Distant simulation and continuity remain the later [O4 experiment](observer.md#later-experiments).
@@ -127,10 +127,28 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 | Increment | What changes | Playtest question |
 | --- | --- | --- |
 | O2b.1 · Individual motivations | Use personal values, interests, activity characteristics and relevant traits. Replace fixed family bonuses and skill as a proxy for enjoyment. Show reasons in the inspector. Review food and employment access. | With offers and circumstances held fixed, can the observer explain why Rowan's priorities might lead him to choose either job? |
-| O2b.2 · Relationships and memories | Generate meaningful starting experiences. Develop [directional relationships](simulation.md#relationships-over-time), routine ceilings and lasting impressions. Apply the same [favor rules](simulation.md#favors-and-repayment) across activities. Test [voluntary statements, questions and responses about favors](simulation.md#speaking-about-favors). Add the [single-memory comparison](#observer-comparison). | Can hiding one memory change a hire and the other worker's supper or next opportunity? |
+| [O2b.2 · Relationships and memories](#o2b2-relationships-and-memories) | Build relationships, significant memories and communication in three independently playable increments. | Can a shared experience lead two people to different judgments that affect a later choice? |
 | O2b.3 · Learning and perception | Test [numerical skills, tiers, basic aptitude and practice](simulation.md#skill-progression-and-aptitude), self-assessment, employer feedback and reflection. Separate sincere mistakes from exaggeration. | Can Mara improve through work while she and her employer disagree about her ability? |
 | O2b.4 · Revelations and ambitions | Test [patterns and decisive evidence](#revelation-triggers), mistaken conclusions and a few attainable local ambitions. Retain motives as goals emerge, change or exchange priority. | Can experience produce a new ambition that changes a later choice? |
 
 **Duration and controls.** Configure prehistory and observation length independently. Retain two prior days and seven visible days for regression tests. Check wages, food supply and prolonged exclusion before relying on longer runs. Keep learning and relationship rates independent of the observation window. Let the observer advance to the next significant event while all intervening phases still run. Exact event filters and longer presets remain open.
 
 **Boundaries.** Keep dated records, separate historical facts from individual beliefs, and reuse activity descriptions and sparse local relationships. Preserve room for attribute modifiers and distinct identity, memory and capabilities. Defer full attribute development, skill rust, aging, death, detailed childhood, marriage, reproduction, institutions, rumor networks, magic, movement, combat and player control. Run O2.5 after O2b.4 before expanding the simulated population or connecting fully simulated settlements. The visiting merchant is an abstract trade connection; an additional local worker remains subject to a separate scope decision.
+
+### O2b.2 Relationships and memories
+
+**Confirmed sequence.** Start from [O2b.1.3](o2b13-build.md). Keep the same four residents, two workplaces, merchant and daily phases. Review each increment before adding the next so the observer can isolate what changed a decision. Long-term forgetting, aging and complex personality development remain deferred.
+
+| Increment | Confirmed scope | Proposed playtest question |
+| --- | --- | --- |
+| O2b.2a · Relationships | Generate [starting ties and shared experiences](simulation.md#relationships-over-time). Track affection, trust and familiarity in both directions. Let ordinary interactions change them with [diminishing gains](simulation.md#relationship-growth-and-lasting-impressions). | Can I explain why two people see each other differently and predict a choice that one of those opinions influences? |
+| O2b.2b · Memories and favors | Identify [significant experiences](simulation.md#significance-of-an-experience) and lasting impressions. Apply [favors and repayment](simulation.md#favors-and-repayment) across activities. Add the [single-memory comparison](#observer-comparison). | Can hiding one memory from an employer change a hire and the other worker’s supper or next opportunity? |
+| O2b.2c · Communication | Add [voluntary statements, questions and responses](simulation.md#speaking-about-favors) about favors. Include [disclosure, refusal, deception and listener interpretation](simulation.md#answering-a-question). | Can I explain why two people still disagree about repayment after hearing the same exchange? |
+
+**Proposed checks before moving on**
+
+- **2a.** Show each person’s starting view and the events behind later changes. Keep a reference to each cause so 2b can revisit it. Verify that knowing a person well can coexist with low trust and that ordinary trade alone cannot create a close friendship. Check access to first shifts, employer costs and food shortages against the accepted baseline.
+- **2b.** Find both a changed decision and one where other considerations prevail. Replaying the original should reproduce the same outcome. Use voluntary food sharing as a second opportunity to return a kindness outside hiring.
+- **2c.** Show what was said, what each person believed and which evidence each could access. Check that changing private intent alone leaves the listener’s judgment unchanged when all observable evidence stays the same.
+
+**Open for 2a.** Which residents have a shared past before the simulated days begin? Keep generated history distinguishable from events during prehistory. Existing job offers, skill claims and merchant forecasts continue throughout all three increments.

@@ -1,6 +1,6 @@
 # Status
 
-**O2b.2 · Relationships and memories in design.** O2b.1.3 remains the accepted playable build. [Run](../README.md#o2b13--continuing-employment-default) · [Build and results](o2b13-build.md) · [Design](o2-structure.md#o2b13-continuing-employment)
+**O2b.2a · Starting relationships and change over time are in design.** O2b.1.3 remains the accepted playable build. [Run](../README.md#o2b13--continuing-employment-default) · [Build and results](o2b13-build.md) · [Design](o2-structure.md#o2b13-continuing-employment)
 
 **Confirmed scope.** Four residents, two workplaces and Linn’s trading route. Casual shifts, variable and guaranteed jobs, direct offers, notice, review and unpaid wages now run in the default observer. [O2b.1.2](o2b12-build.md) and all earlier scenes remain runnable via F6.
 
@@ -8,13 +8,13 @@
 
 **Open questions.** Fewer unfamiliar employer-worker pairs shared a first shift. More owners finished below initial cash, though total owner cash rose substantially. Staffing still uses the trade scene’s base wage affordability test even for guaranteed workers. Wage, review and notice settings are provisional.
 
-**Confirmed for O2b.2.** [General trust and relevant memories](simulation.md#general-trust-and-relevant-memories) guide specific predictions. [Perceived responsibility and intent](simulation.md#interpreting-consequential-experiences) can change trust and affection. [Significance](simulation.md#significance-of-an-experience) depends on the individual, and repeated small experiences can become meaningful together. The same [favor rules](simulation.md#favors-and-repayment) apply across activities. Each participant judges repayment independently. Hiring is one example, with no automatic preference. [Reserved–Outspoken](simulation.md#reserved-and-outspoken) is a universal trait that influences whether they speak up. The four-resident experiment includes [questions about favors](simulation.md#speaking-about-favors) and [full disclosure, partial disclosure, refusal and deception](simulation.md#answering-a-question).
+**Confirmed sequence.** [O2b.2a–c](o2-structure.md#o2b2-relationships-and-memories) separates relationship development, significant memories and favors, then communication. Playtest each independently. The first increment uses [directional affection, trust and familiarity](simulation.md#relationships-over-time).
 
 **Memory direction.** Personality influences [which experiences come to mind](simulation.md#recalling-past-experiences). A slight retention bias for significant negative experiences is agreed. Its precise effect remains provisional. [Forgiveness](simulation.md#forgiving-and-resentful) can coexist with caution. Giving everyone a separate Forgiving–Resentful trait remains provisional.
 
-**Next task.** Review the [single-memory comparison](o2-structure.md#observer-comparison) before implementation. Consider a case where someone can return a kindness outside hiring, using the existing food-sharing action. Carry forward the employment access, employer cost and staffing questions as comparison measures. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
+**Next task.** Decide who has shared experiences before simulated prehistory begins and how to show both perspectives. Keep the four residents and compare employment access, employer costs and food shortages with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
 
-**Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, broader relationship changes and [magic](magic.md) remain outside this build. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
+**Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, long-term forgetting, aging, complex personality development and [magic](magic.md) remain outside O2b.2a. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 
 ## Audits
 

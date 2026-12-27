@@ -5,7 +5,7 @@
 - [Vision](vision.md) owns confirmed goals and boundaries.
 - [Simulation](simulation.md) covers decisions, knowledge and distance. [Favors and repayment](simulation.md#favors-and-repayment) apply across activities.
 - [Observer](observer.md) records O1 and the later experiments.
-- [O2](o2.md) covers hiring and personal history. See the [O2b playtest plan](o2-structure.md#o2b-playtest-plan) and [O2.5 scaling checks](o2-structure.md#build-sequence).
+- [O2](o2.md) covers hiring and personal history. See the [O2b playtest plan](o2-structure.md#o2b-playtest-plan), [O2b.2a–c sequence](o2-structure.md#o2b2-relationships-and-memories) and [O2.5 scaling checks](o2-structure.md#build-sequence).
 - [Magic](magic.md) explores restoration, bonds, lichdom and other disciplines.
 - [References](references.md) records research and what transfers.
 
