@@ -254,9 +254,20 @@ Alys gives Mara a loaf when Mara has no supper. Later Mara passes up a better of
 
 **Confirmed for O2b.2.** People may volunteer information, ask about a favor or respond when asked. When uncertainty could affect an upcoming choice, a person can weigh whether asking is worth the possible consequences. Limit the experiment to at most one question and one response per relevant interaction about a favor. A direct question gives the other person an opportunity to answer. [Reserved–Outspoken](#reserved-and-outspoken) has more influence on volunteering a view than on answering.
 
-**Provisional.** First judge whether to answer, considering trust in the asker, the sensitivity of the subject, personality and the likely cost of speaking or staying silent. If the person answers, start with what they believe and decide how much to disclose. A reserved Mara may tell Alys she considers them even while keeping the details of a competing offer private. Alys can accept or doubt the answer.
+#### Answering a question
 
-**Open.** Which responses should the first experiment support beyond a sincere answer or silence? Deliberate misrepresentation about favors and wider conversation remain separate scope decisions.
+**Confirmed for O2b.2.** First decide whether to answer. Weigh trust in the asker, sensitivity, personality and the likely consequences of speaking or staying silent. Honesty allows privacy. When deciding what to say, consider the speaker’s beliefs, honesty, compassion, ambition and interests. A person can sincerely give an incorrect answer.
+
+| Response | Speaker’s choice |
+| --- | --- |
+| Full disclosure | Share the relevant information as they understand it. |
+| Partial disclosure | Give a truthful answer while withholding some details. |
+| Refusal | Decline to answer or stay silent after being asked. |
+| Deception | Deliberately claim something they believe is false. |
+
+**Confirmed interpretation.** The listener weighs what they can observe, including how the person responds. A suspicious stranger may find a refusal troubling. Someone who has often seen Mara keep financial matters private may find the same refusal ordinary. Familiarity can supply context through observed habits. The listener has no direct access to the speaker’s traits, private motives or response category. Refusal alone establishes neither dishonesty nor agreement.
+
+**Open.** Tune how much a response influences the listener. Keep the first test focused on favors. Wider conversation remains deferred.
 
 ### Relationship growth and lasting impressions
 
