@@ -25,3 +25,11 @@ Draw on [persistent lives](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/
 ## Historical trade and employment
 
 [Christopher Dyer, Standards of Living in the Later Middle Ages, “The wage-earners”](https://www.cambridge.org/core/books/abs/standards-of-living-in-the-later-middle-ages/wageearners/FD4F413E2C27CE55E7B911D0B02DD6A9) distinguishes annual service from short-term labor. [Feeding the City: Medieval London and its Agrarian Hinterland](https://www.tandfonline.com/doi/pdf/10.1179/ldn.1991.16.1.3) describes direct trade between estates and merchants. [The English Wool Market, c.1230–1327, “Advance contracts for the sale of wool”](https://www.cambridge.org/core/books/abs/english-wool-market-c12301327/advance-contracts-for-the-sale-of-wool/8AC3F7C28DA9B8DD47BAE28220ADFC2D) documents contractual purchases of future wool. These support recurring employment, commercial relationships and advance agreements as possible institutions. They do not establish that ordinary traveling grain merchants made precise forecasts. See [merchant forecasts](o2-structure.md#merchant-forecasts) for the proposed abstraction.
+
+## Emotion and personal memory
+
+[Kensinger’s review](https://pubmed.ncbi.nlm.nih.gov/19421427/) describes an advantage for some details at the focus of a negative experience. [Pereira and colleagues](https://pubmed.ncbi.nlm.nih.gov/36480404/) found similar accuracy for remembering the source of positive and negative material across 85 experiments. [Research on personal recollections](https://pmc.ncbi.nlm.nih.gov/articles/PMC3260653/) also finds positive events often come to mind more frequently.
+
+[Ritchie and colleagues’ study across ten cultures](https://pubmed.ncbi.nlm.nih.gov/24524255/) found that participants generally reported greater fading of unpleasant feelings than pleasant ones. [Separate work on personal importance and rehearsal](https://doi.org/10.1080/15298860600591222) found a smaller difference for personally important or unresolved experiences.
+
+These studies address different aspects of remembering. The [slight retention preference](simulation.md#recalling-past-experiences) is a simulation design choice. The studies supply no universal multiplier or rule for how long someone holds a grudge.

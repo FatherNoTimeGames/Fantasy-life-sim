@@ -29,7 +29,7 @@ An ambition can change today's priorities before it needs a planner. For example
 
 **Confirmed emotional memory.** An emotional impression can survive the loss of conscious recall, especially after a deeply meaningful experience. Someone may feel affection on seeing a familiar face without remembering the person’s name or their shared history. A later encounter can prompt partial or complete recollection. The feeling alone gives no factual knowledge of its cause.
 
-**Open.** How elapsed time, aging and individual differences affect each kind of retention, what prompts recollection, and how to distinguish a genuinely forgotten motive from one that has simply gone unexamined. A change in priorities alone does not establish memory loss.
+**Open.** How elapsed time, aging and individual differences affect each kind of retention, what prompts [recollection](#recalling-past-experiences), and how to distinguish a genuinely forgotten motive from one that has simply gone unexamined. A change in priorities alone does not establish memory loss.
 
 **Provisional · bounded motivation model.** Adapt the earlier [Brass Standard trait rules](https://github.com/FatherNoTimeGames/2D-TW-Merc/blob/playable/bellford-hawkford/docs/characters.md) by giving shared decision factors different weights. Use small reusable definitions and a compact set of salient motivations per person. Treat the categories differently.
 
@@ -281,11 +281,21 @@ For example, Alys shares food with Tobin during a shortage. Later he gives her a
 
 **Confirmed lasting impressions.** Routine ties can fade during long separations. A deeply meaningful experience can sustain affection, gratitude or resentment indefinitely unless later experiences challenge it. Remembering someone fondly can coexist with uncertainty about who they are today. See [the mother and son](magic.md#the-mother-and-son) for a long-term example.
 
-**Open.** How personality affects fading, how quickly old assessments lose relevance, and what can change an enduring impression.
+**Open.** How quickly old assessments lose relevance and what can change an enduring impression.
 
 See [O2 hiring](o2.md#hiring) for how employers estimate craft skill. A poor harvest by itself says little about whether the worker kept their word. Avoid rewarding the same outcome twice.
 
 A remembered gift can prompt immediate repayment. Test the relationship again after the obligation ends. The exact gains and ceilings remain open. Record which experiences changed an opinion and distinguish an unknown applicant from an unreliable one.
+
+### Recalling past experiences
+
+**Confirmed direction.** Personality influences which experiences a character revisits. Distinguish what they can recall, what they still feel and how useful the experience is for judging the present. Give personally significant negative experiences a very slight advantage in retention, with [personal significance](#significance-of-an-experience) carrying much more weight. A life-changing kindness can readily outlast an everyday slight.
+
+**Provisional application.** When something reminds a character of two otherwise comparable experiences, give the central detail of a significant negative event a small advantage in coming to mind. Apply it once. Surrounding details can still be lost, and the feeling can soften. Recalling an old injury provides no fresh evidence about the other person. Repeated recollection alone must never apply the original trust loss again. See the [research notes](references.md#emotion-and-personal-memory).
+
+For example, a winter shortage might bring back the night someone turned Mara away. Years later she may remember the refusal clearly, have forgiven the person and have little idea whether they would help today.
+
+**Open.** How a reminder affects later recall, how personality influences emotional recovery and how to tune the small bias. The short hamlet experiment need not simulate aging or compress years of forgetting into a week.
 
 ## One shift
 
