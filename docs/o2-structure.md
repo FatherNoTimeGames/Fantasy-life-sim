@@ -71,6 +71,12 @@ If Rowan accepts a regular farm job, Alys can still offer Mara a shift or work a
 
 **Provisional sequence.** First test whether anticipated sales sustain profitable hiring with four residents in O2b.1.2. Test continuing jobs through a slowdown separately in O2b.1.3. Consider a fifth resident and subsistence options separately if the labor market stalls.
 
+### O2b.1.3 continuing employment
+
+**Confirmed offer formation.** Anticipated recurring labor demand creates the opportunity for continuing employment. The employer evaluates the applicant using available skills evidence, familiarity, personality, expected business conditions and risk. Prior successful shifts can lower uncertainty, but no fixed number is required. A sufficiently promising unfamiliar applicant can receive an offer. Both parties independently evaluate and accept the arrangement. Guaranteed and variable work use the same persistent agreement records alongside casual shifts.
+
+**Open.** How employers select terms, how workers compare guaranteed and variable income, reevaluation triggers, competing offers, termination and inability to pay. Preserve the four residents and merchant rules while testing continuing employment separately from further economic expansion.
+
 ### Allocation between local buyers and merchants
 
 **Confirmed.** Sellers allocate stock by individual judgment. Consider immediate financial returns, desired reserves, expected local and external demand, personal values, relationships and longer-term consequences. Ordinary sellers should generally find dependable local commercial relationships valuable, but can favor exports when their circumstances and priorities warrant it. A reserve is a seller's planning goal; it need not be a hard prohibition on selling. For O2b.1.2 approximate these choices using existing motivations, available demand information and relevant existing traits; do not implement broad moral or relationship dynamics. Show the reasons for any refusal, retained stock or sale.

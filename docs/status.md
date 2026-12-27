@@ -1,6 +1,6 @@
 # Status
 
-**O2b.1.2 · Business planning and trade implemented. Awaiting playtest.** [Run](../README.md#o2b12--business-planning-and-trade-default) · [Build and results](o2b12-build.md) · [Plan](o2-structure.md#o2b-playtest-plan)
+**O2b.1.2 · Business planning and trade implemented. Accepted for design preparation.** [Run](../README.md#o2b12--business-planning-and-trade-default) · [Build and results](o2b12-build.md) · [Plan](o2-structure.md#o2b-playtest-plan)
 
 **Confirmed scope.** Four adults, two owners and two laborers. One visiting trader links them to an abstract market. O2b.1.2 is the default. O2b.1.1 remains runnable by F6. O2b.1 was playtested and its original presentation, O2a and O1 remain independently runnable.
 
@@ -12,7 +12,7 @@
 
 **History.** [Ambitions](simulation.md#personal-ambitions) can acquire new purposes. Rarely, a character can forget the original motive while the world retains its history. Emotional impressions can outlast factual recall. Age and attribute effects remain open. [The mother and son](magic.md#the-mother-and-son) illustrates this in a possible future scenario. [Starting relationships](simulation.md#relationships-over-time) combine generated experiences with simulated history. [Starting worldviews](simulation.md#experience-and-worldview) draw on upbringing, culture, religion and community. Individuals can disagree. Wider knowledge systems remain deferred beyond O2b; the merchant experiment tests a narrow application of incomplete information.
 
-**Next task.** Playtest [the first two visits](o2b12-build.md#playtest) and review week-long gaps, cash accumulation and local shortages before deciding on further tuning or continuing employment. O2b.1.3 and O2b.2 remain on hold. O2.5 follows O2b.4 before expansion.
+**Next task.** Prepare [O2b.1.3 continuing employment](o2-structure.md#o2b13-continuing-employment). Hybrid offer formation is agreed. Settle employment terms and reevaluation rules before implementation. Week-long gaps, cash accumulation and local shortages remain comparison measures. O2b.2 remains on hold. O2.5 follows O2b.4 before expansion.
 
 **O1 findings.** Tanner explained individual choices and identified a change in employment availability. The [playtest](o1-build.md#playtest--december-26-2026) and [favor counts](o1-build.md#opportunity-to-act-on-a-favor) support investigating who has a real opportunity to choose. O1 remains runnable through its own scene.
 
