@@ -214,7 +214,17 @@ If Tobin pays late, Mara may plan around the risk of another delay. She might be
 
 Keep routine updates simple. Reserve the deeper judgment for consequential experiences. In the observer, changing hidden intent alone while keeping the evidence and character's prior beliefs fixed must leave the character's judgment unchanged.
 
-**Open.** Which experiences warrant deeper interpretation for each participant? How should attempts to make amends influence an earlier judgment?
+**Open.** How should attempts to make amends influence an earlier judgment?
+
+### Significance of an experience
+
+**Confirmed for O2b.2.** Each event type has a starting significance. Each person who learns of it weighs the impact on their life, how far the outcome differed from expectations, its relevance to what they care about, their relationship with those involved and whether it repeats a familiar experience. The same loaf might be a routine gift for Alys and the reason Mara ate that night.
+
+When an experience crosses the significance threshold for that person, they interpret it more deeply and retain an individual memory. Ordinary experiences can still update familiarity, practical expectations and routine relationship summaries. A series of small experiences can become significant as a pattern. Repetition can also make a gesture expected and less remarkable.
+
+**Provisional check.** Compare daily bread purchases with a baker repeatedly setting aside the last loaf for a struggling neighbor. Regular purchases should still respect routine ceilings. If the neighbor comes to see a pattern of kindness, count the pattern once and preserve the original transactions. A significant memory need not produce a [revelation](o2-structure.md#revelation-triggers).
+
+**Open.** Tune the weights, threshold and criteria for recognizing a pattern. Decide when a gift creates a felt obligation to reciprocate.
 
 ### Relationship growth and lasting impressions
 
@@ -228,7 +238,7 @@ Keep routine updates simple. Reserve the deeper judgment for consequential exper
 
 See [O2 hiring](o2.md#hiring) for how employers estimate craft skill. A poor harvest by itself says little about whether the worker kept their word. Avoid rewarding the same outcome twice.
 
-A remembered gift can prompt immediate repayment. Test the relationship again after the obligation ends. The exact gains, ceilings and criteria for a meaningful experience remain open. Record which experiences changed an opinion and distinguish an unknown applicant from an unreliable one.
+A remembered gift can prompt immediate repayment. Test the relationship again after the obligation ends. The exact gains and ceilings remain open. Record which experiences changed an opinion and distinguish an unknown applicant from an unreliable one.
 
 ## One shift
 
