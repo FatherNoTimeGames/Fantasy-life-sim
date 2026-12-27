@@ -115,6 +115,16 @@ Keep willingness to speak separate from honesty and persuasion. An honest, reser
 
 **Open.** Starting distribution, development over time and the exact influence on [answering a direct question](#speaking-about-favors).
 
+### Forgiving and resentful
+
+**Confirmed direction.** People differ in how readily they let go of a perceived wrong. Forgiveness can coexist with a clear memory and a cautious judgment about future reliability. [Compassion](#personal-conscience) can motivate someone to help a person they still resent. A [wage obligation](o2-structure.md#o2b13-continuing-employment) survives forgiveness.
+
+**Provisional.** Test Forgiving–Resentful as a universal spectrum. Compare it with deriving responses from existing traits, values and experience. A separate trait earns its place if it explains different reactions to the same injury among otherwise similar people. It could influence how often a grievance comes to mind, how long resentment lasts, how someone receives an apology and how much fresh evidence they want before trusting again. Avoid applying the same grievance repeatedly through [recollection](#recalling-past-experiences).
+
+**Example.** Tobin paid Mara late and later made good on the full amount. Mara may share her last spare loaf with him and still hesitate to depend on him for next week’s pay. She may also come to rely on his punctuality after many timely payments while remaining hurt by how he treated her.
+
+**Open.** Whether the spectrum needs its own value for every character, which effects to test first and when to introduce them.
+
 ### Reflectiveness
 
 **Confirmed direction.** Everyone falls on a spectrum from unreflective to reflective. Starting populations should lean slightly toward the unreflective side. Reflectiveness influences how often a person revisits an experience or questions an assumption. Intelligence helps them interpret the evidence they consider. Neither guarantees an accurate conclusion.
@@ -224,7 +234,7 @@ If Tobin pays late, Mara may plan around the risk of another delay. She might be
 
 Keep routine updates simple. Reserve the deeper judgment for consequential experiences. In the observer, changing hidden intent alone while keeping the evidence and character's prior beliefs fixed must leave the character's judgment unchanged.
 
-**Open.** How should attempts to make amends influence an earlier judgment?
+**Open.** How should attempts to make amends influence [forgiveness](#forgiving-and-resentful) and judgments of future reliability?
 
 ### Significance of an experience
 
