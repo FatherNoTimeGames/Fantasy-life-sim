@@ -113,7 +113,7 @@ Keep willingness to speak separate from honesty and persuasion. An honest, reser
 
 **Provisional O2b.2 test.** At an opportunity to [discuss a favor](#speaking-about-favors), weigh the relationship, urgency, sensitivity and expected consequences alongside the tendency to speak up. Hold Mara’s view of repayment fixed and vary her willingness to volunteer it. Alys can respond to what she hears and observes. The observer can inspect why Mara spoke or stayed silent.
 
-**Open.** Starting distribution, how the tendency develops and how a direct question changes the decision.
+**Open.** Starting distribution, development over time and the exact influence on [answering a direct question](#speaking-about-favors).
 
 ### Reflectiveness
 
@@ -252,7 +252,11 @@ Alys gives Mara a loaf when Mara has no supper. Later Mara passes up a better of
 
 **Proposed O2b.2 check.** Hold the gift, completed shift and Mara’s private judgment fixed. Compare Mara telling Alys she considers them even with Mara saying nothing. Alys can observe the shift in both cases. Only in the first does she hear Mara’s claim. She learns about the rejected offer only if it is disclosed or she has independent evidence. The observer should be able to explain what each person knew.
 
-**Open.** When should each person have a chance to speak or ask about repayment? See [Reserved–Outspoken](#reserved-and-outspoken) for the proposed test. Deliberate misrepresentation about favors and wider conversation remain separate scope decisions.
+**Confirmed for O2b.2.** People may volunteer information, ask about a favor or respond when asked. When uncertainty could affect an upcoming choice, a person can weigh whether asking is worth the possible consequences. Limit the experiment to at most one question and one response per relevant interaction about a favor. A direct question gives the other person an opportunity to answer. [Reserved–Outspoken](#reserved-and-outspoken) has more influence on volunteering a view than on answering.
+
+**Provisional.** First judge whether to answer, considering trust in the asker, the sensitivity of the subject, personality and the likely cost of speaking or staying silent. If the person answers, start with what they believe and decide how much to disclose. A reserved Mara may tell Alys she considers them even while keeping the details of a competing offer private. Alys can accept or doubt the answer.
+
+**Open.** Which responses should the first experiment support beyond a sincere answer or silence? Deliberate misrepresentation about favors and wider conversation remain separate scope decisions.
 
 ### Relationship growth and lasting impressions
 
