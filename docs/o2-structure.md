@@ -176,7 +176,11 @@ Tobin may knowingly retain Rowan indefinitely despite weak harvests, even at ser
 
 **Confirmed for O2b.2a.** Keep the Person tab as the character sheet. Add a Relationships tab where the observer selects a person to compare both perspectives side by side. Show affection, trust and familiarity with descriptive labels and numerical values during development. Leave absent relationships visibly distinct from neutral judgments. Show recent changes with dates and causes, and link them to decisions they actually influenced. Keep [unnamed impressions](simulation.md#attention-and-recognition) separate and selectable. The observer can compare both views without changing what either resident knows.
 
-**Open.** Thresholds for descriptive labels and what information a future player can access.
+**Confirmed observer direction after playtesting.** Use actual columns for the two perspectives. Provide separate general and character-specific journal views, with the latter showing events relevant to the followed person. Add an overview with useful simulation charts and optional calculation details for selected entries. Keep these read-only and preserve decision-time evidence. The math view should use the inputs recorded when a decision occurred; current values must not be presented as old inputs.
+
+**Proposed follow-up.** O2b.2a.1 can improve the observer without changing the simulation outcomes. Place causes beside the comparison where space allows, or in a Causes subview. Reuse the journal with a person filter and a selectable entry details panel. Consider a small set of overview charts for paid work, unmet needs and employment access, with compact daily summaries only where needed. Confirm layout and chart scope before implementation.
+
+**Open.** Exact chart selection, causes layout, calculation detail availability, thresholds for descriptive labels and what information a future player can access.
 
 #### Proposed checks before moving on
 
