@@ -103,7 +103,7 @@ Relevant experiences can have a chance to increase or decrease a changeable trai
 
 **Confirmed.** [Trust toward strangers](#trust-toward-strangers), [compassion](#personal-conscience), [reflectiveness](#reflectiveness) and [Reserved–Outspoken](#reserved-and-outspoken) are universal spectrums.
 
-**Open.** Additional pairs, optional traits and the display of neutral positions remain open. For O2, evaluate each proposed spectrum against a concrete hiring or work decision.
+**Open.** Additional pairs and optional traits remain open. The [observer sheet](o2b1-build.md#playtest-follow-up--character-sheet) labels neutral positions by category. For O2, evaluate each proposed spectrum against a concrete hiring or work decision.
 
 ### Reserved and outspoken
 
@@ -238,13 +238,17 @@ When an experience crosses the significance threshold for that person, they inte
 
 ### Favors and repayment
 
+**Confirmed general rule.** A favor can arise wherever one person helps another. Use the same judgment across activities. Personality shapes what each person considers worthy of gratitude. Each weighs the benefit, perceived sacrifice, freedom to choose and apparent intent using what they know. Compensation or an existing duty can reduce the perceived sacrifice. Neither automatically settles a favor or rules out an act of kindness.
+
 **Confirmed for O2b.2.** Distinguish gratitude, a recipient’s sense of obligation and a giver’s expectation of a return. Each person independently judges whether a favor exists, how important it is and whether it has been repaid. They draw on their own knowledge, personality, values, relationship, other obligations and perceptions of significance, sacrifice and intent. Either person can expect nothing in return. Gratitude or affection can outlast repayment.
 
-Alys gives Mara a loaf when Mara has no supper. Later Mara passes up a better offer to help at the bakery. Mara might feel she has repaid Alys. If Alys never heard about the other offer, she might see an ordinary paid shift and still expect help. Neither can read the other’s private judgment. The loaf transfer and [wages due](o2-structure.md#o2b13-continuing-employment) remain facts regardless of what either person believes.
+For example, Alys shares food with Tobin during a shortage. Later he gives her a place to stay after a fire. Tobin may feel he has returned the kindness. Alys may feel she now owes him. Shelter and fires illustrate the general rule and remain outside the hamlet experiment.
+
+**Employment example.** Alys gives Mara a loaf when Mara has no supper. Later Mara passes up a better offer to help at the bakery. Mara might feel she has repaid Alys. If Alys never heard about the other offer, she might see an ordinary paid shift and still expect help. Neither can read the other’s private judgment. The loaf transfer and [wages due](o2-structure.md#o2b13-continuing-employment) remain facts regardless of what either person believes.
 
 **Confirmed direction.** A profound favor can feel impossible to repay, potentially for life. Personality, changing relationships and later experiences can alter that feeling. Even someone who still feels indebted can refuse a request when other priorities prevail.
 
-**Provisional.** Consider perceived benefit, sacrifice, freedom to choose and intent when judging a return. Test partial repayment and the possibility that a return creates a new obligation in the opposite direction. Minor, moderate, significant and profound are candidate descriptions. How much paid or previously promised work counts remains open.
+**Provisional.** Test partial repayment and the possibility that a return creates a new obligation in the opposite direction. Minor, moderate, significant and profound are candidate descriptions. The weight of each consideration remains open.
 
 ### Speaking about favors
 
@@ -288,8 +292,8 @@ A remembered gift can prompt immediate repayment. Test the relationship again af
 1. **Finish due work.** Apply each completed action once. Advance in coarse time blocks initially. Speed controls how fast the observer sees blocks, leaving their order intact.
 2. **Offer feasible work.** Owners decide whether an extra batch is worth funding given their own stock, capacity and cash. Make offers visible together. A person can use observed facts, remembered experiences and communicated offers. They cannot inspect somebody else's pantry.
 3. **Choose.** Compare feasible alternatives, including declining. Use a few named factors such as hunger, expected pay, skill and gratitude. Record the actual deciding factors and closest alternative at that moment. A job that lacks inputs is unavailable even to a determined worker.
-4. **Commit.** Reserve time, wages, inputs and capacity together. Settle competing claims in a reproducible order with rotating priority for equal claims. Recheck before acceptance. A failed claim releases its holds and leaves the loser free to reconsider. Pay once from the employer on completion.
-5. **Remember.** A gift changes inventory and creates a memory for the recipient. Record who saw the exchange. A future choice can cite that memory. The observer may inspect both the exchange and the recipient's perspective. A later player gets that person's perspective only.
+4. **Commit.** Reserve time, wages, inputs and capacity together. Settle competing claims in a reproducible order with rotating priority for equal claims. Recheck before acceptance. A failed claim releases its holds and leaves the loser free to reconsider. Settle pay once under the [agreed terms](o2-structure.md#o2b13-continuing-employment), including guaranteed idle days and any shortfall.
+5. **Remember.** A gift changes inventory. Apply the same [significance check](#significance-of-an-experience) as for other experiences. Record who saw the exchange. A future choice can cite that memory. The observer may inspect both the exchange and the recipient's perspective. A later player gets that person's perspective only.
 
 A profession supplies opportunities, requirements and outputs. Reuse the same checks for an owner's own labor, hired labor and eventual player input. Personal work consumes time and creates goods. It generates no extra wage from nowhere.
 
