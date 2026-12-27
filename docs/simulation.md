@@ -198,6 +198,18 @@ For example, an apprentice can work through an uncomfortable evening to save for
 
 Familiarity describes how well someone believes they know another person. Derive it from accumulated knowledge and shared experiences wherever possible. Familiarity can grow as trust falls. A worker who has seen an employer repeatedly break promises may know them well and doubt the next offer. Keep judgments of specific skills separate. Knowing someone well gives no automatic evidence of their ability in an unfamiliar craft.
 
+### General trust and relevant memories
+
+**Confirmed for O2b.2.** Keep one general trust judgment in each direction. When making a particular prediction, draw on relevant experiences the person knows about. This lets Mara trust Tobin with a secret yet doubt he will pay on time. A separate trust score for every possible activity would make each new profession more expensive to support.
+
+Use general trust as a starting point. Specific evidence can change the prediction. Count each observation once in that judgment, even if it contributed to a broader impression and is also remembered individually. Repayment settles the amount due. Mara can still remember that she went hungry while waiting. Hiding that memory in the [observer comparison](o2-structure.md#observer-comparison) must leave the actual payments intact.
+
+**Provisional.** Update a compact summary of routine experiences as they happen and keep significant incidents individually identifiable. For example, a memorable late payment is one of the late payments in the summary. This keeps the cost of an ordinary decision independent of the length of the world journal.
+
+**Open.** When does a specific disappointment change broader trust? How should personality, perceived responsibility and later attempts to make amends affect that judgment?
+
+### Relationship growth and lasting impressions
+
 **Deferred.** Add respect and fear as separate dimensions when decisions call for them.
 
 **Confirmed growth.** Repeated routine interactions give diminishing gains to affection and trust until they reach a ceiling for that kind of interaction. Meaningful experiences can take a relationship further. Ordinary trade can build familiarity and confidence without making every regular customer a close friend. A routine exchange leaves a stronger existing bond intact.

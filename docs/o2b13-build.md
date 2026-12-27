@@ -1,6 +1,6 @@
 # O2b.1.3 · Continuing employment
 
-**Implemented, awaiting playtest.** [Run](../README.md#o2b13--continuing-employment-default) · [Confirmed design](o2-structure.md#o2b13-continuing-employment) · [Daily hiring baseline](o2b12-build.md)
+**Accepted for this iteration.** [Run](../README.md#o2b13--continuing-employment-default) · [Confirmed design](o2-structure.md#o2b13-continuing-employment) · [Daily hiring baseline](o2b12-build.md)
 
 Can a job survive ordinary fluctuations and still change for reasons an observer can explain? Before expanding, try predicting one choice from the information on screen. Check who gets work after a job changes hands.
 
