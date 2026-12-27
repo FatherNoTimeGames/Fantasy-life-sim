@@ -236,6 +236,14 @@ Create a personal relationship entry for each participant who has meaningful con
 
 **Open.** How to show a recognized face whose name is unknown, when a brief impression fades and which physical cues to test first.
 
+### Subjective attraction
+
+**Confirmed direction.** Do not assign a universal attractiveness or beauty score to characters. Attraction is a directional, subjective judgment arising from the observer's personality, individual preferences and experience. A person might prefer blonde hair, tall or strong builds, glasses, visible scars or a particular physical condition; another may prefer the opposite or care about entirely different characteristics. These are examples of personal preferences, not predefined standards of beauty. Distinctiveness can draw attention without implying attraction.
+
+Physical observations may shape initial interest before any introduction. As the observer learns more through interactions or other credible information, attraction can increase, diminish or change for reasons unrelated to appearance. A character who values intelligence or charisma may become attracted to someone only after discovering those qualities. Use what the observer actually knows or believes, not hidden objective attributes. Attraction, affection, trust, familiarity and recognition remain distinct; an observer's interest need not be mutual or result in pursuit.
+
+**Deferred.** Exact preference generation, representation, strength, change over time, and the mechanics of courtship remain open; do not implement an attractiveness gauge or add this system to the four-resident O2b.2a test.
+
 ### General trust and relevant memories
 
 **Confirmed for O2b.2.** Keep one general trust judgment in each direction. When making a particular prediction, draw on relevant experiences the person knows about. This lets Mara trust Tobin with a secret yet doubt he will pay on time. A separate trust score for every possible activity would make each new profession more expensive to support.
