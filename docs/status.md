@@ -12,13 +12,13 @@
 
 **Memory direction.** Personality influences [which experiences come to mind](simulation.md#recalling-past-experiences). A slight retention bias for significant negative experiences is agreed. Its precise effect remains provisional. [Forgiveness](simulation.md#forgiving-and-resentful) can coexist with caution. Giving everyone a separate Forgiving–Resentful trait remains provisional.
 
-**Starting ties.** Generated experiences explain selected relationships. [Acquaintance](simulation.md#first-contact) can develop gradually through routine exchanges or immediately through meaningful contact, independently in each direction. Infer [recognition](simulation.md#attention-and-recognition) from temporary impressions and existing personal history. [Subjective attraction](simulation.md#subjective-attraction) distinguishes initial interest from feelings that develop over time. Both forms of attraction are deferred beyond O2b.2a.
+**Starting ties.** [Generated experiences and simulated prehistory](simulation.md#generated-life-history-and-simulated-prehistory) explain selected relationships. Full personal histories are a long-term goal, not part of this increment. [Acquaintance](simulation.md#first-contact) can develop gradually through routine exchanges or immediately through meaningful contact, independently in each direction. Infer [recognition](simulation.md#attention-and-recognition) from temporary impressions and existing personal history. [Subjective attraction](simulation.md#subjective-attraction) distinguishes initial interest from feelings that develop over time. Both forms of attraction are deferred beyond O2b.2a.
 
 **Employment decisions.** [Affection can justify a costly choice](o2.md#hiring) for either party. [Trust disposition](simulation.md#trust-disposition) is a broad personality trait. Personal trust informs expected [employment reliability](o2.md#hiring). [Employment reviews](o2-structure.md#employment-reviews-in-o2b2a) allow either party to accept an ongoing cost. Specific family duties remain deferred.
 
 **Relationship growth.** [Varied everyday experiences](simulation.md#relationship-growth-and-lasting-impressions) can build deep friendships without a single pivotal event.
 
-**Next task.** Resume O2b.2a design. Review the remaining design boundaries and acceptance checks before authorizing implementation. Keep physical device checks open; no further consolidation changes are planned.
+**Next task.** Review the agreed O2b.2a design, integration boundaries and acceptance checks before authorizing implementation. Keep physical device checks open; no further consolidation changes are planned.
 
 **Next increment.** [O2b.2a](o2-structure.md#o2b2-relationships-and-memories), including the [relationship inspector](o2-structure.md#relationship-inspector). Starting tie frequencies and relationship weights remain adjustable. [O2.5](o2-structure.md#build-sequence) follows O2b.4.
 
