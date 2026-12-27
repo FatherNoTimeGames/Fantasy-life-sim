@@ -7,7 +7,7 @@
 | Current shortcut | O2 replacement | Why it matters |
 | --- | --- | --- |
 | The third person is always the worker | Stable person and workplace IDs. Store occupation and shift assignment separately. | The same hiring rules can serve both workers. Reordering a list cannot change who someone is. |
-| One employer index represents a favor | Keep affection, trust evidence and each participant’s [view of favors](simulation.md#favors-and-repayment) in their own relationship records. Create entries only on meaningful contact or generated ties. | Strangers need no preallocated records. People can disagree about repayment. |
+| One employer index represents a favor | Keep affection, trust evidence and each participant’s [view of favors](simulation.md#favors-and-repayment) in their own relationship records. Use the [first contact rules](simulation.md#first-contact). | Strangers need no preallocated records. People can disagree about repayment. |
 | One winning job for one worker | Local vacancies, willing applicants and one confirmed assignment per person per shift. | An employer gains a choice and a worker can decline. |
 | Insert formatted prose at the front of one history list | Append dated facts with participant IDs, quantities and a cause. Format visible entries on demand. | The same event can explain both a vacancy and a personal memory without copying prose into every biography. |
 | Replay everything from the seed | Keep seed replay as a check. For an interactive comparison, keep one temporary snapshot before the contested decision. | Comparing two hires should eventually cost one decision and its consequences, independent of world age. |
@@ -151,4 +151,4 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 - **2b.** Find both a changed decision and one where other considerations prevail. Replaying the original should reproduce the same outcome. Use voluntary food sharing as a second opportunity to return a kindness outside hiring.
 - **2c.** Show what was said, what each person believed and which evidence each could access. Check that changing private intent alone leaves the listener’s judgment unchanged when all observable evidence stays the same.
 
-**Open for 2a.** Which residents have a shared past before the simulated days begin? Keep generated history distinguishable from events during prehistory. Existing job offers, skill claims and merchant forecasts continue throughout all three increments.
+**O2b.2a.** Follow the [first contact rules](simulation.md#first-contact) and distinguish generated ties from encounters during simulated prehistory. How often to generate each kind of tie and how to show both perspectives remain open. Existing job offers, skill claims and merchant forecasts continue throughout all three increments.

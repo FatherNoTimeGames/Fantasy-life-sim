@@ -218,6 +218,16 @@ For example, an apprentice can work through an uncomfortable evening to save for
 
 Familiarity describes how well someone believes they know another person. Derive it from accumulated knowledge and shared experiences wherever possible. Familiarity can grow as trust falls. A worker who has seen an employer repeatedly break promises may know them well and doubt the next offer. Keep judgments of specific skills separate. Knowing someone well gives no automatic evidence of their ability in an unfamiliar craft.
 
+### First contact
+
+**Confirmed for O2b.2a.** Generate shared experiences for selected ties before simulating the prior days. Use the same relationship rules for generated experiences and later encounters. Ordinary ties should be more common than complicated histories. Some residents can begin as complete strangers. They have no entry in each other’s personal relationship lists. A first meaningful encounter during the simulated prior days may change that before day one.
+
+Create a record in each direction as the person gains firsthand experience of the other. Until then, use their [disposition toward strangers](#trust-toward-strangers) where relevant. An absent entry means no personal history. A neutral entry can describe someone familiar. First contact can establish familiarity without providing evidence of reliability or affection. Further encounters update the existing entry.
+
+**Proposed check.** Rowan and Alys start with no shared history. Inspecting either resident or considering a public vacancy leaves their lists unchanged. When Rowan introduces himself to Alys and discusses the opening, both can form a first impression even if she hires someone else. Check that each sees only what they learned. Keep [knowledge gained through reports](#experience-and-worldview) distinct from personal acquaintance.
+
+**Open.** Which brief encounters merit a lasting entry? A one-sided observation could give one person knowledge without creating a reciprocal relationship.
+
 ### General trust and relevant memories
 
 **Confirmed for O2b.2.** Keep one general trust judgment in each direction. When making a particular prediction, draw on relevant experiences the person knows about. This lets Mara trust Tobin with a secret yet doubt he will pay on time. A separate trust score for every possible activity would make each new profession more expensive to support.
