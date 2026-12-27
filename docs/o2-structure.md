@@ -69,7 +69,7 @@ Keep casual shifts alongside continuing jobs. Both parties must agree to the ter
 
 If Rowan accepts a regular farm job, Alys can still offer Mara a shift or work alone. Mara can decline. Track paid days and unmet demand alongside public vacancies, since a filled job can produce a day with no openings.
 
-**Provisional sequence.** Test whether anticipated sales sustain profitable hiring with four residents, then test continuing jobs through a slowdown. Consider a fifth resident and subsistence options separately if the labor market stalls. No implementation approved yet.
+**Provisional sequence.** First test whether anticipated sales sustain profitable hiring with four residents in O2b.1.2. Test continuing jobs through a slowdown separately in O2b.1.3. Consider a fifth resident and subsistence options separately if the labor market stalls.
 
 ### Allocation between local buyers and merchants
 
@@ -81,11 +81,17 @@ If Rowan accepts a regular farm job, Alys can still offer Mara a shift or work a
 
 **Confirmed direction for O2b.1.2.** A recurring merchant has limited funds and cargo capacity, trades against an abstract external market and uses observed prior sales and communicated purchase intentions to estimate future demand. A shopkeeper combines their own history of demand with the merchant's intentions, considering uncertainty and relevant personal traits. Actual demand can change before the next visit. Neither seller nor merchant has privileged knowledge of future conditions. A sincere estimate that proves wrong is different from a broken agreement or deliberate deception.
 
-For the first experiment, represent one visiting trader with a stable identity, limited resources and a recurring route. Preserve four local residents and two businesses. Keep forecast, observed information and actual transaction distinguishable in the observer. Record external transfers of money and goods so trade remains auditable. See the [shared knowledge model](simulation.md#experience-and-worldview).
+For the first experiment, represent one visiting trader with a stable identity, limited resources and a recurring short route. **Confirmed:** the trader can purchase grain and bread and occasionally bring either good for local sale. External demand and incoming supplies are limited by market conditions, cash and carrying capacity. Preserve one stock owner per good and account for external inflows and outflows. Food spoilage and additional commodities are deferred. Preserve four local residents and two businesses. Keep forecast, observed information and actual transaction distinguishable in the observer. Record external transfers of money and goods so trade remains auditable. See the [shared knowledge model](simulation.md#experience-and-worldview).
 
 **Deferred.** Formal advance contracts, wider rumor networks, detailed merchant attributes and skills, and fully simulated destination settlements. Eventually distinguish rumor, observation, informal intention and agreed obligation. The abstract market can later be replaced by actual distant economies.
 
-**Open.** Visit frequency, the size of purchases, cargo mix, price and wage balance, numerical forecast weights and allocation weights. Decide the next small test before implementation.
+### O2b.1.2 experiment
+
+**Question.** Can expected and realized sales sustain profitable production and access to paid work while preserving explainable choices, including occasional shortages and mistaken forecasts?
+
+**Confirmed scope.** Preserve the four residents and daily hiring rules. Rebalance production, wages and food affordability, then add the forecast, stock allocation and two-way trade rules above. Preserve O2b.1.1 for comparison. Expose provisional numerical settings for tuning. Compare 7-, 30- and 90-day runs on the same seeds; count employment, voluntary refusals, prolonged exclusion, missed meals, reserves, enterprise balances, local and external transactions and forecast errors. Check resource reconciliation and observer-independent determinism. Examine ordinary and adverse cases before expanding. Longer runs are diagnostics; their results are not guaranteed.
+
+**Open tuning.** Visit frequency, purchase quantities, price and wage balance, numerical forecast and allocation weights. A merchant's external transactions must be bounded and logged; no implicit cash creation within the local economy. Numerical defaults may be adjusted through experiments. Defer continuing employment, formal contracts, wider knowledge and full morality to the agreed later phases. Implementation awaits authorization.
 
 ## Build sequence
 
