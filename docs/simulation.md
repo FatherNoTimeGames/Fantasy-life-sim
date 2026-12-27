@@ -230,21 +230,25 @@ Create a personal relationship entry for each participant who has meaningful con
 
 **Confirmed direction.** Repeated minor encounters can build recognition without keeping a separate personal memory of every encounter. Alys may recognize a regular bread buyer before learning her name. Observable physical features can draw attention, make someone memorable or spark personal interest without an introduction.
 
+**Confirmed duration.** A first glimpse leaves a short-lived impression. If the observer takes no action and has no further encounters, that initial recognition fades. Repeated encounters can build recognition even if nobody pursues a personal interest. Losing a passing impression leaves established knowledge and relationships intact.
+
 **Proposed interpretation.** Distinguish what stands out in the setting from what matters to the observer. A tall, broad figure might stand out above a crowd. An elf might catch the attention of someone who rarely sees elves. A king might notice a woman he finds attractive. His preferences, circumstances and willingness to act shape what he does next. The other person may never notice him. These examples illustrate the general rule. Crowds, new peoples, courtship and royalty are outside the four-resident test.
 
 **Provisional.** One striking encounter or several ordinary ones can leave a recognizable impression. Keep small, temporary summaries only for people actually noticed during existing encounters. Let a recognizable face be a one-sided observation until meaningful contact. Recognition alone supplies no name, mutual acquaintance, affection, trust or knowledge of hidden abilities. Remembering a striking feature can still leave the observer unsure which individual they saw.
 
-**Open.** How to show a recognized face whose name is unknown, when a brief impression fades and which physical cues to test first.
+**Open.** How to show a recognized face whose name is unknown, how quickly a brief impression fades and which physical cues to test first.
 
 ### Subjective attraction
 
-**Confirmed direction.** Attraction can give someone a reason to start an interaction. Personality and circumstances shape whether they approach, ask a friend for an introduction or let the moment pass. The other person may never notice or share that interest.
+**Confirmed initial interest.** Attraction can give someone a reason to start an interaction. Like [initial recognition](#attention-and-recognition), it fades quickly if nobody acts on it. A person can still recognize a face after the initial attraction passes. Personality and circumstances shape whether they approach, ask a friend for an introduction or let the moment pass. The other person may never notice or share that interest.
 
 Attraction is subjective. There is no universal beauty score. An observer might be drawn to blonde hair, height, a strong build, glasses, scars or a particular physical condition. Someone else may prefer the opposite or care little about appearance. A distinctive feature can be memorable without being attractive.
 
-Interest can also arise or change later. Someone who values intelligence might first take an interest in a familiar customer after hearing her settle a difficult dispute. Use what the observer has seen, heard or come to believe about her. Hidden attributes supply no evidence.
+**Confirmed longer-term direction.** Attraction can persist, change or first arise as someone gets to know another person. An introduction alone does not turn a passing interest into an enduring one. Someone who values intelligence might first feel drawn to a familiar customer after hearing her settle a difficult dispute. Use what the observer has seen, heard or come to believe about her. Hidden attributes supply no evidence.
 
-**Lasting consequences.** What happens between people shapes their relationship. Attraction itself gives no ongoing bonus to affection, trust or future decisions. If two people have the same conversation under otherwise identical conditions, the relationship changes should be the same whether attraction or chance brought them together.
+**Proposed application.** Let continuing attraction influence whether someone seeks another opportunity to spend time together. Keep that desire separate from affection, trust and judgments of ability. Alys might want to see Rowan again while still doubting his promise to arrive on time for a shift.
+
+**Open.** Which choices should continuing attraction influence, and what experiences sustain or weaken it?
 
 **Deferred.** Exact preference generation, representation, strength, change over time, and the mechanics of courtship remain open. Attraction is outside the four-resident O2b.2a test.
 

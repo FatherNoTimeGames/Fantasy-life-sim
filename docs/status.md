@@ -12,7 +12,7 @@
 
 **Memory direction.** Personality influences [which experiences come to mind](simulation.md#recalling-past-experiences). A slight retention bias for significant negative experiences is agreed. Its precise effect remains provisional. [Forgiveness](simulation.md#forgiving-and-resentful) can coexist with caution. Giving everyone a separate Forgiving–Resentful trait remains provisional.
 
-**Starting ties.** Generated experiences explain selected relationships. [Complete strangers](simulation.md#first-contact) have no personal relationship entries until meaningful contact. Repeated encounters can build [recognition](simulation.md#attention-and-recognition). [Subjective attraction](simulation.md#subjective-attraction) can prompt an interaction and is deferred beyond O2b.2a.
+**Starting ties.** Generated experiences explain selected relationships. [Complete strangers](simulation.md#first-contact) have no personal relationship entries until meaningful contact. A fleeting impression can fade while repeated encounters build [recognition](simulation.md#attention-and-recognition). [Subjective attraction](simulation.md#subjective-attraction) distinguishes initial interest from feelings that develop over time. Both forms of attraction are deferred beyond O2b.2a.
 
 **Next task.** Decide how to show recognition before an introduction and test it from both perspectives. Keep the four residents and compare employment access, employer costs and food shortages with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
 
