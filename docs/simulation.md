@@ -232,7 +232,17 @@ When an experience crosses the significance threshold for that person, they inte
 
 Alys gives Mara a loaf when Mara has no supper. Later Mara passes up a better offer to help at the bakery. Mara might feel she has repaid Alys. If Alys never heard about the other offer, she might see an ordinary paid shift and still expect help. Neither can read the other’s private judgment. The loaf transfer and [wages due](o2-structure.md#o2b13-continuing-employment) remain facts regardless of what either person believes.
 
-**Open.** What makes an act count toward repayment in each person’s eyes, particularly when the helper also benefits or has already promised to do the work?
+**Confirmed direction.** A profound favor can feel impossible to repay, potentially for life. Personality, changing relationships and later experiences can alter that feeling. Even someone who still feels indebted can refuse a request when other priorities prevail.
+
+**Provisional.** Consider perceived benefit, sacrifice, freedom to choose and intent when judging a return. Test partial repayment and the possibility that a return creates a new obligation in the opposite direction. Minor, moderate, significant and profound are candidate descriptions. How much paid or previously promised work counts remains open.
+
+### Speaking about favors
+
+**Confirmed direction.** Personality influences whether someone voices their view or keeps it private. Alys may say she expects help in return or that she expects nothing. Mara may say she still owes Alys or considers the favor repaid. Either can remain silent in any of those cases. Silence alone establishes no agreement. Hearing a statement gives the listener evidence about the speaker’s view. The listener can still disagree.
+
+**Proposed O2b.2 check.** Hold the gift, completed shift and Mara’s private judgment fixed. Compare Mara telling Alys she considers them even with Mara saying nothing. Alys can observe the shift in both cases. Only in the first does she hear Mara’s claim. She learns about the rejected offer only if it is disclosed or she has independent evidence. The observer should be able to explain what each person knew.
+
+**Open.** Which personality tendencies and circumstances govern speaking up? Start with a small test around giving and returning help. Deliberate misrepresentation about favors and wider conversation remain separate scope decisions.
 
 ### Relationship growth and lasting impressions
 
