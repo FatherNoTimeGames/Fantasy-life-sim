@@ -16,7 +16,7 @@
 
 **Employment decisions.** [Affection can justify a costly choice](o2.md#hiring) for either party. [Trust disposition](simulation.md#trust-disposition) is a broad personality trait. Personal trust informs expected [employment reliability](o2.md#hiring). [Employment reviews](o2-structure.md#employment-reviews-in-o2b2a) allow either party to accept an ongoing cost. Specific family duties remain deferred.
 
-**Next task.** Decide how a worker weighs late wages against current needs and the prospect of repayment during a review. Keep the [unnamed impression controls](simulation.md#attention-and-recognition) and [four-resident checks](o2-structure.md#o2b2-relationships-and-memories), including comparisons with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
+**Next task.** Settle when routine contact becomes a relationship and how the observer compares both perspectives. Leave starting tie frequencies and relationship weights adjustable for playtesting. Keep the [unnamed impression controls](simulation.md#attention-and-recognition) and [four-resident checks](o2-structure.md#o2b2-relationships-and-memories), including comparisons with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
 
 **Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, long-term forgetting, aging, complex personality development and [magic](magic.md) remain outside O2b.2a. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 

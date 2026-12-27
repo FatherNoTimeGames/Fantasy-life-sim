@@ -151,6 +151,10 @@ Start with a four-person baseline, then try tens, hundreds and thousands as prac
 
 Tobin may knowingly retain Rowan indefinitely despite weak harvests, even at serious cost to the farm. Falling reserves may change his mind. There is no fixed allowance of extra chances or accumulating dissatisfaction score. Weak output alone says nothing about whether Rowan kept his word. Show why each party stayed or sought to leave and what cost they anticipated.
 
+**Confirmed late wages.** A worker may wait indefinitely while willing to bear the cost. Weigh immediate needs, reserves and alternatives against the prospect of payment using observed payment history and known circumstances. Rowan can believe Tobin intends to pay yet leave because he needs supper tonight. A delay can change expectations without proving dishonesty. Count the shortfall once in the decision. Staying, leaving and [personal forgiveness](simulation.md#forgiving-and-resentful) all preserve the outstanding balance.
+
+**Deferred to O2b.2b for design.** Consider an explicit voluntary waiver of earned wages and whether either party sees it as a [favor](simulation.md#favors-and-repayment). No waiver in O2b.2a.
+
 **Proposed check.** Hold work history constant and compare reviews when the farm has ample reserves and when cash is tight. Look for a justified decision to retain Rowan and another to let him go. Verify that reconsidering the same evidence neither counts a poor shift twice nor creates a new incident each morning. Check that Rowan can still decide to leave.
 
 #### Proposed checks before moving on
