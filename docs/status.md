@@ -12,9 +12,9 @@
 
 **Memory direction.** Personality influences [which experiences come to mind](simulation.md#recalling-past-experiences). A slight retention bias for significant negative experiences is agreed. Its precise effect remains provisional. [Forgiveness](simulation.md#forgiving-and-resentful) can coexist with caution. Giving everyone a separate Forgiving–Resentful trait remains provisional.
 
-**Starting ties.** Generated experiences explain selected relationships. [Complete strangers](simulation.md#first-contact) have no personal relationship entries until meaningful contact.
+**Starting ties.** Generated experiences explain selected relationships. [Complete strangers](simulation.md#first-contact) have no personal relationship entries until meaningful contact. Repeated encounters can build [recognition](simulation.md#attention-and-recognition). Physical features can draw attention or spark personal interest.
 
-**Next task.** Decide which encounters establish a personal relationship and how to show both perspectives. Keep the four residents and compare employment access, employer costs and food shortages with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
+**Next task.** Decide how to show recognition before an introduction and test it from both perspectives. Keep the four residents and compare employment access, employer costs and food shortages with O2b.1.3. [O2.5](o2-structure.md#build-sequence) follows O2b.4 before expansion.
 
 **Deferred.** [Skill development](simulation.md#skill-progression-and-aptitude), [self-perception](simulation.md#self-perception), [wider knowledge and worldview](simulation.md#experience-and-worldview), households, long-term forgetting, aging, complex personality development and [magic](magic.md) remain outside O2b.2a. See the [design index](README.md) and [O1 findings](o1-build.md#playtest--december-26-2026).
 

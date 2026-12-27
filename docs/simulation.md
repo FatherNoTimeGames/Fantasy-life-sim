@@ -222,11 +222,19 @@ Familiarity describes how well someone believes they know another person. Derive
 
 **Confirmed for O2b.2a.** Generate shared experiences for selected ties before simulating the prior days. Use the same relationship rules for generated experiences and later encounters. Ordinary ties should be more common than complicated histories. Some residents can begin as complete strangers. They have no entry in each other’s personal relationship lists. A first meaningful encounter during the simulated prior days may change that before day one.
 
-Create a record in each direction as the person gains firsthand experience of the other. Until then, use their [disposition toward strangers](#trust-toward-strangers) where relevant. An absent entry means no personal history. A neutral entry can describe someone familiar. First contact can establish familiarity without providing evidence of reliability or affection. Further encounters update the existing entry.
+Create a personal relationship entry for each participant who has meaningful contact. Use their [disposition toward strangers](#trust-toward-strangers) where personal evidence is lacking. A neutral entry can describe someone familiar. First contact can establish familiarity without providing evidence of reliability or affection. Further encounters update the existing entry.
 
 **Proposed check.** Rowan and Alys start with no shared history. Inspecting either resident or considering a public vacancy leaves their lists unchanged. When Rowan introduces himself to Alys and discusses the opening, both can form a first impression even if she hires someone else. Check that each sees only what they learned. Keep [knowledge gained through reports](#experience-and-worldview) distinct from personal acquaintance.
 
-**Open.** Which brief encounters merit a lasting entry? A one-sided observation could give one person knowledge without creating a reciprocal relationship.
+### Attention and recognition
+
+**Confirmed direction.** Repeated minor encounters can build recognition without keeping a separate personal memory of every encounter. Alys may recognize a regular bread buyer before learning her name. Observable physical features can draw attention, make someone memorable or spark personal interest without an introduction.
+
+**Proposed interpretation.** Distinguish what stands out in the setting from what matters to the observer. A tall, broad figure might stand out above a crowd. An elf might catch the attention of someone who rarely sees elves. A king might notice a woman he finds attractive. His preferences, circumstances and willingness to act shape what he does next. The other person may never notice him. These examples illustrate the general rule. Crowds, new peoples, courtship and royalty are outside the four-resident test.
+
+**Provisional.** One striking encounter or several ordinary ones can leave a recognizable impression. Keep small, temporary summaries only for people actually noticed during existing encounters. Let a recognizable face be a one-sided observation until meaningful contact. Recognition alone supplies no name, mutual acquaintance, affection, trust or knowledge of hidden abilities. Remembering a striking feature can still leave the observer unsure which individual they saw.
+
+**Open.** How to show a recognized face whose name is unknown, when a brief impression fades and which physical cues to test first.
 
 ### General trust and relevant memories
 
